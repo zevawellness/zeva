@@ -143,7 +143,39 @@
     document.body.appendChild(bar);
   }
 
-  /* 8. Conversion event hooks -------------------------------------------- */
+  /* 8. 3D tilt (pointer-driven) ------------------------------------------ */
+  /* Surfaces marked [data-tilt] get a true 3D tilt: rotateX/rotateY around
+     the pointer axis plus a translateZ lift, with preserve-3d. Motion is
+     transform-only and skipped entirely under prefers-reduced-motion. */
+  var TILT_MAX = 7;
+  var TILT_LIFT = 12;
+
+  if (!reduceMotion && window.matchMedia("(pointer: fine)").matches) {
+    var tiltEls = document.querySelectorAll("[data-tilt]");
+    tiltEls.forEach(function (el) {
+      el.style.transformStyle = "preserve-3d";
+
+      function resetTilt() { el.style.transform = ""; }
+
+      function applyTilt(x, y) {
+        var r = el.getBoundingClientRect();
+        var px = (x - r.left) / (r.width || 1);
+        var py = (y - r.top) / (r.height || 1);
+        var rx = (0.5 - py) * TILT_MAX;
+        var ry = (px - 0.5) * TILT_MAX;
+        el.style.transform =
+          "rotateX(" + rx.toFixed(2) + "deg) rotateY(" + ry.toFixed(2) + "deg) translateZ(" + TILT_LIFT + "px)";
+      }
+
+      el.addEventListener("pointermove", function (e) {
+        cancelAnimationFrame(el._zevaTiltRaf || 0);
+        el._zevaTiltRaf = requestAnimationFrame(function () { applyTilt(e.clientX, e.clientY); });
+      });
+      el.addEventListener("pointerleave", resetTilt);
+    });
+  }
+
+  /* 9. Conversion event hooks -------------------------------------------- */
   /* Every Call / WhatsApp / Directions CTA carries data-track="...".
      The Google Ads tag (gtag.js) is loaded in <head>; this fires the right
      conversion label per action. Labels are set in ZEVA_TRACK below. */

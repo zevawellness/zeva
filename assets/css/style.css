@@ -535,6 +535,44 @@ p { text-wrap: pretty; }
 
 @keyframes spin { to { transform: rotate(360deg); } }
 
+/* 7b. 3D depth, layers and motion ---------------------------------------- */
+/* Hero art becomes a layered 3D scene: each layer sits at its own depth
+   (translateZ) inside preserve-3d, and the stage / orbiting elements carry
+   slow 3D motion. All motion is transform-only (GPU friendly). */
+
+.hero-art {
+  perspective: 1600px;
+  transform-style: preserve-3d;
+}
+
+.hero-art__overlay { transform: translateZ(-26px); }
+.hero-art__word { transform: translateZ(22px); }
+.hero-art__orb { transform: translateZ(52px); animation: orb-float 9s ease-in-out infinite; }
+.hero-art__badge { transform: translateZ(68px); animation: badge-float 11s ease-in-out infinite; }
+
+.hero-art { animation: art-breathe 16s ease-in-out infinite; }
+
+@keyframes orb-float {
+  0%, 100% { transform: translateZ(52px) translateY(0) rotateX(0deg); }
+  50% { transform: translateZ(78px) translateY(-16px) rotateX(7deg); }
+}
+
+@keyframes badge-float {
+  0%, 100% { transform: translateZ(68px) translateY(0) rotateX(0deg); }
+  50% { transform: translateZ(88px) translateY(14px) rotateX(-6deg); }
+}
+
+@keyframes art-breathe {
+  0%, 100% { transform: scale(1) rotateX(0deg); }
+  50% { transform: scale(1.012) rotateX(0.8deg); }
+}
+
+/* 3D tilt surfaces (JS pointer tilt sets inline transform) --------------- */
+[data-tilt] {
+  transform-style: preserve-3d;
+  will-change: transform;
+}
+
 /* 8. Marquee --------------------------------------------------------------- */
 .marquee {
   background: var(--ink);

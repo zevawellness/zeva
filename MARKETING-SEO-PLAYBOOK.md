@@ -1,7 +1,7 @@
 # ZEVA — Local SEO & Marketing Playbook
 Women-Only Fitness & Wellness Studio, Khatiwala Tank, Indore
 Site: https://zevawellness.github.io/zeva/  |  Phone/WhatsApp: +91 99818 45253  (info.zevawellness@gmail.com)
-Last updated: 19 Nov 2026
+Last updated: 20 Nov 2026
 
 ---
 
@@ -16,6 +16,25 @@ Last updated: 19 Nov 2026
 - Mobile-first responsive design, works on 3G (static site, <50 KB).
 
 You do NOT need to touch the above. Your job = Google Business Profile + listings + content + reviews.
+
+---
+
+## 0b) Website SEO visibility — action list (Google Search Console)
+
+- [ ] Open GSC (search.google.com/search-console) → property `https://zevawellness.github.io/zeva/`
+- [ ] Submit sitemap: `https://zevawellness.github.io/zeva/sitemap.xml`
+- [ ] Request indexing (URL inspection → "Request indexing") for:
+  - `https://zevawellness.github.io/zeva/`
+  - `https://zevawellness.github.io/zeva/services.html`
+  - `https://zevawellness.github.io/zeva/pricing.html`
+  - `https://zevawellness.github.io/zeva/contact.html`
+  - `https://zevawellness.github.io/zeva/about.html`
+- [ ] Check "Pages" report → fix any "Crawled - currently not indexed" entries.
+- [ ] Submit the GBP website URL with UTM: `https://zevawellness.github.io/zeva/?utm_source=google&utm_medium=gbp` in GBP (see §1.1).
+
+## 0c) GMB CHANGE ALL — live execution steps (pending)
+
+See §7 of MARKETING-LOCAL-SEO-PACK.md for the full ready-to-execute GMB change list (profile correctness, attributes, services, products, posts, Q&A, photos, messaging).
 
 ---
 
