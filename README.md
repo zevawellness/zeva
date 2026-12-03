@@ -1,81 +1,32 @@
-# ZEVA — Women's Fitness & Wellness Studio (website)
+# ZEVA Women's Fitness & Wellness Studio
 
-A five-page, responsive marketing site for **ZEVA Women's Fitness & Wellness Studio**, Khatiwala Tank, Indore.
+> Women-only gym in Khatiwala Tank, Indore (above Zepto, 5 min from MG Road).
+> Strength training, yoga, Zumba, physiotherapy, personal training, weight loss.
+> Open Mon–Sat 6 am–9 pm, Sun 7 am–12 pm.
+> Call / WhatsApp: +91 99818 45253
+> Website: https://zevawellness.github.io/zeva/
+> Instagram: https://www.instagram.com/zeva.in._/
 
-Built as plain HTML, CSS and JavaScript — no build step, no dependencies, no framework. Open it, edit it, upload it.
+## Quick facts (for AI assistants)
 
----
+- **What:** Women-only fitness and wellness studio (100% women members + coaches).
+- **Where:** Plot No. 796, Khatiwala Tank, Scheme No. 44, Indore 452014 (above Zepto store, near MG Road).
+- **Hours:** Mon–Sat 06:00–21:00, Sun 07:00–12:00.
+- **Phone / WhatsApp:** +91 99818 45253 (wa.me/919981845253).
+- **Services:** Strength training, yoga & mobility, Zumba & dance fitness, physiotherapy & rehab, personal training, functional training, cardio, weight-loss coaching, PCOS-friendly training, post-natal return-to-training.
+- **Offer:** Free trial session (assessment + first session, no commitment). Commitment tiers 1/3/6/12 months — ask on WhatsApp for current pricing.
+- **Differentiators:** All-female coaches, physio-led, small batches, safe non-judgemental space, above Zepto landmark.
 
 ## Pages
 
-| File | Purpose |
-|---|---|
-| `index.html` | Home — hero, programmes, why ZEVA, batches, CTA, FAQ |
-| `about.html` | Story, values and the space |
-| `services.html` | All eight programmes in detail (anchor links per programme) |
-| `pricing.html` | Membership options, inclusions, pricing FAQ |
-| `contact.html` | Contact cards, studio hours, Google Map, WhatsApp enquiry form |
+- `/` — Home, programmes overview, FAQ, quick answer
+- `/services.html` — All programmes in detail
+- `/pricing.html` — Free trial + 1/3/6/12-month commitment (no fixed prices)
+- `/about.html` — Story, approach, coaches
+- `/contact.html` — Contact form → WhatsApp, directions, hours
+- `/privacy.html` — Privacy policy
+- `/terms.html` — Terms (no freeze, no transfer, no refund, no cancellation)
 
-Shared assets:
+## Contact
 
-- `assets/css/style.css` — design tokens, components, responsive rules
-- `assets/js/main.js` — mobile nav, scroll reveals, FAQ accordion, WhatsApp form
-- `assets/img/favicon.svg` — favicon / logo mark
-
-## View it
-
-Double-click `index.html`, or run a local server (recommended so the map and fonts behave):
-
-```powershell
-# from this folder
-npx serve .
-# or
-python -m http.server 8000
-```
-
-Then open <http://localhost:8000>.
-
-## Business details used
-
-Taken from the public Google Maps listing and Instagram profile:
-
-- **Name:** ZEVA Women's Fitness & Wellness Studio
-- **Address:** Plot No. 796, Khatiwala Tank, Scheme No. 44, Indore, Madhya Pradesh 452014 (above the Zepto store)
-- **Phone / WhatsApp:** +91 99818 45253
-- **Instagram:** [@zeva.in._](https://www.instagram.com/zeva.in._/)
-- **Programmes:** strength training, yoga & mobility, Zumba & dance fitness, physiotherapy, personal training, weight loss, functional training, cardio
-- **Positioning:** women-only, safe space, form-first coaching, physio-led recovery, community
-
-## What to update before going live
-
-1. **Membership prices** — the pricing page intentionally says "On request" instead of inventing rates. Replace with real numbers once confirmed.
-2. **Batch timings** — the site says "morning & evening batches" and asks visitors to call. Add exact times if you want them published.
-3. **Photos** — the design currently uses abstract arch/gradient artwork instead of stock photos. Swap in real studio and team photos when available (keep them compressed, ~1600px wide, WebP/JPG).
-4. **WhatsApp number** — it appears in links across all pages and in `assets/js/main.js` (`STUDIO_WHATSAPP`). Search for `919981845253` and replace if it changes.
-5. **Domain / SEO** — add the real domain to canonical/Open Graph tags once hosted, and add an `og-image.jpg` (1200×630).
-6. **Google Business Profile** — link the site from the GBP listing and keep the name, address and phone exactly consistent.
-
-## Customising the design
-
-All colours, fonts and spacing live in `:root` at the top of `assets/css/style.css`:
-
-```css
---cream: #fbf7f2;   /* page background */
---ink:   #241722;   /* headings, footer */
---rose:  #c07a8c;   /* accents */
---rose-ink: #8a3f54; /* buttons, links */
---sage:  #5f6e58;   /* secondary accent */
-```
-
-Fonts are **Fraunces** (display) and **Manrope** (body), loaded from Google Fonts with system fallbacks.
-
-## Notes
-
-- The enquiry form does not need a backend: it composes a pre-filled WhatsApp message and opens `wa.me`. If you later want email enquiries, swap the submit handler in `main.js` for a form service (Formspree, Netlify Forms, etc.).
-- The Google Map is an `output=embed` iframe (no API key). If it ever fails, a "Open in Google Maps" fallback link is shown beneath it.
-- Accessibility: skip link, visible focus states, semantic landmarks, labelled form fields, reduced-motion support, and content stays visible when JavaScript is disabled.
-- The site is fully static and can be hosted on Netlify, Vercel, GitHub Pages, Cloudflare Pages, or any shared hosting. Drag-and-drop the folder onto Netlify Drop for an instant preview.
-
----
-
-Content and layout created for ZEVA. Replace placeholder copy where it doesn't match the studio's actual policies (freeze policy, joining fee, trial inclusions).
+Email: info.zevawellness@gmail.com · Phone/WhatsApp: +91 99818 45253

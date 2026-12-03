@@ -162,6 +162,12 @@
 
       var url = "https://wa.me/" + STUDIO_WHATSAPP + "?text=" + encodeURIComponent(lines.join("\n"));
       window.open(url, "_blank", "noopener");
+      if (typeof window.gtag === "function") {
+        window.gtag("event", "trial_form_submit", { event_category: "lead", event_label: "enquiry_form" });
+      }
+      if (typeof window.dataLayer === "object" && window.dataLayer.push) {
+        window.dataLayer.push({ event: "trial_form_submit" });
+      }
     });
   }
 
@@ -235,6 +241,12 @@
     var sendTo = ZEVA_TRACK[action];
     if (typeof window.gtag === "function" && sendTo) {
       window.gtag("event", "conversion", { send_to: sendTo, event_category: "contact", event_label: action });
+    }
+    /* GA4 events (G-DRYV3XCVF6) — also pushed to dataLayer for GTM */
+    if (typeof window.gtag === "function") {
+      if (action === "whatsapp") window.gtag("event", "whatsapp_click", { event_category: "contact", event_label: "whatsapp" });
+      if (action === "call") window.gtag("event", "call_click", { event_category: "contact", event_label: "call" });
+      if (action === "directions") window.gtag("event", "directions_click", { event_category: "contact", event_label: "directions" });
     }
     if (typeof window.dataLayer === "object" && window.dataLayer.push) {
       window.dataLayer.push({ event: "zeva_" + action });
