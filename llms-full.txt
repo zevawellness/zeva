@@ -105,3 +105,10 @@ Training is scaled to energy, cycle and recovery goals, with physio-led post-nat
 ## Contact
 
 Call or WhatsApp +91 99818 45253 · info.zevawellness@gmail.com · https://zevawellness.github.io/zeva/
+
+## Guides
+
+- First month at the gym: https://zevawellness.github.io/zeva/guide-first-gym.html
+- Strength training with PCOS: https://zevawellness.github.io/zeva/guide-pcos-training.html
+- Returning to training after pregnancy: https://zevawellness.github.io/zeva/guide-postnatal.html
+- How to choose a women-only gym in Indore: https://zevawellness.github.io/zeva/guide-women-only-gym.html
