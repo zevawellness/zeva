@@ -25,4 +25,14 @@ Allow: /
 User-agent: Bingbot
 Allow: /
 
+# AI answer engines
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: Google-InspectionTool
+Allow: /
+
 Sitemap: https://zevawellness.github.io/zeva/sitemap.xml
+
+# AI / answer-engine hints
+LLMs-Txt: https://zevawellness.github.io/zeva/llms.txt
