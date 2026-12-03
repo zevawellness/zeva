@@ -131,22 +131,24 @@
     });
   });
 
-  /* 5. Contact form → WhatsApp ------------------------------------------- */
-  var form = document.getElementById("enquiry-form");
+  /* 5. Lead forms → WhatsApp -------------------------------------------- */
+  /* Any <form data-whatsapp-form> opens WhatsApp pre-filled. Multiple forms
+     (homepage quick form + contact page) share this one handler. */
   var STUDIO_WHATSAPP = "919981845253";
+  var leadForms = document.querySelectorAll("form[data-whatsapp-form]");
 
-  if (form) {
-    form.addEventListener("submit", function (e) {
+  leadForms.forEach(function (leadForm) {
+    leadForm.addEventListener("submit", function (e) {
       e.preventDefault();
 
-      var data = new FormData(form);
+      var data = new FormData(leadForm);
       var name = String(data.get("name") || "").trim();
       var phone = String(data.get("phone") || "").trim();
       var interest = String(data.get("interest") || "").trim();
       var message = String(data.get("message") || "").trim();
 
       if (!name || !phone) {
-        form.reportValidity();
+        leadForm.reportValidity();
         return;
       }
 
@@ -169,7 +171,7 @@
         window.dataLayer.push({ event: "trial_form_submit" });
       }
     });
-  }
+  });
 
   /* 6. Footer year ------------------------------------------------------- */
   var yearEls = document.querySelectorAll("[data-year]");

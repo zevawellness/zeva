@@ -352,6 +352,67 @@ p { text-wrap: pretty; }
 
 .nav-cta { min-height: 44px; padding: 0.65rem 1.15rem; font-size: 0.85rem; }
 
+/* Click-to-call in the desktop header — one tap, no scrolling. */
+.nav-call {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.5rem 0.85rem;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--ink);
+  white-space: nowrap;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+.nav-call svg { width: 16px; height: 16px; color: var(--rose-ink); }
+.nav-call:hover { border-color: var(--rose-ink); background: rgba(192, 122, 140, 0.08); }
+
+/* Slim offer strip above the header — keeps the free-trial hook in view. */
+.offer-strip {
+  background: linear-gradient(90deg, var(--rose-ink), var(--ink));
+  color: var(--cream);
+  text-align: center;
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  padding: 0.5rem 1rem;
+}
+.offer-strip a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+.offer-strip strong { font-weight: 800; }
+
+/* Homepage mini lead form — two fields + button, opens WhatsApp. */
+.mini-lead { max-width: 680px; margin: 1.4rem auto 1.1rem; }
+.mini-lead__row { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+.mini-lead__row input {
+  flex: 1 1 180px;
+  min-height: 48px;
+  padding: 0 1rem;
+  border-radius: 999px;
+  border: 1px solid rgba(251, 247, 242, 0.4);
+  background: rgba(251, 247, 242, 0.12);
+  color: var(--cream);
+  font: 500 0.95rem/1 "Manrope", system-ui, sans-serif;
+}
+.mini-lead__row input::placeholder { color: rgba(251, 247, 242, 0.7); }
+.mini-lead__row input:focus { outline: 2px solid var(--peach); outline-offset: 1px; }
+.mini-lead__row .btn { flex: 1 1 180px; min-height: 48px; }
+.mini-lead__note { margin: 0.55rem 0 0; font-size: 0.8rem; color: rgba(251, 247, 242, 0.7); }
+
+/* Social-proof line under the hero answer. */
+.hero-proof {
+  margin-top: 0.9rem;
+  font-size: 0.86rem;
+  color: var(--muted);
+}
+.hero-proof a { text-decoration: underline; text-underline-offset: 2px; }
+.hero-proof__stars { color: #d9a227; letter-spacing: 0.05em; margin-right: 0.25rem; }
+
+@media (max-width: 980px) {
+  .nav-call { display: none; }
+}
+
 .nav-toggle {
   display: none;
   width: 46px;
