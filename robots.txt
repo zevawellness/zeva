@@ -36,3 +36,4 @@ Sitemap: https://zevawellness.github.io/zeva/sitemap.xml
 
 # AI / answer-engine hints
 LLMs-Txt: https://zevawellness.github.io/zeva/llms.txt
+AI-Summary: https://zevawellness.github.io/zeva/ai.txt

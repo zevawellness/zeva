@@ -63,12 +63,13 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=Manrope:wght@300..800&display=swap" rel="stylesheet">
-  <link rel="preload" as="image" href="assets/img/hero.jpg" fetchpriority="high">
-  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="preload" as="image" href="assets/img/hero.webp" type="image/webp" fetchpriority="high">
+  <link rel="stylesheet" href="assets/css/style.min.css">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "ExerciseGym",
+    "@id": "https://zevawellness.github.io/zeva/#gym",
     "name": "ZEVA Women's Fitness & Wellness Studio",
     "alternateName": "ZEVA Ladies Gym Indore",
     "description": "Women-only fitness and wellness studio in Indore offering strength training, yoga, Zumba, physiotherapy, weight loss and personal training.",
@@ -112,6 +113,7 @@
     "slogan": "Strong is a feeling. Let's build it.",
     "keywords": "women's gym Indore, ladies gym Indore, women-only gym Khatiwala Tank, ladies fitness center Indore, women's strength training Indore, PCOS workout Indore, post-natal fitness Indore, physiotherapy for women Indore, Zumba classes for women Indore",
     "knowsAbout": ["Strength training for women", "PCOS-friendly exercise", "Post-natal fitness", "Physiotherapy and rehabilitation", "Women's wellness"],
+    "speakable": { "@type": "SpeakableSpecification", "cssSelector": [".hero-answer", ".aeo-card h3", ".aeo-card p"] },
     "aggregateRating": {
       "@type": "AggregateRating",
       "ratingValue": "5.0",
@@ -308,7 +310,10 @@
         </div>
 
         <div class="hero-art reveal" data-delay="1" aria-hidden="false">
-          <img class="hero-art__photo" src="assets/img/hero.jpg" alt="Women strength training together at ZEVA studio" width="1400" height="900" loading="eager" decoding="async" fetchpriority="high" />
+          <picture>
+            <source srcset="assets/img/hero.webp" type="image/webp" />
+            <img class="hero-art__photo" src="assets/img/hero.jpg" alt="Women strength training together at ZEVA women-only studio in Indore" width="1400" height="900" loading="eager" decoding="async" fetchpriority="high" />
+          </picture>
           <div class="hero-art__overlay"></div>
           <div class="hero-art__word">ZEVA</div>
           <div class="hero-art__orb"></div>
@@ -670,6 +675,23 @@
         <p class="note center reveal">Not sure about your route? <a href="https://www.google.com/maps/dir/?api=1&amp;destination=22.6953898,75.8598368" target="_blank" rel="noopener" data-track="directions">Open directions in Google Maps</a> or call <a href="tel:+919981845253" onclick="return gtag_report_conversion('tel:+919981845253')" data-track="call">+91 99818 45253</a>.</p>
       </div>
     </section>
+
+    <!-- Entity summary (GEO: clean facts for AI answer engines) -->
+    <section class="section section--tight" id="about-zeva">
+      <div class="container">
+        <div class="entity-card reveal">
+          <h2>About ZEVA, in one paragraph</h2>
+          <p><strong>ZEVA Women's Fitness &amp; Wellness Studio</strong> is a 100% women-only gym in Indore, located on the first floor above the Zepto store at Plot No. 796, Khatiwala Tank, Scheme No. 44, Indore 452014 — about five minutes from MG Road. Open Monday–Saturday 6 am–9 pm and Sunday 7 am–12 pm. It offers strength training, yoga and mobility, Zumba, physiotherapy and rehab, personal training, functional training, cardio and weight-loss coaching, all led by female coaches. It is rated 5.0 out of 5 from 68+ Google reviews and offers a free trial session. Call or WhatsApp <a href="tel:+919981845253" onclick="return gtag_report_conversion('tel:+919981845253')" data-track="call">+91 99818 45253</a> to book.</p>
+          <ul class="entity-facts">
+            <li><span>Type</span><strong>Women-only gym &amp; wellness studio</strong></li>
+            <li><span>Area</span><strong>Khatiwala Tank, Indore 452014</strong></li>
+            <li><span>Hours</span><strong>Mon–Sat 6 am–9 pm · Sun 7 am–12 pm</strong></li>
+            <li><span>Rating</span><strong>5.0 ★ (68+ reviews)</strong></li>
+            <li><span>Trial</span><strong>Free first session</strong></li>
+          </ul>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
@@ -735,6 +757,6 @@
     </div>
   </footer>
 
-  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/main.min.js" defer></script>
 </body>
 </html>
