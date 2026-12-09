@@ -164,6 +164,13 @@
 
       var url = "https://wa.me/" + STUDIO_WHATSAPP + "?text=" + encodeURIComponent(lines.join("\n"));
       window.open(url, "_blank", "noopener");
+
+      /* Ads conversion — a completed enquiry form is the strongest lead signal
+         on the site, so it must reach Google Ads, not just GA4. */
+      var formLabel = (window.ZEVA_TRACK || {}).form;
+      if (typeof window.gtag === "function" && formLabel) {
+        window.gtag("event", "conversion", { send_to: formLabel, event_category: "contact", event_label: "enquiry_form" });
+      }
       if (typeof window.gtag === "function") {
         window.gtag("event", "trial_form_submit", { event_category: "lead", event_label: "enquiry_form" });
       }
@@ -240,16 +247,22 @@
      onclick. That inline call is the Ads conversion. This listener must NOT
      fire a second conversion for "call", or every phone click counts twice and
      the account's conversion numbers become meaningless (and Smart Bidding
-     optimises for inflated volume instead of real leads). */
+     optimises for inflated volume instead of real leads).
+
+     Directions clicks are NOT a conversion: getting directions is a weak-intent
+     signal (often a local resident checking distance) and counting it would
+     teach Smart Bidding to buy cheap, low-intent traffic. It stays GA4-only. */
   var ZEVA_TRACK = window.ZEVA_TRACK || {};
+  var ADS_CONVERSION_ACTIONS = { whatsapp: 1 };
   document.addEventListener("click", function (e) {
     var el = e.target.closest ? e.target.closest("[data-track]") : null;
     if (!el) return;
     var action = el.getAttribute("data-track");
     var sendTo = ZEVA_TRACK[action];
 
-    // Tel: conversions are fired inline (gtag_report_conversion). Skip here.
-    if (action !== "call" && typeof window.gtag === "function" && sendTo) {
+    // Tel: fires inline (gtag_report_conversion). Everything except WhatsApp
+    // is deliberately excluded from Ads conversions here.
+    if (ADS_CONVERSION_ACTIONS[action] && typeof window.gtag === "function" && sendTo) {
       window.gtag("event", "conversion", { send_to: sendTo, event_category: "contact", event_label: action });
     }
 
