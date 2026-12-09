@@ -7,3 +7,12 @@ Thumbs.db
 
 # Local preview tooling
 *.log
+
+# local debugging helpers
+_cdp*.js
+_tab.js
+_shot.js
+_realclick.js
+_rebuild.js
+_fix*.js
+_cdpmulti.js
