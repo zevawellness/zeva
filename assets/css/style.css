@@ -2035,3 +2035,8 @@ form[data-whatsapp-form] input, form[data-whatsapp-form] select, form[data-whats
 @media (max-width: 760px) {
   .offer-strip { font-size: 0.82rem; line-height: 1.45; padding: 0.55rem 0.8rem; }
 }
+
+/* Audit fix: keep phone number unbroken on mobile offer strip */
+@media (max-width: 760px) {
+  .offer-strip a { white-space: nowrap; }
+}
