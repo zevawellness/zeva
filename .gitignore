@@ -16,3 +16,6 @@ _realclick.js
 _rebuild.js
 _fix*.js
 _cdpmulti.js
+
+# local Chrome/CDP debug helpers
+/_*.js

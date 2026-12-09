@@ -114,7 +114,7 @@ Educational, not medical advice — check with your doctor, then let our coaches
 ### Update 7 — Results / social proof
 **Title:** Rated 5.0 by our members
 **Body:**
-68+ women have reviewed ZEVA on Google — and we're rated 5.0. Real members, real sessions, real progress (shared only with permission).
+89 women have reviewed ZEVA on Google — and we're rated 5.0. Real members, real sessions, real progress (shared only with permission).
 
 Curious? Book a free trial and see the space for yourself.
 **CTA:** Book / WhatsApp
