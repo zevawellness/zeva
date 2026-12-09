@@ -28,3 +28,14 @@ _Updated: 9 Dec 2026 (live account work in owner's logged-in Chrome)_
 4. **Add women-only photos** to site + GBP — current hero photo also shows a male trainee; a women-training shot will match the positioning better.
 5. **Before enabling the paused Search campaign:** fix its final URL (still stale `zeva-indore.surge.sh`) → `https://zevawellness.github.io/zeva/?utm_source=google&utm_medium=cpc&utm_campaign=zeva_indore_2026`.
 6. **In 7 days:** check Ads → Conversions (new label) + GSC Pages indexed count; expect indexing to climb from 1 toward 12.
+
+---
+
+## Addendum — Claude SEO audit + lead pages + 3D design (9 Dec 2026, evening)
+
+- **Full Claude SEO audit (13 agents): score 68/100** — reports in `zeva-audit/FULL-AUDIT-REPORT.md` + `ACTION-PLAN.md` + `audit-data.json` (validator PASS), fixes in `zeva-audit/fixes/`.
+- **Code fixes deployed + live-verified:** schema truthfulness (dropped invisible FAQPages, fictitious BreadcrumbList/QAPage/SearchAction; @id graph repaired; inner-page schema + visible crumbs), contact Sunday hours + pricing freeze contradictions fixed, GTM duplicate loader removed (single gtag Ads+GA4 path — conversions verified still flowing, 271 by evening), async fonts, hero reveal off, contrast/tablet/form fixes + phone validation.
+- **4 new lead pages live + indexing requested (all SUCCESS):** `free-trial.html` (date/slot picker → WhatsApp, visible FAQ), `khatiwala-tank.html` (locality: parking, map, hours, FAQ), `pcos-programme.html`, `post-natal-programme.html` (disclaimers, WhatsApp CTAs). Nav "Book a free trial" now points to free-trial page site-wide; sitemap 16 URLs resubmitted in GSC.
+- **3D scroll design:** perspective curtain reveals (rotateX/rotateY variants), [data-tilt] 3D cards on programme/step cards (pointer-fine only, reduced-motion safe), parallax depth orbs in hero, depth grids + card lift, themed rose scrollbar, section heading accent bars. Impeccable detector: clean.
+- **Live ads (evening check):** PMax "indore new" only running campaign — ₹825.47 spend (1–9 Dec), 1,134 clicks, 271 conversions (~₹3.05/conv), underspending ₹250/day budget, **prepaid balance low warning still active**.
+- **Still owner-side:** top up Ads balance; create root user-site repo (`zeva-audit/fixes/03-robots-root.txt`); manual paused-Search-ad fix (strings in `fixes/05-copy-and-offsite.md` — surge.sh URL + Pilates/gynae copy); Magicpin claim/fix (wrong category + WhatsApp leak); women-only photos to replace hero; GBP dashboard confirm; guide expansion with named reviewers (TO CONFIRM list in `fixes/README.md`). Recheck: **2027-01-08**.
