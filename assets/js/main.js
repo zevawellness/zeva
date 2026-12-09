@@ -234,16 +234,25 @@
   /* 9. Conversion event hooks -------------------------------------------- */
   /* Every Call / WhatsApp / Directions CTA carries data-track="...".
      The Google Ads tag (gtag.js) is loaded in <head>; this fires the right
-     conversion label per action. Labels are set in ZEVA_TRACK below. */
+     conversion label per action. Labels are set in ZEVA_TRACK below.
+
+     IMPORTANT: tel: links ALSO fire gtag_report_conversion() from their inline
+     onclick. That inline call is the Ads conversion. This listener must NOT
+     fire a second conversion for "call", or every phone click counts twice and
+     the account's conversion numbers become meaningless (and Smart Bidding
+     optimises for inflated volume instead of real leads). */
   var ZEVA_TRACK = window.ZEVA_TRACK || {};
   document.addEventListener("click", function (e) {
     var el = e.target.closest ? e.target.closest("[data-track]") : null;
     if (!el) return;
     var action = el.getAttribute("data-track");
     var sendTo = ZEVA_TRACK[action];
-    if (typeof window.gtag === "function" && sendTo) {
+
+    // Tel: conversions are fired inline (gtag_report_conversion). Skip here.
+    if (action !== "call" && typeof window.gtag === "function" && sendTo) {
       window.gtag("event", "conversion", { send_to: sendTo, event_category: "contact", event_label: action });
     }
+
     /* GA4 events (G-DRYV3XCVF6) — also pushed to dataLayer for GTM */
     if (typeof window.gtag === "function") {
       if (action === "whatsapp") window.gtag("event", "whatsapp_click", { event_category: "contact", event_label: "whatsapp" });
