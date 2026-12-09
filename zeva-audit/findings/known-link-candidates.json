@@ -1,0 +1,4 @@
+[
+  {"source_url": "https://www.instagram.com/zeva.in._/", "note": "Claimed in homepage schema sameAs and footer @zeva.in._ link (raw/homepage.html). Outbound from site observed; inbound bio link to be verified, not assumed."},
+  {"source_url": "https://www.google.com/maps?cid=4506405204382723486", "note": "GBP listing referenced as hasMap in ExerciseGym schema and 'Read reviews' link in raw/homepage.html. Website-field link to be verified, not assumed."}
+]

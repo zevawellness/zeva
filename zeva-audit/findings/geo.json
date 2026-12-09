@@ -1,0 +1,103 @@
+{
+  "url": "https://zevawellness.github.io/zeva/",
+  "tested_date": "2026-12-09",
+  "recheck_date": "2027-01-08",
+  "geo_readiness_score": {
+    "total": 67,
+    "note": "Heuristic checklist score only; not a predicted citation rate. No numeric platform visibility scores (no paid measurement tool).",
+    "dimensions": [
+      { "dimension": "Citability", "weight_pct": 25, "score": 21 },
+      { "dimension": "Structural Readability", "weight_pct": 20, "score": 17 },
+      { "dimension": "Multi-Modal Content", "weight_pct": 15, "score": 7 },
+      { "dimension": "Authority & Brand Signals", "weight_pct": 20, "score": 10 },
+      { "dimension": "Technical Accessibility", "weight_pct": 20, "score": 12 }
+    ]
+  },
+  "ai_crawler_access": {
+    "robots_subpath_url": "https://zevawellness.github.io/zeva/robots.txt",
+    "robots_root_url": "https://zevawellness.github.io/robots.txt",
+    "robots_root_status": 404,
+    "critical_note": "Subpath robots.txt is not fetched by RFC9309-compliant crawlers (host-root only). Allowlist is inoperative; effective access is allow-by-default. Making rules operative requires robots.txt in the zevawellness.github.io root repo.",
+    "rsl_1_0": "not_declared",
+    "bots": [
+      { "bot": "OAI-SearchBot", "capability": "ChatGPT Search", "subpath_rule": "Allow", "effective": "allowed_by_default_root_404" },
+      { "bot": "ChatGPT-User", "capability": "ChatGPT user-triggered fetch", "subpath_rule": "Allow", "effective": "allowed_by_default_root_404" },
+      { "bot": "GPTBot", "capability": "OpenAI training (not ChatGPT Search)", "subpath_rule": "Allow", "effective": "allowed_by_default_root_404" },
+      { "bot": "PerplexityBot", "capability": "Perplexity search", "subpath_rule": "Allow", "effective": "allowed_by_default_root_404" },
+      { "bot": "Claude-SearchBot", "capability": "Claude search", "subpath_rule": "not_listed_fallback_*", "effective": "allowed_by_default_root_404", "gap": "add explicit rule" },
+      { "bot": "ClaudeBot", "capability": "Anthropic training (not Claude search)", "subpath_rule": "Allow", "effective": "allowed_by_default_root_404" },
+      { "bot": "Googlebot", "capability": "Google Search / AI Overviews", "subpath_rule": "not_listed_fallback_*_plus_meta_index_follow", "effective": "allowed_by_default_root_404" },
+      { "bot": "Google-Extended", "capability": "Gemini/Vertex training+grounding; Search gen-AI model training (not AIO inclusion)", "subpath_rule": "Allow", "effective": "allowed_by_default_root_404" },
+      { "bot": "Applebot", "capability": "Siri/Spotlight/Safari discoverability", "subpath_rule": "Allow", "effective": "allowed_by_default_root_404" },
+      { "bot": "Applebot-Extended", "capability": "Apple Intelligence training only", "subpath_rule": "Allow", "effective": "allowed_by_default_root_404" },
+      { "bot": "Bingbot", "capability": "Bing index / Copilot feed", "subpath_rule": "Allow", "effective": "allowed_by_default_root_404" },
+      { "bot": "Google-InspectionTool", "capability": "GSC inspection", "subpath_rule": "Allow", "effective": "allowed_by_default_root_404" },
+      { "bot": "CCBot", "capability": "Common Crawl training corpus", "subpath_rule": "not_listed", "effective": "allowed_by_default_root_404" },
+      { "bot": "cohere-ai", "capability": "Cohere training", "subpath_rule": "not_listed", "effective": "allowed_by_default_root_404" }
+    ]
+  },
+  "llms_files": {
+    "llms_txt": { "status": "present_accurate", "gaps": ["no geo coordinates", "no Google Maps CID link"] },
+    "llms_full_txt": { "status": "present_one_stale_fact", "contradiction": "states 'more than 68 Google reviews' vs verified 89" },
+    "ai_txt": { "status": "present_accurate", "gaps": ["no geo coordinates"] },
+    "ai_gaming_directives_found": false,
+    "note": "No Google Search ranking weight for llms.txt; no prompt-like instructions in any file."
+  },
+  "citability": {
+    "extracted_text_words": 798,
+    "rendering": "SSR static HTML (GitHub Pages), is_spa false, mode raw",
+    "passages": [
+      { "type": "hero_quick_answer", "words": 41, "assessment": "excellent self-contained what/where/services/hours/contact" },
+      { "type": "aeo_card", "words": 32, "example": "Is there a women-only gym in Indore? Yes-first answer" },
+      { "type": "aeo_cards_range", "words": "21-45 each x8" },
+      { "type": "closing_entity_paragraph", "words": 99, "assessment": "near-ideal standalone entity summary" }
+    ],
+    "weaknesses": ["stats lack dated source attribution beyond 'Google reviews'", "no author/visible dates (datePublished count 0 in homepage HTML)", "priceRange schema mojibake", "self-answering QAPage 'best women-only gym' watch item"]
+  },
+  "assistant_visibility": {
+    "label": "Search & Entity Grounding Check (WebSearch Proxy)",
+    "is_live_assistant_snapshot": false,
+    "tool_failure": "WebSearch HTTP 402 on all attempts; supplementary search-page fetches bot-blocked (DDG captcha, Brave 429, Bing empty body, Google interstitial, Ecosia 403). appeared/domain_cited recorded as null, not inferred.",
+    "disclaimer": "LLM and AI-search responses are non-deterministic, model-dependent, and vary by geography and session; a 5-6 query snapshot is directional evidence, not a fixed ranking metric.",
+    "queries": [
+      { "query": "ZEVA Indore reviews women only gym Khatiwala Tank", "query_type": "Brand", "appeared": null, "domain_cited": null, "sources_cited": [], "factual_errors": "n/a - WebSearch HTTP 402, no results returned" },
+      { "query": "ZEVA Indore reviews", "query_type": "Brand", "appeared": null, "domain_cited": null, "sources_cited": [], "factual_errors": "n/a - WebSearch HTTP 402" },
+      { "query": "ZEVA Women's Fitness & Wellness Studio Indore", "query_type": "Brand", "appeared": null, "domain_cited": null, "sources_cited": [], "factual_errors": "n/a - WebSearch HTTP 402" },
+      { "query": "women only gym Indore", "query_type": "Category", "appeared": null, "domain_cited": null, "sources_cited": [], "factual_errors": "n/a - WebSearch HTTP 402" },
+      { "query": "best ladies gym Khatiwala Tank Indore", "query_type": "Category", "appeared": null, "domain_cited": null, "sources_cited": [], "factual_errors": "n/a - WebSearch HTTP 402" },
+      { "query": "women only gym near MG Road Indore free trial", "query_type": "Use-Case", "appeared": null, "domain_cited": null, "sources_cited": [], "factual_errors": "n/a - WebSearch HTTP 402" },
+      { "query": "gym for women with PCOS postnatal Indore", "query_type": "Use-Case", "appeared": null, "domain_cited": null, "sources_cited": [], "factual_errors": "n/a - WebSearch HTTP 402" }
+    ]
+  },
+  "offsite_entity": {
+    "matrix": [
+      { "platform": "Instagram", "url": "https://www.instagram.com/zeva.in._/", "links_to_site": "unverified_in_fetched_bio", "name_match": "partial_short_form", "facts_status": "partial_address_matches", "notes": "Handle matches sameAs exactly. Bio head 'ZEVA-Women-only gym in Indore', 'Plot no. 796, Khatiwala Tank,' then truncated. 598 followers, active Nov-Dec 2026." },
+      { "platform": "GitHub profile", "url": "https://github.com/zevawellness", "links_to_site": false, "name_match": "weak_display_name_only", "facts_status": "none_stated", "notes": "No website URL, bio, canonical name, address or phone visible." },
+      { "platform": "GitHub repo", "url": "https://github.com/zevawellness/zeva", "links_to_site": "site_source_repo", "name_match": "close_variant", "facts_status": "n/a", "notes": "Description: ZEVA - Women's fitness & wellness studio, Indore (website)" },
+      { "platform": "Google Business Profile / Maps", "url": "https://www.google.com/maps?cid=4506405204382723486", "links_to_site": "n/a_listing", "name_match": "unverified_js_page", "facts_status": "unverified_js_page", "notes": "hasMap in schema; HTTP 200 but JS-rendered, no static name/hours extraction; no mismatch observed." },
+      { "platform": "YouTube/X/LinkedIn/Wikipedia/Reddit", "url": null, "links_to_site": null, "name_match": "not_found", "facts_status": "not_found", "notes": "Not in sameAs; guessed handles 404 and unverified. Absence neutral - high-correlation mention surfaces currently unbuilt." }
+    ],
+    "fact_contradictions": [
+      "Review count: llms-full.txt 'more than 68 Google reviews' vs verified 89 (homepage meta/schema/text, llms.txt, ai.txt)",
+      "GitHub profile: no canonical name or website link (entity resolution gap)",
+      "Instagram short display name vs canonical full name; truncated bio address",
+      "ExerciseGym priceRange mojibake in raw HTML"
+    ],
+    "consistent_facts": "Name, address (Plot 796 Khatiwala Tank Scheme 44 Indore 452014), phone +91 99818 45253, hours Mon-Sat 6-21 Sun 7-12, geo 22.6953898,75.8598368 consistent across homepage schema/text, llms.txt, ai.txt, llms-full.txt (except review count above)."
+  },
+  "platform_readiness_qualitative": {
+    "google_aio": "ready_by_default_allow_SSR_FAQ_AEO_no_blockers",
+    "chatgpt_search": "ready_OAI-SearchBot_allowed_by_default",
+    "perplexity": "ready_PerplexityBot_allowed_by_default",
+    "claude_search": "allowed_by_default_only_explicit_Claude-SearchBot_rule_missing",
+    "bing_copilot": "ready_Bingbot_allowed_msvalidate_present",
+    "numeric_scores": null
+  },
+  "top_recommendations": [
+    { "rank": 1, "action": "Fix llms-full.txt 68->89 reviews; fix priceRange UTF-8", "surface": "Codebase/CMS", "effort": "Low" },
+    { "rank": 2, "action": "Root-repo robots.txt decision (operative allowlist incl. explicit Claude-SearchBot; explicit CCBot/cohere-ai/training policy) or accept default-allow", "surface": "Codebase/CMS", "effort": "Medium" },
+    { "rank": 3, "action": "Add geo coordinates + Maps CID to llms.txt; coordinates to ai.txt", "surface": "Codebase/CMS", "effort": "Low" },
+    { "rank": 4, "action": "GitHub profile website+bio with canonical name/address/phone; complete Instagram bio; add verified GitHub/GBP to sameAs", "surface": "Off-Site Accounts", "effort": "Low" },
+    { "rank": 5, "action": "Build YouTube presence with captioned transcripts, guide bylines/dates, service-page images; re-run grounding queries 2027-01-08", "surface": "Codebase/CMS + Off-Site Accounts", "effort": "Medium" }
+  ]
+}

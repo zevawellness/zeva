@@ -1,0 +1,83 @@
+{
+  "target_url": "https://zevawellness.github.io/zeva/",
+  "host": "zevawellness.github.io",
+  "path": "/zeva/",
+  "canonical": "https://zevawellness.github.io/zeva/",
+  "tier": 0,
+  "tier_description": "Basic (Common Crawl + Verify only). Moz, Bing, Keywords Everywhere unavailable (backlinks_auth.py --check --json, 2026-12-09). No orchestrator-passed DataForSEO data.",
+  "score": null,
+  "score_status": "INSUFFICIENT DATA - Not Assessed",
+  "total_factors": 7,
+  "factors_with_data": 0,
+  "factors_scored": [],
+  "factors_skipped": [
+    "referring_domain_count (20%, needs DataForSEO/Moz)",
+    "domain_quality_distribution (20%, needs DataForSEO/Moz)",
+    "anchor_text_naturalness (15%, needs DataForSEO/Moz/Bing)",
+    "toxic_link_ratio (20%, needs DataForSEO/Moz spam)",
+    "link_velocity_trend (10%, DataForSEO only)",
+    "follow_nofollow_ratio (5%, needs DataForSEO/Bing)",
+    "geographic_relevance (10%, needs DataForSEO/Bing)"
+  ],
+  "common_crawl": {
+    "domain": "zevawellness.github.io",
+    "in_crawl": false,
+    "in_rankings": false,
+    "pagerank": null,
+    "pagerank_rank": null,
+    "harmonic_centrality": null,
+    "harmonic_centrality_rank": null,
+    "n_hosts": null,
+    "note": "Domain not found in Common Crawl data. It may be too new, too small, or not yet crawled. NOT interpretable as low authority.",
+    "release": "cc-main-2026-sep-oct-nov",
+    "timestamp": "2026-12-09T16:56:23Z",
+    "source": "Common Crawl (confidence: 0.50)"
+  },
+  "verification": {
+    "source": "Verify crawler (confidence: 0.95 for status)",
+    "timestamp": "2026-12-09T16:54:27Z",
+    "summary": {"total": 2, "verified": 0, "lost": 0, "moved": 0, "link_removed": 0, "unverifiable_js": 2, "exists": 0, "server_error": 0, "error": 0},
+    "results": [
+      {"source_url": "https://www.instagram.com/zeva.in._/", "entity": "Instagram @zeva.in._", "status": "unverifiable_js", "http_status": 200, "target_found": null, "page_nofollow": false},
+      {"source_url": "https://www.google.com/maps?cid=4506405204382723486", "entity": "Google Business Profile", "status": "unverifiable_js", "http_status": 200, "target_found": null, "page_nofollow": false}
+    ],
+    "interpretation": "JS-rendered pages; a link to the canonical URL may exist but cannot be confirmed via HTTP GET. Neither entity is counted as a verified referring domain. Manual browser check required."
+  },
+  "referring_domains_verified": [],
+  "claimed_entities_unconfirmed": [
+    "instagram.com (@zeva.in._)",
+    "google.com/maps GBP (cid=4506405204382723486)"
+  ],
+  "outbound_observed": {
+    "source": "Parsed (confidence: 0.95), raw/homepage.html",
+    "external_anchor_tags": 8,
+    "external_domains": {"wa.me": 3, "google.com/maps/dir": 3, "google.com/maps?cid": 1, "instagram.com": 1},
+    "schema_sameAs": ["https://www.instagram.com/zeva.in._/"],
+    "schema_hasMap": "https://www.google.com/maps?cid=4506405204382723486",
+    "h1": "Strong is a feeling. Let's build it."
+  },
+  "backlink_kit_plan_vs_observed": {
+    "source_file": "zeva-website/BACKLINK-KIT.md",
+    "kit_status_all_rows": "unchecked (☐); submission tracker empty",
+    "tier1_planned_not_observed": ["Bing Places", "Apple Maps", "Justdial", "Sulekha", "Facebook Page"],
+    "tier1_claimed_entities": ["Google Business Profile (link unconfirmed)", "Instagram @zeva.in._ (link unconfirmed)"],
+    "tier2_planned_not_observed": ["IndiaMART", "Yellow Pages India", "IndiaBizList/IndianYellowPages", "Cybo", "Yelp India", "Foursquare", "MapQuest"],
+    "tier3_planned_not_observed": ["Indore women's fitness blogs", "local 'best gyms in Indore' lists", "influencer/mom-blogger roundups", "Eventbrite/workshop listings"],
+    "tier4_earned_planned": ["local press mentions", "partnership cross-links", "event sponsorship links", "guest posts (e.g. PCOS strength guide)"]
+  },
+  "github_io_limitations": [
+    "Domain-level tools (Common Crawl as run; Moz/Bing if later added) aggregate at host zevawellness.github.io and cannot isolate /zeva/ path equity from other paths on the same host.",
+    "All citations must use exact canonical https://zevawellness.github.io/zeva/ ; duplicate /zeva/index.html URL is live (crawl-summary) and would fragment signal if linked.",
+    "Host-root robots.txt 404 in crawl corpus while a path-level robots file exists; crawlers read host-root only (seo-technical scope).",
+    "Custom domain is a long-term strategic option for host-level metrics/cleaner citation URLs, not a current defect."
+  ],
+  "findings": [
+    {"priority": "High", "title": "0 verified inbound links; GBP + Instagram links unconfirmable via HTTP (unverifiable_js, both 200)", "source": "Verify (0.95)", "detail": "Manual browser check needed for GBP Website field and Instagram bio link; do not count as referring domains until confirmed."},
+    {"priority": "High", "title": "BACKLINK-KIT Tier 1-4 targets are plan-only (all ☐, tracker empty, no URLs in schema/homepage)", "source": "Parsed (0.95) + BACKLINK-KIT.md", "detail": "Execute kit §10: Bing Places import, Justdial, Sulekha, Facebook; then Apple Maps/IndiaMART. Log URLs in §7 tracker, then wire real URLs into sameAs per §9."},
+    {"priority": "Medium", "title": "Anchor text, toxicity, follow ratio, velocity, geo relevance not measured at Tier 0", "source": "not-assessed", "detail": "No claim made. Requires Moz (free key) or DataForSEO via orchestrator when link volume justifies it."},
+    {"priority": "Medium", "title": "Canonical fragmentation risk: /zeva/ and /zeva/index.html both resolve with identical title/H1", "source": "Parsed (0.95), raw/crawl-summary.json", "detail": "Use exact canonical trailing-slash URL in every listing/profile."},
+    {"priority": "Low", "title": "Common Crawl: host not in crawl/rankings (cc-main-2026-sep-oct-nov)", "source": "Common Crawl (0.50)", "detail": "Coverage/newness artifact, not low authority. Re-check in a future release after citations are live."}
+  ],
+  "validation": {"tool": "validate_backlink_report.py", "status": "PASS", "errors": 0, "warnings": 0, "infos": 1, "info": "CC domain not found - do not interpret as low authority", "report_data": "findings/report_data.json"},
+  "generated_at": "2026-12-09T16:56:23Z"
+}

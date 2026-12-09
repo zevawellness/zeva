@@ -1,0 +1,88 @@
+{
+  "category": "Sitemap",
+  "target_sitemap": "https://zevawellness.github.io/zeva/sitemap.xml",
+  "audit_date": "2026-12-09",
+  "context_given": "Sitemap re-submitted in GSC 9 Dec 2026 after an earlier fetch failure; 11/12 pages had Request Indexing submitted same day.",
+  "raw_inputs_reused": ["raw/robots.txt", "raw/sitemap-discovery.json", "raw/crawl-summary.json", "raw/homepage.json"],
+  "script_discovery": {
+    "command": "claude-seo.ps1 run sitemap_discovery.py <url> --expand --json",
+    "target_normalized_by_script": "https://zevawellness.github.io",
+    "declared": [],
+    "found": [],
+    "checked": [
+      {"url": "https://zevawellness.github.io/sitemap.xml", "status_code": 404, "valid": false, "error": "HTTP 404"},
+      {"url": "https://zevawellness.github.io/sitemap_index.xml", "status_code": 404, "valid": false, "error": "HTTP 404"},
+      {"url": "https://zevawellness.github.io/sitemap-index.xml", "status_code": 404, "valid": false, "error": "HTTP 404"},
+      {"url": "https://zevawellness.github.io/wp-sitemap.xml", "status_code": 404, "valid": false, "error": "HTTP 404"}
+    ],
+    "warnings": ["robots.txt returned HTTP 404"],
+    "expanded": {"files": [], "totals": {"sitemap_files": 0, "total_urls": 0, "unique_urls": 0, "duplicates_within_files": 0, "duplicates_across_files": 0, "invalid_locs": 0}, "truncated": false},
+    "interpretation": "Script normalises to host origin and loses /zeva/ subpath; declared failure retained as finding F1. Not evidence about the task URL, verified directly below."
+  },
+  "direct_verification": {
+    "url": "https://zevawellness.github.io/zeva/sitemap.xml",
+    "status_code": 200,
+    "content_type": "application/xml",
+    "bytes": 2306,
+    "last_modified_header": "Wed, 09 Dec 2026 16:22:46 GMT",
+    "xml_valid": true,
+    "root": "urlset",
+    "namespace": "http://www.sitemaps.org/schemas/sitemap/0.9",
+    "image_namespace": "http://www.google.com/schemas/sitemap-image/1.1",
+    "url_count": 12,
+    "unique_urls": 12,
+    "duplicate_count": 0,
+    "invalid_loc_count": 0,
+    "cross_host_count": 0,
+    "is_index": false,
+    "limits": {"max_urls_per_file": 50000, "pass": true, "max_bytes_uncompressed": 52428800, "pass_bytes": true}
+  },
+  "urls": [
+    {"loc": "https://zevawellness.github.io/zeva/", "lastmod": "2026-12-05", "changefreq": "weekly", "priority": "1.0", "image_loc": "https://zevawellness.github.io/zeva/assets/img/hero.jpg", "image_title": "Women strength training at ZEVA, a women-only gym in Indore", "status": 200, "final_url": "https://zevawellness.github.io/zeva/", "canonical": "https://zevawellness.github.io/zeva/", "robots_meta": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1", "http_last_modified": "Wed, 09 Dec 2026 16:22:46 GMT"},
+    {"loc": "https://zevawellness.github.io/zeva/services.html", "lastmod": "2026-12-05", "changefreq": "monthly", "priority": "0.9", "status": 200, "final_url": "https://zevawellness.github.io/zeva/services.html", "canonical": "https://zevawellness.github.io/zeva/services.html", "robots_meta": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"},
+    {"loc": "https://zevawellness.github.io/zeva/pricing.html", "lastmod": "2026-12-05", "changefreq": "monthly", "priority": "0.9", "status": 200, "final_url": "https://zevawellness.github.io/zeva/pricing.html", "canonical": "https://zevawellness.github.io/zeva/pricing.html", "robots_meta": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1", "note": "200 on retry after one transient request abort"},
+    {"loc": "https://zevawellness.github.io/zeva/contact.html", "lastmod": "2026-12-05", "changefreq": "monthly", "priority": "0.9", "status": 200, "canonical": "https://zevawellness.github.io/zeva/contact.html", "robots_meta": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"},
+    {"loc": "https://zevawellness.github.io/zeva/guides.html", "lastmod": "2026-12-05", "changefreq": "weekly", "priority": "0.8", "status": 200, "canonical": "https://zevawellness.github.io/zeva/guides.html", "robots_meta": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"},
+    {"loc": "https://zevawellness.github.io/zeva/guide-first-gym.html", "lastmod": "2026-12-05", "changefreq": "monthly", "priority": "0.8", "status": 200, "canonical": "https://zevawellness.github.io/zeva/guide-first-gym.html", "robots_meta": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"},
+    {"loc": "https://zevawellness.github.io/zeva/guide-pcos-training.html", "lastmod": "2026-12-05", "changefreq": "monthly", "priority": "0.8", "status": 200, "canonical": "https://zevawellness.github.io/zeva/guide-pcos-training.html", "robots_meta": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"},
+    {"loc": "https://zevawellness.github.io/zeva/guide-postnatal.html", "lastmod": "2026-12-05", "changefreq": "monthly", "priority": "0.8", "status": 200, "canonical": "https://zevawellness.github.io/zeva/guide-postnatal.html", "robots_meta": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"},
+    {"loc": "https://zevawellness.github.io/zeva/guide-women-only-gym.html", "lastmod": "2026-12-05", "changefreq": "monthly", "priority": "0.8", "status": 200, "canonical": "https://zevawellness.github.io/zeva/guide-women-only-gym.html", "robots_meta": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"},
+    {"loc": "https://zevawellness.github.io/zeva/about.html", "lastmod": "2026-12-05", "changefreq": "monthly", "priority": "0.8", "status": 200, "canonical": "https://zevawellness.github.io/zeva/about.html", "robots_meta": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"},
+    {"loc": "https://zevawellness.github.io/zeva/privacy.html", "lastmod": "2026-12-05", "changefreq": "yearly", "priority": "0.2", "status": 200, "canonical": "https://zevawellness.github.io/zeva/privacy.html", "robots_meta": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"},
+    {"loc": "https://zevawellness.github.io/zeva/terms.html", "lastmod": "2026-12-05", "changefreq": "yearly", "priority": "0.2", "status": 200, "canonical": "https://zevawellness.github.io/zeva/terms.html", "robots_meta": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"}
+  ],
+  "completeness": {
+    "scope_pages_checked": ["index", "about", "services", "pricing", "contact", "guides", "guide-first-gym", "guide-pcos-training", "guide-postnatal", "guide-women-only-gym", "privacy", "terms"],
+    "present_in_sitemap": 12,
+    "missing_pages_not_in_sitemap": [],
+    "extra_pages_404_redirect_or_noindex": [],
+    "crawl_reference": {"pages_crawled": 13, "all_status_200": true, "orphan_urls": [], "orphans_verified": true, "sitemap_urls_count_in_crawl": 0, "robots_status_in_crawl": "unavailable_4xx", "note": "crawl-summary sitemap count 0 reflects root-only discovery; page-by-page comparison used instead"},
+    "correctly_excluded_duplicate": {"url": "https://zevawellness.github.io/zeva/index.html", "status": 200, "canonical": "https://zevawellness.github.io/zeva/", "in_sitemap": false, "reason": "canonical duplicate of /zeva/ which is in sitemap"}
+  },
+  "canonical_alignment": {"checked": 12, "matched": 12, "mismatches": []},
+  "lastmod": {"present_count": 12, "invalid_count": 0, "most_common": "2026-12-05", "identical_share": 1.0, "oldest": "2026-12-05", "newest": "2026-12-05", "http_last_modified_all_pages": "Wed, 09 Dec 2026 16:22:46 GMT", "verdict": "valid form, boilerplate/build-date accuracy fail (Low)"},
+  "deprecated_tags": {"priority_count": 12, "changefreq_count": 12, "verdict": "ignored by Google (Info)"},
+  "image_sitemap": {
+    "entries": 1,
+    "homepage_image": {"loc": "https://zevawellness.github.io/zeva/assets/img/hero.jpg", "status": 200, "content_type": "image/jpeg", "bytes": 201124},
+    "missing_declared": [{"loc": "https://zevawellness.github.io/zeva/assets/img/hero.webp", "status": 200, "content_type": "image/webp", "bytes": 96272, "note": "homepage <source>/preload image, not in image sitemap"}],
+    "other_pages_images_total": 0,
+    "title_vs_alt": "sitemap image:title paraphrases on-page alt; cosmetic"
+  },
+  "robots": {
+    "subpath_robots": {"url": "https://zevawellness.github.io/zeva/robots.txt", "status": 200, "bytes": 590, "sitemap_directive_line": "Sitemap: https://zevawellness.github.io/zeva/sitemap.xml", "stored_at": "raw/robots.txt:35"},
+    "root_robots": {"url": "https://zevawellness.github.io/robots.txt", "status": 404},
+    "root_sitemap": {"url": "https://zevawellness.github.io/sitemap.xml", "status": 404},
+    "verdict": "directive textually correct but in subpath file crawlers do not read for this host; root 404 = allow-all, nothing blocked"
+  },
+  "quality_gates": {"location_pages": 0, "warning_threshold_30": "n/a", "hard_stop_50": "n/a", "news_sitemap": null},
+  "findings": [
+    {"id": "F1", "severity": "Medium", "issue": "No host-root sitemap/robots discovery: /sitemap.xml and /robots.txt 404; sitemap_discovery.py found=[] expanded=0 files. Reproduces original fetch-failure pattern for root probes.", "fix": "If root user-site repo controllable, add root robots.txt with Sitemap: https://zevawellness.github.io/zeva/sitemap.xml and/or root sitemap index; otherwise verify GSC (URL-prefix property) reports 12 discovered from the 9 Dec 2026 full-path submission."},
+    {"id": "F2", "severity": "Medium", "issue": "Sitemap directive lives only in /zeva/robots.txt (line 35), which Google/Bing do not read for this host.", "fix": "Same as F1; do not rely on subpath robots for discovery."},
+    {"id": "F3", "severity": "Low", "issue": "lastmod identical 2026-12-05 on 12/12 URLs (share 1.0); all HTTP Last-Modified = 09 Dec 2026 16:22:46 GMT deploy time.", "fix": "Set lastmod only on significant per-page change, or omit."},
+    {"id": "F4", "severity": "Info", "issue": "priority and changefreq on 12/12 URLs; both ignored by Google.", "fix": "Remove both tags."},
+    {"id": "F5", "severity": "Low", "issue": "Image sitemap declares hero.jpg only; hero.webp (actual homepage source/preload) undeclared; image:title paraphrases alt.", "fix": "Add hero.webp entry; align image:title with alt."},
+    {"id": "F6", "severity": "Info", "issue": "Four leaf guides at depth 2 with 1 inlink each rely on sitemap + guides.html for discovery.", "fix": "No sitemap action; optionally add contextual inlinks."}
+  ],
+  "summary": "PASS core: valid XML, 200, 12/12 scope pages present, 0 missing, 0 extra, 12/12 canonical-aligned/indexable/200. Flags: root robots/sitemap 404 makes subpath Sitemap directive ineffective (Medium, mitigated by GSC submission), boilerplate identical lastmod (Low), deprecated priority/changefreq (Info), hero.webp missing from image sitemap (Low)."
+}

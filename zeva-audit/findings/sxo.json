@@ -1,0 +1,104 @@
+{
+  "target": "https://zevawellness.github.io/zeva/",
+  "date": "2026-12-09",
+  "mode": "audit_subagent",
+  "method": {
+    "corpus": "Reused output_dir/raw/ (homepage.html/.json, crawl-summary.json 13 pages); parse_html.py on cached homepage.html; target not re-fetched",
+    "serp_source": "DuckDuckGo Lite kl=in-en proxy top-10s (Google SERP JS-walled; WebSearch HTTP 402 on all attempts; Bing non-localized except PCOS medical corroboration)",
+    "queries_run": [
+      "women only gym indore",
+      "ladies gym indore",
+      "gym near khatiwala tank indore",
+      "free trial gym indore",
+      "pcos workout indore",
+      "post natal gym indore",
+      "women gym scheme 44 indore",
+      "ladies gym indore fees review (question-mining)",
+      "gym near khatiwala tank indore review (question-mining)",
+      "best women gym indore beginners (question-mining)"
+    ]
+  },
+  "sxo_gap_score": 47,
+  "sxo_gap_score_max": 100,
+  "score_note": "SXO Gap Score (alignment), separate from SEO Health Score. 47/100 = 53 points of gap.",
+  "primary_mismatch": {
+    "type": "Distribution mismatch: one Local homepage serves 7 intents; SERP rewards a dedicated page per intent (trial landing, locality landing, PCOS service+content, postnatal service). Brand entity fragmented: Instagram/magicpin/GitHub outrank the website (GitHub repo #2 for 'women gym scheme 44 indore').",
+    "severity_overall": "HIGH",
+    "target_page_type": "Local Page (secondary: Landing Page)",
+    "dominant_serp_intent": "Transactional-local (Local/directory) 5 of 7 queries; informational-medical blog for PCOS; marketplace service for post-natal"
+  },
+  "per_query": [
+    {"query": "women only gym indore", "dominant_type": "Local/directory + social", "target_type": "Local Page", "severity": "MEDIUM", "evidence": ["JustDial x2, Sulekha, IndiaMART directory top-10", "ZEVA website absent; IG #3/#4, magicpin #5/#8", "H1 slogan carries no keyword"]},
+    {"query": "ladies gym indore", "dominant_type": "Directory/Comparison + competitor Local Pages", "target_type": "Local Page", "severity": "MEDIUM", "evidence": ["Always21.in and tathhastu-fitness.in rank as own-domain Local Pages", "'ladies' absent from ZEVA visible copy (schema only)"]},
+    {"query": "gym near khatiwala tank", "dominant_type": "Locality landing/directory pages", "target_type": "Local Page (no locality page)", "severity": "CRITICAL", "evidence": ["FITPASS/JustDial locality pages dominate", "magicpin Pankh Fitness Studio (only for female) same locality ranks", "Robin's Gym 4.4/381 reviews/92 photos in review variant", "ZEVA website absent"]},
+    {"query": "free trial gym indore", "dominant_type": "Dedicated trial Landing Page", "target_type": "Homepage CTA + contact.html", "severity": "HIGH", "evidence": ["Akhada /gym-free-trial-indore/ #1, Gold's /free-2-days-trial/", "ZEVA nav CTA -> 220w contact page; 4 competing trial paths; no slot picker"]},
+    {"query": "pcos workout indore", "dominant_type": "Blog Post workout plan + medical service", "target_type": "Blog Post guide (422w) + IG reel", "severity": "HIGH", "evidence": ["YourTrainer/Legion plan blogs, Practo/clinics flank SERP", "ZEVA IG reel #1; guide-pcos-training.html 422w, 1 inlink, 0 images, absent", "No PCOS card in homepage programmes grid"]},
+    {"query": "post natal gym indore", "dominant_type": "Marketplace/physio Service Page (price-visible)", "target_type": "Blog Post guide (378w) + physio card", "severity": "HIGH", "evidence": ["Superprof Rs499-750/hr in snippets; physio service page #3", "guide-postnatal.html 378w, 1 inlink, absent; no timeline/fee on landing surfaces"]},
+    {"query": "women gym scheme 44", "dominant_type": "Branded Local/Social", "target_type": "Local Page (Scheme 44 in address only)", "severity": "MEDIUM-HIGH", "evidence": ["Instagram #1, GitHub repo #2, website absent", "Title targets Khatiwala Tank only"]}
+  ],
+  "serp_features": {
+    "ai_overview": "Not observable (WebSearch 402; Google JS-walled). Likely for PCOS informational query.",
+    "featured_snippet": "Not directly observable; PCOS plan blogs imply list-snippet structure rewarded.",
+    "people_also_ask": "Question-mining fallback (live Google PAA box hidden in WebSearch)",
+    "video_social": "Strong: Instagram reels rank #1 PCOS, #3-4 women-only, #1/#3 Scheme 44; no video embedded on ZEVA site",
+    "image_pack": "Not observable via proxy; directory snippets lead with photos (JustDial 92 photos rival). ZEVA: 1 photo site-wide.",
+    "local_pack": "Not observable in DDG Lite; inferred dominant for near/in-city queries. ZEVA GBP existence implied by hasMap cid + 5.0/89 schema claim; pack presence UNVERIFIED - needs /seo local.",
+    "discussions_forums": "None observed",
+    "related_searches_mined": ["fees", "reviews", "timings", "photos", "free trial passes", "ladies-only batches", "gyms for beginners"]
+  },
+  "question_signals_fallback": [
+    "How much are ladies gym fees in Indore? (ZymGoo/GYMQOR/MakeMyFitness Rs1,000-5,000/mo anchors)",
+    "Is there a women-only gym near Khatiwala Tank?",
+    "Does the gym offer a free trial and what does it include?",
+    "Is exercise safe with PCOS; what workout structure helps insulin resistance?",
+    "When after delivery can I restart; is physio clearance needed?",
+    "Which Indore gym is safe/beginner-friendly for women? (Akhada safety/beginner pages)"
+  ],
+  "gap_dimensions": {
+    "page_type": {"score": 9, "max": 15, "evidence": "Homepage Local aligned for core query; no dedicated trial/locality/PCOS-service/postnatal-service pages"},
+    "content_depth": {"score": 8, "max": 15, "evidence": "Homepage 1442w deep; PCOS guide 422w, postnatal 378w, services 376w, contact 220w, guides hub 177w; guides 1 inlink each"},
+    "ux_signals": {"score": 9, "max": 15, "evidence": "Hero WA/Call <10s; nav trial CTA detours via contact.html; batch clock-times never stated; parking buried in 2 phrases, no photos"},
+    "schema": {"score": 8, "max": 15, "evidence": "Homepage ExerciseGym+FAQ+QA+rating exemplary; about/contact/pricing/services zero schema; no priced Offers"},
+    "media": {"score": 3, "max": 15, "evidence": "1 image homepage, 0 on all other pages; ranking IG reels not embedded"},
+    "authority": {"score": 6, "max": 15, "evidence": "5.0/89 link-out only, no named testimonials/coach credentials; github.io + IG/GitHub/magicpin fragmentation vs own-domain competitors"},
+    "freshness": {"score": 4, "max": 10, "evidence": "No dates/authors on guides; evergreen 'this week' offer; batch times stale-by-design; pricing 'ask' undated"}
+  },
+  "user_stories": [
+    {"stage": "awareness", "persona": "First-time gym woman", "story": "I want a women-only Indore gym where I won't feel watched, but I'm blocked by fear of walking in as a beginner.", "signal": "Akhada women-friendly/beginner pages; JustDial 'comfortable space'; ZEVA FAQ buries beginner reassurance in collapsed FAQ"},
+    {"stage": "consideration", "persona": "PCOS woman", "story": "I want a PCOS workout plan built for insulin resistance near me, but I'm blocked by safety/qualification uncertainty.", "signal": "YourTrainer/Legion plan blogs + Practo medical pages; ZEVA IG reel #1 proves demand, guide page absent"},
+    {"stage": "consideration", "persona": "Post-natal woman", "story": "I want physio-checked return to training with timeline and price, but I'm blocked by medical uncertainty and hidden fees.", "signal": "Superprof Rs499-750/hr listings; physio service page pelvic-floor/gradual-recovery framing"},
+    {"stage": "decision", "persona": "Nearby comparer", "story": "I want to compare Khatiwala/Scheme44 gyms by rating/reviews/timings/photos/fees, but ZEVA hides fees/times/photos while Robin's shows 381 reviews/92 photos.", "signal": "FITPASS/ultrafit360/BookMyPlayer compare-by-fields locality SERP"},
+    {"stage": "decision", "persona": "Free-trial seeker", "story": "I want a no-commitment trial bookable in <30s without a call, but ZEVA splits 4 paths and hides rates.", "signal": "Akhada/Gold's dedicated trial pages; GYMQOR free trial passes"}
+  ],
+  "personas": [
+    {"name": "PCOS-first woman", "stage": "Consideration", "relevance": 11, "clarity": 9, "trust": 8, "action": 10, "total": 38, "rating": "Critical", "fix": "PCOS programme card + hybrid service/guide landing: weekly structure, named physio/coach, disclaimer, embedded IG reel, 'Book a free PCOS assessment trial' WhatsApp CTA; expand/merge 422w guide"},
+    {"name": "Post-natal returner", "stage": "Consideration", "relevance": 12, "clarity": 8, "trust": 9, "action": 10, "total": 39, "rating": "Critical", "fix": "Dedicated post-natal landing: clearance checklist, staged timeline, clock-time 1:1 slots, fee anchor, testimonial"},
+    {"name": "Free-trial / price-anxious booker", "stage": "Decision", "relevance": 17, "clarity": 14, "trust": 10, "action": 16, "total": 57, "rating": "Needs Work", "fix": "Dedicated /free-trial landing (included-exactly, slot picker -> prefilled WhatsApp, no-card reassurance); reroute nav CTA; publish fee anchors"},
+    {"name": "Nearby comparer (Khatiwala/Scheme 44)", "stage": "Decision", "relevance": 18, "clarity": 15, "trust": 12, "action": 14, "total": 59, "rating": "Needs Work", "fix": "Locality page: landmarks, entrance/parking photos, batch clock-times, surfaced reviews, fees"},
+    {"name": "First-time gym woman", "stage": "Awareness-Consideration", "relevance": 19, "clarity": 16, "trust": 11, "action": 15, "total": 61, "rating": "Good", "fix": "Surface beginner promise above fold (named beginner stories, first-session steps); keyword-bearing subhead"},
+    {"name": "Safety/privacy-first woman", "stage": "Awareness-Consideration", "relevance": 20, "clarity": 17, "trust": 12, "action": 13, "total": 62, "rating": "Good", "fix": "Named female coaches with faces/credentials, hygiene/changing-room specifics, entrance/parking safety photos"}
+  ],
+  "key_answers": {
+    "book_trial_under_30s": "Yes via hero WhatsApp/Call tap (<10s, prefilled wa.me); ~20-30s via mid-page form; NO via labelled nav 'Book a free trial' (contact.html detour); no self-serve slot picking anywhere",
+    "directions_clarity": "Strong: above-Zepto landmark, 5min MG Road, map embed, drive-times",
+    "parking_clarity": "Weak: two buried phrases ('street parking on the lane'), no vehicle/entrance photos"
+  },
+  "highest_leverage_fixes": [
+    "1. PCOS service+content landing (weakest persona 38/100) — programme card, weekly structure, named physio, embedded reel",
+    "2. Post-natal service landing with clearance timeline + fee anchor (39/100)",
+    "3. Dedicated /free-trial landing with slot picker -> WhatsApp; reroute nav CTA; sticky mobile CTA",
+    "4. Khatiwala Tank + Scheme 44 locality page/section (CRITICAL query): photos, parking, clock-times, reviews",
+    "5. Trust/media injection: real photos per programme (currently 1 site-wide), named coaches+credentials, named review quotes",
+    "6. Price transparency on pricing.html + Offer schema with prices (fees-mined SERP)",
+    "7. Batch clock-time table replacing vague morning/evening copy",
+    "8. Natural 'ladies gym' synonym H2 block; add LocalBusiness/Service schema to about/contact/pricing/services"
+  ],
+  "cross_skill_recommendations": ["/seo local (GBP/pack audit - pack presence unverified)", "/seo content (PCOS/postnatal E-E-A-T depth)", "/seo schema (Service/Offer/Review on inner pages)", "/seo page (thin contact/guides/services)"],
+  "limitations": [
+    "Google SERP/Local Pack/AIO/PAA not directly observable: WebSearch HTTP 402 all attempts, Google JS-walled, Bing non-localized (PCOS medical dominance only), DDG Lite proxy used and labelled",
+    "GBP pack presence for Khatiwala Tank/Scheme 44 UNVERIFIED - requires /seo local",
+    "Competitors classified from snippets, not fetched individually (bounded budget)",
+    "Inner ZEVA pages assessed from crawl-summary metadata + homepage HTML only",
+    "No GSC/GA4/volumes; personas equal-weighted expert judgement; screenshots not pixel-scored"
+  ]
+}

@@ -217,7 +217,7 @@ p { text-wrap: pretty; }
 .btn--ghost {
   --btn-bg: transparent;
   --btn-fg: var(--ink);
-  border-color: var(--line-strong);
+  border-color: var(--rose-ink);
 }
 
 .btn--ghost:hover { background: var(--ink); color: var(--cream); }
@@ -393,7 +393,7 @@ p { text-wrap: pretty; }
   border: 1px solid rgba(251, 247, 242, 0.4);
   background: rgba(251, 247, 242, 0.12);
   color: var(--cream);
-  font: 500 0.95rem/1 "Manrope", system-ui, sans-serif;
+  font: 500 1rem/1 "Manrope", system-ui, sans-serif;
 }
 .mini-lead__row input::placeholder { color: rgba(251, 247, 242, 0.7); }
 .mini-lead__row input:focus { outline: 2px solid var(--peach); outline-offset: 1px; }
@@ -967,7 +967,7 @@ p { text-wrap: pretty; }
   gap: 0.75rem;
   padding-top: 1.5rem;
   font-size: 0.78rem;
-  color: rgba(251, 247, 242, 0.45);
+  color: rgba(251, 247, 242, 0.62);
 }
 
 .footer-bottom a { text-decoration: underline; text-underline-offset: 3px; }
@@ -1942,7 +1942,7 @@ p { text-wrap: pretty; }
 .call-bar a:active { transform: scale(.98); }
 .call-bar svg { width: 18px; height: 18px; flex: none; }
 
-.call-bar__call { background: #c07a8c; color: #fff; }
+.call-bar__call { background: var(--rose-ink); color: #fff; }
 .call-bar__wa   { background: #25d366; color: #06301a; }
 
 @media (max-width: 760px) {
@@ -2022,3 +2022,16 @@ p { text-wrap: pretty; }
 .prose ul { margin: 0 0 18px; padding-left: 20px; }
 .prose li { margin-bottom: 8px; }
 .prose a { color: var(--rose, #a8566c); text-decoration: underline; text-underline-offset: 2px; }
+
+/* Audit fixes 2026-12-09: contrast, tablet header, form font, dark focus */
+form[data-whatsapp-form] input, form[data-whatsapp-form] select, form[data-whatsapp-form] textarea,
+.field-row input, .field-row select, .field-row textarea { font-size: 16px; }
+.site-footer :focus-visible, .cta-band :focus-visible, .offer-strip :focus-visible { outline-color: var(--peach); }
+@media (min-width: 761px) and (max-width: 980px) {
+  .brand-text small { display: none; }
+  .nav ul { gap: 1.1rem; }
+  .nav-cta { white-space: nowrap; }
+}
+@media (max-width: 760px) {
+  .offer-strip { font-size: 0.82rem; line-height: 1.45; padding: 0.55rem 0.8rem; }
+}

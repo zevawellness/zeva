@@ -1,0 +1,119 @@
+{
+  "url": "https://zevawellness.github.io/zeva/",
+  "audited_at": "2026-12-09",
+  "tooling": {
+    "doctor": {"browser_ready": true, "ready": true, "plugin_version": "2.7.1", "python_version": "3.13"},
+    "render": {"engine": "playwright-chromium", "sandbox": true, "sandbox_warning": null, "accessibility_tree": true, "accessibility_partial": false, "console_errors": []},
+    "js_gap_rendered_evidence": {"raw_links": 30, "rendered_links": 32, "words_only_rendered": 3, "note": "Rendered +3 words: Call WhatsApp Directions = JS-injected .call-bar (main.min.js appends div.call-bar role=region aria-label='Quick contact' with tel:/wa.me/maps links to body end)"}
+  },
+  "screenshots": [
+    {"file": "screenshots/zevawellness_github_io_desktop.png", "viewport": "1920x1080", "role": "desktop above-the-fold"},
+    {"file": "screenshots/zevawellness_github_io_laptop.png", "viewport": "1366x768", "role": "laptop above-the-fold"},
+    {"file": "screenshots/zevawellness_github_io_tablet.png", "viewport": "768x1024", "role": "tablet above-the-fold (header break evidence)"},
+    {"file": "screenshots/zevawellness_github_io_mobile.png", "viewport": "375x812", "role": "mobile above-the-fold"},
+    {"file": "screenshots/zevawellness_github_io_mobile_full.png", "viewport": "375x13149 css-px full page (750x26298 @2x)", "role": "full-page mobile (form stacking, footer, page length)"}
+  ],
+  "above_fold": {
+    "desktop_1920x1080": {"h1_visible": true, "primary_cta_visible": true, "hero_image_visible": "full", "proof_visible": true, "quick_answer_visible": true, "verdict": "PASS - offer(1 line)+header+H1+lede+Call/WhatsApp+quick-actions+photo all in first screen"},
+    "laptop_1366x768": {"h1_visible": true, "primary_cta_visible": true, "hero_image_visible": "partial (~80%, bottom cropped by fold)", "proof_visible": false, "verdict": "PASS with natural fold crop"},
+    "tablet_768x1024": {"h1_visible": true, "primary_cta_visible": true, "hero_image_visible": "sliver at bottom edge only", "header_broken": true, "verdict": "FAIL header layout at 761-980px (see H1)"},
+    "mobile_375x812": {"h1_visible": true, "primary_cta_visible": "Call at ~74% viewport height; hero WhatsApp just above sticky bar", "hero_image_visible": false, "proof_visible": false, "quick_actions_visible": false, "offer_strip_lines": 3, "phone_number_wraps_mid_link": true, "verdict": "PARTIAL - value prop text-clear, visual proof below fold; Call at fold edge on 667px-tall phones, hero WhatsApp below fold"}
+  },
+  "hero_image": {
+    "src": "assets/img/hero.webp (picture, hero.jpg fallback, 1400x900, eager, fetchpriority=high, preloaded)",
+    "alt_text": "Women strength training together at ZEVA women-only studio in Indore",
+    "actual_content": "One standing woman performing physio/manual treatment on a prone client on an orange couch; not group strength training",
+    "contradiction_risk": "Prone client's presentation reads male/ambiguous - undermines women-only promise on desktop/Laptop first screen",
+    "overlays": ["soft-light ZEVA word across lower third obscuring subject", "peach orb top-right reads as floating ball, covers photo corner", "circular badge left:-4% inside overflow:hidden container = clipped ring text (desktop+laptop screenshots)"]
+  },
+  "sticky_bar": {
+    "mechanism": "Injected by assets/js/main.min.js if .call-bar absent; CSS .call-bar{display:none} @media(max-width:760px){display:flex; body{padding-bottom:76px}}",
+    "height_css_px_no_safe_area": 55.5,
+    "body_padding_reserved_px": 76,
+    "footer_clearance_no_safe_area_px": 20.5,
+    "safe_area_risk": "Bar grows by env(safe-area-inset-bottom), body padding does not; inset >~20px obscures footer-bottom line at max scroll. Viewport meta lacks viewport-fit=cover so conditional - verify on real iPhone",
+    "dismissible": false,
+    "links": ["Call tel:+919981845253", "WhatsApp wa.me/919981845253", "Directions google.com/maps/dir"],
+    "a11y_order": "Appended after footer; duplicates existing tel/wa links; role=region aria-label='Quick contact'; icons aria-hidden",
+    "cls_risk": "none (fixed + CSS-reserved padding before JS runs)"
+  },
+  "tap_targets": [
+    {"element": ".btn hero CTAs", "size": "min-height 50px, full-width <=420px", "wcag_2_2_aa_2_5_8": "pass", "guideline_48px": "pass"},
+    {"element": ".call-bar a (sticky bar)", "size": "~37.5px tall (12px pad + 13.5px text), ~114px wide @375px", "wcag_2_2_aa_2_5_8": "pass", "guideline_48px": "fail-under"},
+    {"element": ".quick-actions__item", "size": "~34.6px tall, no padding", "wcag_2_2_aa_2_5_8": "pass", "guideline_48px": "fail-under"},
+    {"element": ".nav-toggle", "size": "46x46px", "wcag_2_2_aa_2_5_8": "pass", "guideline_48px": "borderline (-2px)"},
+    {"element": "mobile nav links (<=760px)", "size": "~43-49px", "wcag_2_2_aa_2_5_8": "pass", "guideline_48px": "borderline"},
+    {"element": "desktop/tablet nav links", "size": "~35px tall, 27.2px horizontal gaps", "wcag_2_2_aa_2_5_8": "pass-via-spacing", "guideline_48px": "fail-under (touch-relevant at 768px)"},
+    {"element": ".faq summary", "size": "~59px", "wcag_2_2_aa_2_5_8": "pass", "guideline_48px": "pass"},
+    {"element": "form inputs + submit (.mini-lead)", "size": "min-height 48px", "wcag_2_2_aa_2_5_8": "pass", "guideline_48px": "pass-exactly"},
+    {"element": "offer-strip links", "size": "0.82rem inline ~21.6px line box; tel link splits across lines on mobile", "wcag_2_2_aa_2_5_8": "likely-exempt-inline-but-fragmented", "guideline_48px": "fail-under"},
+    {"element": "footer links / footer-bottom links", "size": "~23.8px rows (0.9rem) / ~20.6px inline (0.78rem)", "wcag_2_2_aa_2_5_8": "pass-only-via-spacing/inline-exceptions", "guideline_48px": "fail-under"}
+  ],
+  "contrast": [
+    {"pair": "sticky Call #ffffff on #c07a8c", "ratio": 3.28, "aa_normal_4_5": "FAIL"},
+    {"pair": "footer-bottom cream@45% on #241722 (=#857c80), 12.5px", "ratio": 4.25, "aa_normal_4_5": "FAIL"},
+    {"pair": "focus outline #8a3f54 on #241722 (dark bands)", "ratio": 2.39, "aa_normal_4_5": "FAIL (needs 3:1 UI indicator)"},
+    {"pair": "ghost button border rgba(36,23,34,.22) on #fbf7f2 (=#ccc6c4)", "ratio": 1.58, "aa_normal_4_5": "FAIL 1.4.11 boundary"},
+    {"pair": "stars #d9a227 on #fbf7f2 (aria-hidden, text-adjacent)", "ratio": 2.15, "aa_normal_4_5": "decorative-exempt"},
+    {"pair": "muted #6b5866 on cream #fbf7f2", "ratio": 6.13, "aa_normal_4_5": "PASS"},
+    {"pair": "rose-ink #8a3f54 on cream / cream on rose-ink", "ratio": 6.74, "aa_normal_4_5": "PASS"},
+    {"pair": "ink #241722 on cream", "ratio": 16.13, "aa_normal_4_5": "PASS"},
+    {"pair": "#06301a on WhatsApp #25d366 (sticky bar)", "ratio": 7.33, "aa_normal_4_5": "PASS"},
+    {"pair": "placeholder cream@70 over input bg on ink", "ratio": 7.14, "aa_normal_4_5": "PASS"},
+    {"pair": "sage #5f6e58 meta on #fffdfa", "ratio": 5.36, "aa_normal_4_5": "PASS"},
+    {"pair": "peach #e7b7a8 on ink (CTA eyebrow, input focus)", "ratio": 9.61, "aa_normal_4_5": "PASS"},
+    {"pair": "input border cream@40 over ink vs ink", "ratio": 3.64, "aa_normal_4_5": "PASS 3:1"}
+  ],
+  "form": {
+    "selector": "form.mini-lead[data-whatsapp-form] in #book .cta-band",
+    "fields": ["name (text, autocomplete=name)", "phone (tel, autocomplete=tel, inputmode=tel, pattern='[0-9+][0-9 ]{9,14}')"],
+    "labels": "aria-label only, no visible <label>; placeholder-only visible labelling",
+    "input_font_px": 15.2,
+    "ios_zoom_risk": true,
+    "validation": "JS checks non-empty only, then reportValidity(); pattern/title not enforced in JS before wa.me open; form has novalidate; no inline error element/aria-invalid/describedby",
+    "submit_action": "window.open('https://wa.me/919981845253?text='+encodeURIComponent(...), '_blank','noopener') synchronous (low popup-block risk); microcopy sets expectation; no on-page confirmation/fallback status after submit",
+    "layout_mobile": "Inputs+button stack full-width in full-page screenshot; heights 48px"
+  },
+  "layout_shift_risks": [
+    {"risk": "Google Fonts display=swap (Fraunces/Manrope), no preload/size-adjust", "level": "medium", "note": "Fallback metrics rewrap 3-line mobile H1 + offer strip"},
+    {"risk": "Tablet header height instability 761-980px vs fixed scroll-padding-top", "level": "high", "note": "Anchors can land under taller sticky header at 768px"},
+    {"risk": "Hero scroll parallax --hero-p: copy translates -230px, fades to 0.38 opacity", "level": "medium", "note": "Transform-only (no CLS) but text moves/fades while reading; reduced-motion disables it"},
+    {"risk": "Hero image", "level": "low-good", "note": "aspect-ratio container + width/height attrs + preload = reserved space"},
+    {"risk": "Sticky bar injection", "level": "low-good", "note": "Fixed + CSS body padding reserved pre-JS = no CLS"},
+    {"risk": "Infinite animations (badge spin 26s, orb/badge float, breathe, marquee)", "level": "low", "note": "All disabled under prefers-reduced-motion in CSS+JS"}
+  ],
+  "findings": [
+    {"id": "C1", "severity": "critical", "title": "Hero photo contradicts women-only promise; alt text false", "evidence": "Desktop screenshot: physio treatment of prone (male-reading) client on orange couch vs alt 'Women strength training together'; ZEVA word + orb obscure subjects; badge clipped by overflow:hidden", "recommendation": "Replace with group women strength-training photo, faces uncovered, alt describing actual photo"},
+    {"id": "C2", "severity": "critical", "title": "Sticky-bar Call button contrast 3.28:1 fails WCAG AA", "evidence": "#fff on #c07a8c, 13.5px/600 normal text needs 4.5:1; mobile screenshot washed-out white on pink", "recommendation": "Use --rose-ink #8a3f54 bg (6.74:1) for .call-bar__call"},
+    {"id": "H1", "severity": "high", "title": "Header breaks at 761-980px (tablet 768px)", "evidence": "Tablet screenshot: brand sub-text 3 lines, 'Book a free trial' wraps to vertical 3-line pill; hamburger only <=760px, nav-call hidden <=980px", "recommendation": "Move hamburger breakpoint to 980px or nowrap+shrink nav in 761-980px range"},
+    {"id": "H2", "severity": "high", "title": "Mobile ATF: photo/proof below fold, offer strip 3 lines splits phone number, hero CTA at fold edge", "evidence": "375x812 screenshot proportions; <=420px buttons full-width; hero-art after entire copy column <=980px; on 667px phones hero WhatsApp below fold", "recommendation": "One-line mobile offer strip (drop number), tighten hero spacing, reorder mobile hero-art above Quick-answer"},
+    {"id": "H3", "severity": "high", "title": "CTA duplication (4 placements mobile) + always-on sticky bar, no dismiss", "evidence": "Offer strip + hero buttons + quick-actions tel item + JS sticky bar all visible mobile ATF; bar ~55px+safe-area always fixed", "recommendation": "Keep sticky bar, remove redundant mobile duplicates; consider Call/WhatsApp-only bar"},
+    {"id": "H4", "severity": "high", "title": "Lead form: 15.2px inputs (iOS zoom), placeholder-only labels, non-empty-only JS validation, no confirmation state", "evidence": "CSS .mini-lead__row input font .95rem; form novalidate + aria-label only; main.min.js submit handler checks !name||!phone then window.open wa.me; pattern/title unenforced in JS", "recommendation": "16px inputs, visible labels, JS phone validation + inline role=alert error, post-submit status line with tel/Chat fallback"},
+    {"id": "H5", "severity": "high", "title": "Additional contrast failures: footer-bottom 4.25:1, dark-band focus 2.39:1, ghost border 1.58:1", "evidence": "Computed ratios from live tokens (see contrast array); ghost WhatsApp button hairline visible in mobile screenshot", "recommendation": "Footer cream opacity >=0.65; peach focus outline on dark; ghost border >=3:1 vs cream"},
+    {"id": "M1", "severity": "medium", "title": "Tap targets <48px guideline on sticky bar (~37.5px), quick-actions (~34.6px), nav-toggle 46px", "evidence": "Computed from live CSS padding/font (see tap_targets); all main CTAs pass 24px AA floor", "recommendation": "Sticky-bar padding to reach >=44-48px tall; add padding to quick-actions items"},
+    {"id": "M2", "severity": "medium", "title": "Sticky-bar safe-area/footer/keyboard overlap risks; SR order after footer", "evidence": "Bar height 55.5px+safe-area vs fixed 76px body padding; no scroll-margin-bottom; bar appended after <footer> in DOM", "recommendation": "body padding-bottom: calc(76px + env(safe-area-inset-bottom)); verify on iPhone; consider bar before footer in DOM order with aria-deferral is unnecessary - at minimum accept/document"},
+    {"id": "M3", "severity": "medium", "title": "Tiny text: brand sub 9.3px, eyebrow 11.8px, trust 12.8px, footer-bottom 12.5px", "evidence": "CSS .brand-text small .58rem; .eyebrow .74rem; .hero-trust .8rem; ratios pass but sizes small", "recommendation": "Raise brand sub to >=11px; audit sub-12px text"},
+    {"id": "M4", "severity": "medium", "title": "CLS/motion risks: font swap rewrap, tablet header height, hero parallax fade", "evidence": "Fonts display=swap no preload; scroll-padding fixed 94px vs taller tablet header; --hero-p translate -230px/opacity .38 (see layout_shift_risks)", "recommendation": "Preload fonts or size-adjust fallbacks; fix H1 breakpoint; remove/reduce hero-copy parallax on mobile"}
+  ],
+  "supplementary": {
+    "visual_mobile": {
+      "verdict": "USABLE BUT VISUALLY THIN ABOVE THE FOLD",
+      "value_prop_clear": true,
+      "primary_cta_above_fold_375x812": true,
+      "hero_image_above_fold": false,
+      "horizontal_scroll": false,
+      "sticky_bar_present": true,
+      "sticky_bar_contrast_call_fail": true,
+      "page_height_css_px": 13149,
+      "small_phone_risk": "375x667: hero Call button bottom at fold, hero WhatsApp below fold (sticky bar duplicates both)"
+    },
+    "positives": [
+      "Desktop ATF complete and clear (all elements in 1080px)",
+      "No horizontal scroll at 375/768/1366/1920",
+      "Hero buttons >=50px, inputs 48px, FAQ summaries ~59px",
+      "Core palette contrasts 6.13-16.13:1 pass AA",
+      "Hero image space reserved (aspect-ratio + attrs + preload); sticky bar no CLS; reduced-motion respected in CSS+JS",
+      "Hamburger aria-expanded/label/Escape/outside-click handled; form autocomplete/inputmode; wa.me window.open synchronous+noopener"
+    ]
+  }
+}

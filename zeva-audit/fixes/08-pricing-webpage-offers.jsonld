@@ -1,0 +1,36 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://zevawellness.github.io/zeva/pricing.html#webpage",
+      "url": "https://zevawellness.github.io/zeva/pricing.html",
+      "name": "Women-Only Gym Membership Indore | Free Trial — ZEVA",
+      "description": "ZEVA membership options in Indore: a free first trial, studio memberships for group programmes, and one-to-one personal training. Ask for current rates on WhatsApp.",
+      "inLanguage": "en-IN",
+      "isPartOf": { "@id": "https://zevawellness.github.io/zeva/#website" },
+      "about": { "@id": "https://zevawellness.github.io/zeva/#gym" },
+      "publisher": { "@id": "https://zevawellness.github.io/zeva/#gym" },
+      "mainEntity": {
+        "@type": "OfferCatalog",
+        "name": "Membership options",
+        "itemListElement": [
+          { "@type": "Offer", "provider": { "@id": "https://zevawellness.github.io/zeva/#gym" }, "itemOffered": { "@type": "Service", "name": "Free trial session", "serviceType": "Free trial session", "provider": { "@id": "https://zevawellness.github.io/zeva/#gym" }, "url": "https://zevawellness.github.io/zeva/pricing.html" } },
+          { "@type": "Offer", "provider": { "@id": "https://zevawellness.github.io/zeva/#gym" }, "itemOffered": { "@type": "Service", "name": "Personal training", "serviceType": "Personal training", "provider": { "@id": "https://zevawellness.github.io/zeva/#gym" }, "url": "https://zevawellness.github.io/zeva/services.html#personal" } },
+          { "@type": "Offer", "provider": { "@id": "https://zevawellness.github.io/zeva/#gym" }, "itemOffered": { "@type": "Service", "name": "Membership — 1 month", "serviceType": "Membership", "provider": { "@id": "https://zevawellness.github.io/zeva/#gym" }, "url": "https://zevawellness.github.io/zeva/pricing.html#commitments" } },
+          { "@type": "Offer", "provider": { "@id": "https://zevawellness.github.io/zeva/#gym" }, "itemOffered": { "@type": "Service", "name": "Membership — 3 months", "serviceType": "Membership", "provider": { "@id": "https://zevawellness.github.io/zeva/#gym" }, "url": "https://zevawellness.github.io/zeva/pricing.html#commitments" } },
+          { "@type": "Offer", "provider": { "@id": "https://zevawellness.github.io/zeva/#gym" }, "itemOffered": { "@type": "Service", "name": "Membership — 6 months", "serviceType": "Membership", "provider": { "@id": "https://zevawellness.github.io/zeva/#gym" }, "url": "https://zevawellness.github.io/zeva/pricing.html#commitments" } },
+          { "@type": "Offer", "provider": { "@id": "https://zevawellness.github.io/zeva/#gym" }, "itemOffered": { "@type": "Service", "name": "Membership — 12 months", "serviceType": "Membership", "provider": { "@id": "https://zevawellness.github.io/zeva/#gym" }, "url": "https://zevawellness.github.io/zeva/pricing.html#commitments" } }
+        ]
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://zevawellness.github.io/zeva/pricing.html#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://zevawellness.github.io/zeva/" },
+        { "@type": "ListItem", "position": 2, "name": "Membership", "item": "https://zevawellness.github.io/zeva/pricing.html" }
+      ]
+    }
+  ]
+}

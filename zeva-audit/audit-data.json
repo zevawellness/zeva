@@ -1,0 +1,1137 @@
+{
+  "meta": {
+    "domain": "zevawellness.github.io",
+    "url": "https://zevawellness.github.io/zeva/",
+    "audit_date": "2026-12-09",
+    "pages_crawled": 13,
+    "html_pages": 12,
+    "sitemap_urls": 12,
+    "data_sources": [
+      "render_page",
+      "crawl_site (13 pages, complete)",
+      "keyword_discover (no autocomplete)",
+      "transport_check",
+      "page_checks",
+      "Lighthouse 13.5.0 local lab",
+      "Playwright visual (sandbox:true)",
+      "WebSearch/DDG-Lite proxy (402-limited)"
+    ],
+    "unavailable": [
+      "GSC API (no credentials; manual GSC used 9 Dec)",
+      "GA4 API",
+      "CrUX",
+      "PageSpeed API (keyless 429)",
+      "DataForSEO",
+      "Moz/Bing backlinks (Tier 0 Common Crawl only)"
+    ]
+  },
+  "summary": {
+    "health_score": 68,
+    "business_type": "Local Service (brick-and-mortar women-only gym)",
+    "top_findings": [
+      "Root robots.txt/sitemap at zevawellness.github.io 404 (GitHub Pages project path) — AI allowlist + sitemap discovery inoperative at origin root; needs root user-site repo or custom domain",
+      "Triple Google tag load (590KB, 66% of page weight) — GTM removed 9 Dec, single direct gtag path kept (Ads AW + GA4)",
+      "Schema fakes fixed same-day: invisible guide FAQPages dropped, fictitious homepage BreadcrumbList + bogus SearchAction + self-promo QAPage removed, @id graph repaired",
+      "Fact contradictions fixed same-day: contact Sunday hours, pricing freeze FAQ (both contradicted verified hours/no-freeze policy)",
+      "Thin trust layer: 1 photo site-wide (hero shows male trainee vs women-only claim), no named coaches, no published prices/timetable — biggest ranking/conversion lever"
+    ],
+    "quick_wins": [
+      "DONE 9 Dec: llms-full 68->89 reviews; robots Claude-SearchBot explicit; hero reveal removed; async fonts; sticky-call contrast #c07a8c->rose-ink; footer/ghost contrast; tablet header; form 16px + phone validation; href=index.html -> ./ (41 links); guide read-times corrected",
+      "Owner: create root user-site repo zevawellness.github.io with fixes/03-robots-root.txt + sitemap index (fixes root 404s)",
+      "Owner: fix paused Search ad (final URL surge.sh->github.io UTM, remove Pilates/gynae copy) before enabling",
+      "Owner: top up Ads prepaid balance (low-balance warning)"
+    ]
+  },
+  "categories": [
+    {
+      "name": "Technical SEO",
+      "score": 80,
+      "weight": 22,
+      "what_works": [
+        "Static SSR HTML, no noindex, self-referencing canonicals, no redirect chains, 13 URLs crawl-clean 0 errors",
+        "TLS/HSTS pass, http->https 301 at /zeva/",
+        "Sitemap valid 12/12 URLs (GSC resubmitted 9 Dec)"
+      ],
+      "findings": [
+        {
+          "title": "Root robots.txt/sitemap 404 (project-path hosting)",
+          "severity": "High",
+          "description": "https://zevawellness.github.io/robots.txt and /sitemap.xml 404; files exist only under /zeva/. Crawlers read origin-root robots only.",
+          "recommendation": "Create user-site repo zevawellness.github.io (or custom domain) serving root robots.txt (fixes/03-robots-root.txt) + sitemap index pointing to /zeva/sitemap.xml",
+          "effort": "Low",
+          "surface": "Hosting/DNS",
+          "verify_check": "curl -I https://zevawellness.github.io/robots.txt returns 200 with Sitemap directive; sitemap_discovery.py found[] non-empty"
+        },
+        {
+          "title": "Security headers absent (CSP/XCTO/XFO/Referrer/Permissions)",
+          "severity": "Medium",
+          "description": "GitHub Pages cannot set response headers; TLS/HSTS pass.",
+          "recommendation": "Custom domain + CDN (Cloudflare) in front of Pages to inject headers. Until then accepted platform limitation.",
+          "effort": "High",
+          "surface": "Hosting/DNS",
+          "verify_check": "transport_check.py header diff"
+        },
+        {
+          "title": "Internal links use index.html alias",
+          "severity": "Medium",
+          "description": "12 inlinks to /zeva/index.html vs canonical /zeva/ (0) — signals split (canonical consolidates).",
+          "recommendation": "DONE 9 Dec: href=\"index.html\" -> href=\"./\" on all pages (41 links).",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "grep href=\"index.html\" returns 0; crawl inlinks to canonical URL"
+        }
+      ]
+    },
+    {
+      "name": "Content Quality",
+      "score": 62,
+      "weight": 23,
+      "what_works": [
+        "No filler/AI-pattern hits (content_quality mean 76.6 advisory), metadata risk low (0/12 templated)",
+        "Good medical disclaimers on PCOS/post-natal guides",
+        "Phone/address/trial/tiers consistent site-wide"
+      ],
+      "findings": [
+        {
+          "title": "Pricing FAQ promised freeze (contradiction)",
+          "severity": "Critical",
+          "description": "pricing.html claimed freeze option adjusting end date, contradicting Terms no-freeze policy.",
+          "recommendation": "DONE 9 Dec: FAQ rewritten to no-freeze/no-transfer/no-refund/no-cancellation.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "grep freeze on pricing.html shows only negated policy wording"
+        },
+        {
+          "title": "Contact Sunday hours wrong",
+          "severity": "Critical",
+          "description": "contact.html said Sunday \"By appointment\", no clock times; verified Sun 07:00-12:00, Mon-Sat 06:00-21:00.",
+          "recommendation": "DONE 9 Dec: clock times on contact page; map embed switched to geo coords.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "contact.html hours match schema/GBP"
+        },
+        {
+          "title": "Guides thin + anonymous YMYL bylines",
+          "severity": "High",
+          "description": "Guides 303-637 words vs 1500 floor; unnamed \"coaching & physio team\", no credentials/reviewer for PCOS/post-natal; inflated read-times.",
+          "recommendation": "Expand guides to 1200-1800w with named qualified reviewers + citations (owner-supplied names/credentials TO CONFIRM). DONE 9 Dec: read-times corrected (3-4 min).",
+          "effort": "High",
+          "surface": "Codebase/CMS",
+          "verify_check": "Word counts + byline names present; medical reviewer named"
+        },
+        {
+          "title": "Services page thin (262 extracted words, 8 programmes ~30w each)",
+          "severity": "High",
+          "description": "No timings/FAQs/photos per programme.",
+          "recommendation": "Expand each programme row (who it suits, batch times, what to expect) — owner-confirmed details needed.",
+          "effort": "Medium",
+          "surface": "Codebase/CMS",
+          "verify_check": "Services extracted words >700"
+        }
+      ]
+    },
+    {
+      "name": "On-Page SEO",
+      "score": 72,
+      "weight": 20,
+      "what_works": [
+        "Unique titles/meta per page, keyword titles, OG/Twitter complete, single H1s",
+        "Visible breadcrumbs + TOC on guides (now also inner pages)"
+      ],
+      "findings": [
+        {
+          "title": "Homepage title 61 chars / meta ~164 chars",
+          "severity": "Low",
+          "description": "Marginal SERP truncation risk.",
+          "recommendation": "Optional trim when editing copy next; fixes/04-titles-and-descriptions.csv has candidates (owner approval).",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "SERP preview length"
+        },
+        {
+          "title": "Thin hub pages: contact 220w, guides hub 177w",
+          "severity": "Medium",
+          "description": "Hub/transition pages carry little unique content.",
+          "recommendation": "Expand guides hub into real hub copy; contact page now has hours/map fixes — add directions/parking detail.",
+          "effort": "Medium",
+          "surface": "Codebase/CMS",
+          "verify_check": "Word counts"
+        },
+        {
+          "title": "Duplicate / vs /index.html",
+          "severity": "Info",
+          "description": "Identical title/H1/description; canonical consolidates to /zeva/.",
+          "recommendation": "DONE 9 Dec: internal links canonicalized to ./ (see Technical).",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Crawl inlink targets"
+        }
+      ]
+    },
+    {
+      "name": "Schema / Structured Data",
+      "score": 65,
+      "weight": 10,
+      "what_works": [
+        "19 blocks all valid JSON, 0 parse errors, 0 deprecated types",
+        "Homepage ExerciseGym matches GBP exactly (geo 7dp, hours, 5.0/89, hasMap)"
+      ],
+      "findings": [
+        {
+          "title": "Invisible guide FAQPages x4",
+          "severity": "High",
+          "description": "All Q&A existed only in JSON-LD, absent from visible text; FAQ rich results also retired 2026-05-07.",
+          "recommendation": "DONE 9 Dec: FAQPage blocks removed from all 4 guides (publish visibly if wanted later).",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "grep FAQPage guide-*.html returns 0"
+        },
+        {
+          "title": "Fictitious homepage BreadcrumbList + bogus SearchAction + self-promo QAPage",
+          "severity": "High",
+          "description": "No visible breadcrumb trail on home; ?q= search has no backend; \"best gym\" QAPage not genuine Q&A.",
+          "recommendation": "DONE 9 Dec: all three removed; speakable moved to new WebPage block; OfferCatalog completed to 9 offers.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Rich Results Test on homepage"
+        },
+        {
+          "title": "Broken @id graph (5 pages) + headline/date mismatches",
+          "severity": "High",
+          "description": "Article author/publisher/about duplicated gym without @id; headline != H1; dateModified mismatch.",
+          "recommendation": "DONE 9 Dec: Article blocks replaced with fixes/03-06 (@id refs, H1 headlines, aligned dates); hub Article->CollectionPage (fix 02).",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Schema validator @id resolution"
+        },
+        {
+          "title": "Zero schema on inner pages",
+          "severity": "Medium",
+          "description": "about/contact/services/pricing/privacy/terms had none.",
+          "recommendation": "DONE 9 Dec: visible crumbs added (about/services/pricing/contact) + fix blocks 07-12 inserted.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Rich Results Test per page"
+        }
+      ]
+    },
+    {
+      "name": "Performance (CWV)",
+      "score": 55,
+      "weight": 10,
+      "what_works": [
+        "Lean own assets: HTML 10.5KB gz, main.min.js 9.8KB defer, hero.webp 96KB preloaded, lazy map, CLS 0.000 mobile lab",
+        "Warm centralindia edge cache HIT"
+      ],
+      "findings": [
+        {
+          "title": "Triple Google tag load 590KB (66% of transfer)",
+          "severity": "Critical",
+          "description": "Direct gtag AW (204KB) + GTM (186KB) + GTM-loaded GA4 (201KB); GTM also fired undisclosed G-G1G6XRLR08.",
+          "recommendation": "DONE 9 Dec: GTM loader removed from all 12 pages; single direct gtag path retained (AW + GA4 configs verified per page; GA4 block added to services.html). Owner: verify stray G-G1G6XRLR08 in GTM UI before any re-enable.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Lighthouse unused-JS drops ~170KiB; Ads conversion still records (Ads UI check 24h)"
+        },
+        {
+          "title": "Render-blocking Google Fonts CSS (~1750ms est. savings)",
+          "severity": "High",
+          "description": "Fonts CSS chain blocks LCP (~1.5s), mobile LCP 4.94s lab poor.",
+          "recommendation": "DONE 9 Dec: preload+onload async pattern with noscript fallback on all pages.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Lighthouse mobile LCP re-run"
+        },
+        {
+          "title": "Hero .reveal opacity:0 delays LCP elements",
+          "severity": "High",
+          "description": "Hero text/img start invisible with 0.7s fade; render delay ~1.4s desktop.",
+          "recommendation": "DONE 9 Dec: reveal removed from above-fold hero elements on homepage.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Lighthouse LCP render delay"
+        },
+        {
+          "title": "Fonts 174KB / 3 woff2, italic axis for one span",
+          "severity": "Medium",
+          "description": "Full variable axes requested; font-swap CLS 0.062 desktop.",
+          "recommendation": "Phase 2: narrow weights/subset or self-host; keep display=swap.",
+          "effort": "Medium",
+          "surface": "Codebase/CMS",
+          "verify_check": "Font transfer bytes"
+        },
+        {
+          "title": "GitHub Pages cache max-age=600 platform-imposed",
+          "severity": "Medium",
+          "description": "All assets 10-min cache; ETag mitigates.",
+          "recommendation": "Custom domain + CDN (Cloudflare) long-cache for hashed assets. Platform limitation until then.",
+          "effort": "High",
+          "surface": "Hosting/DNS",
+          "verify_check": "Cache-Control headers via transport_check"
+        }
+      ]
+    },
+    {
+      "name": "AI Search Readiness",
+      "score": 68,
+      "weight": 10,
+      "what_works": [
+        "Citability 21/25: 41-word hero answer, 8 Yes-first AEO cards, 99-word entity paragraph with all facts",
+        "llms.txt/ai.txt accurate (89 reviews); no prompt-like AI directives (clean)",
+        "Agentic: Lighthouse fraction 2/2, agent-UX heuristic 100/100, 0 unnamed interactives"
+      ],
+      "findings": [
+        {
+          "title": "Root robots/llms 404 — AI allowlist undiscoverable",
+          "severity": "High",
+          "description": "Origin-root robots.txt/llms.txt 404; /zeva/ copies ignored by conforming crawlers; Claude-SearchBot unlisted.",
+          "recommendation": "Owner creates root user-site repo with fixes/03-robots-root.txt (explicit Claude-SearchBot/Claude-User + training/search policy). Codebase /zeva/robots.txt updated 9 Dec as interim.",
+          "effort": "Low",
+          "surface": "Hosting/DNS",
+          "verify_check": "curl root robots 200; agent-accessibility-tree recheck"
+        },
+        {
+          "title": "llms-full.txt stale review count",
+          "severity": "Medium",
+          "description": "Said \"more than 68 Google reviews\" vs verified 89.",
+          "recommendation": "DONE 9 Dec: corrected to 89; llms.txt gained GBP Maps link.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "grep 68 llms-full.txt returns only coords"
+        },
+        {
+          "title": "Assistant visibility unmeasured (WebSearch 402)",
+          "severity": "Medium",
+          "description": "Grounding check could not execute (HTTP 402 all queries; DDG proxy labelled).",
+          "recommendation": "Recheck 2027-01-08 with working WebSearch/DataForSEO; never label proxy as Live Snapshot.",
+          "effort": "Low",
+          "surface": "Codebase/CMS",
+          "verify_check": "Recheck protocol in ACTION-PLAN.md"
+        }
+      ]
+    },
+    {
+      "name": "Images",
+      "score": 50,
+      "weight": 5,
+      "what_works": [
+        "WebP hero with JPG fallback + preload, width/height set, lazy below-fold map"
+      ],
+      "findings": [
+        {
+          "title": "Hero photo contradicts women-only promise",
+          "severity": "Critical",
+          "description": "Photo shows female coach/physio treating male-reading client on couch; alt/OG claim \"women strength training together\" mismatches pixels (visual audit C1 + local C4).",
+          "recommendation": "Owner supplies women-only training photos; replace hero + GBP photos; fix alt to match actual image until then (TO CONFIRM).",
+          "effort": "Medium",
+          "surface": "Codebase/CMS",
+          "verify_check": "Visual re-audit screenshot"
+        },
+        {
+          "title": "Single photo site-wide; weak trust layer",
+          "severity": "High",
+          "description": "One image across 12 pages; SXO personas cite missing proof (coaches/facility).",
+          "recommendation": "Add real studio/coach/member photos (with consent) to home/services/guides + GBP photo uploads.",
+          "effort": "Medium",
+          "surface": "Codebase/CMS",
+          "verify_check": "Image count per page"
+        }
+      ]
+    }
+  ],
+  "keyword_opportunities": {
+    "data_source": "WebSearch (zero-paid-tool fallback)",
+    "note": "Monthly search volume is unmeasured without a paid keyword tool or GSC. WebSearch returned HTTP 402; SERP signals via DDG-Lite proxy (kl=in-en), labelled honestly. Numeric fields null.",
+    "items": [
+      {
+        "keyword": "women-only gym in Indore",
+        "cluster": "A Core women-only gym (Indore)",
+        "intent": "Commercial",
+        "est_difficulty": "Medium-High",
+        "opportunity": "High",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not measured (WebSearch 402; DDG-Lite proxy)",
+        "serp_features": "Directory-dominated (Justdial/Sulekha/IndiaMART); ZEVA own domain absent from DDG top-8 for this query (magicpin/Instagram present instead)",
+        "recommended_action": "Keep Home as sole pillar for this term; strengthen hyperlocal + trial + reviews proof; claim directory/GBP listings",
+        "target_url": "https://zevawellness.github.io/zeva/"
+      },
+      {
+        "keyword": "ladies gym Indore",
+        "cluster": "A Core women-only gym (Indore)",
+        "intent": "Commercial",
+        "est_difficulty": "Medium-High",
+        "opportunity": "High",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not measured (WebSearch 402; DDG-Lite proxy)",
+        "serp_features": "Directory titles use 'Ladies Gym' phrasing",
+        "recommended_action": "Mirror synonym in Home copy/schema; do not create a second page for this synonym",
+        "target_url": "https://zevawellness.github.io/zeva/"
+      },
+      {
+        "keyword": "ladies gym near me Indore / gym for women near me",
+        "cluster": "D Local areas and timings",
+        "intent": "Transactional",
+        "est_difficulty": "Medium-High",
+        "opportunity": "High",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not measured (WebSearch 402; DDG-Lite proxy)",
+        "serp_features": "Local/directory intent; map pack not assessable from fallback",
+        "recommended_action": "Win via GBP, accurate NAP/hours, areas-served section; no doorway pages",
+        "target_url": "https://zevawellness.github.io/zeva/contact.html"
+      },
+      {
+        "keyword": "women-only gym Khatiwala Tank",
+        "cluster": "A Core women-only gym (Indore)",
+        "intent": "Commercial (hyperlocal)",
+        "est_difficulty": "Low-Medium",
+        "opportunity": "High",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not measured (WebSearch 402; DDG-Lite proxy)",
+        "serp_features": "Hyperlocal intent; ZEVA brand present in core-query SERP via magicpin",
+        "recommended_action": "Keep Khatiwala Tank / Scheme 44 / 'above Zepto, 5 min MG Road' prominent on Home and Contact",
+        "target_url": "https://zevawellness.github.io/zeva/contact.html"
+      },
+      {
+        "keyword": "ladies gym fees Indore / gym membership cost Indore (women)",
+        "cluster": "A Core women-only gym (Indore)",
+        "intent": "Transactional",
+        "est_difficulty": "Medium",
+        "opportunity": "High",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not measured (WebSearch 402; DDG-Lite proxy)",
+        "serp_features": "Fee-guide pages dominate (GYMQOR, MakeMyFitness, ZymGoo, PowerUp pricing guide)",
+        "recommended_action": "P0: publish starting-at prices / plan terms on Pricing using the business's real numbers",
+        "target_url": "https://zevawellness.github.io/zeva/pricing.html"
+      },
+      {
+        "keyword": "free trial women gym Indore",
+        "cluster": "A Core women-only gym (Indore)",
+        "intent": "Transactional",
+        "est_difficulty": "Low-Medium",
+        "opportunity": "High",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not measured (WebSearch 402; DDG-Lite proxy)",
+        "serp_features": "Free trial is standard competitor offer (Radhe, Tathhastu, PowerUp)",
+        "recommended_action": "State what trial includes (assessment + coached session) on Pricing as on Home",
+        "target_url": "https://zevawellness.github.io/zeva/pricing.html"
+      },
+      {
+        "keyword": "Zumba classes for women in Indore",
+        "cluster": "B Programmes",
+        "intent": "Commercial",
+        "est_difficulty": "Medium",
+        "opportunity": "Medium-High",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not measured (WebSearch 402; DDG-Lite proxy)",
+        "serp_features": "Justdial (260 classes), Superprof ladies-only batches, FITPASS, PowerUp long-form Zumba guide",
+        "recommended_action": "Phase 2 dedicated spoke with timings/beginner notes, or expand anchor to standalone depth first",
+        "target_url": "https://zevawellness.github.io/zeva/services.html#zumba"
+      },
+      {
+        "keyword": "strength training for women Indore",
+        "cluster": "B Programmes",
+        "intent": "Commercial",
+        "est_difficulty": "Medium",
+        "opportunity": "Medium-High",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not measured (WebSearch 402; DDG-Lite proxy)",
+        "serp_features": "Competitors lead with strength coaching (Tathhastu, PowerUp services)",
+        "recommended_action": "Phase 2 spoke: form-first small-group beginner scaling; link bidirectionally with first-gym guide",
+        "target_url": "https://zevawellness.github.io/zeva/services.html#strength"
+      },
+      {
+        "keyword": "personal training for women Indore",
+        "cluster": "B Programmes",
+        "intent": "Commercial",
+        "est_difficulty": "Medium",
+        "opportunity": "Medium",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not measured (WebSearch 402; DDG-Lite proxy)",
+        "serp_features": "Marketplace-led (Superprof, Justdial, UrbanPro)",
+        "recommended_action": "Publish PT format/pricing logic on Pricing; add coach bios (proof gap)",
+        "target_url": "https://zevawellness.github.io/zeva/services.html#personal"
+      },
+      {
+        "keyword": "yoga classes for women Indore",
+        "cluster": "B Programmes",
+        "intent": "Commercial",
+        "est_difficulty": "Medium-High",
+        "opportunity": "Medium",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not measured (WebSearch 402; DDG-Lite proxy)",
+        "serp_features": "Generic yoga SERP crowded; ladies-batch framing differentiates",
+        "recommended_action": "Hold as strong Services anchor; promote to spoke only with timetable + instructor proof",
+        "target_url": "https://zevawellness.github.io/zeva/services.html#yoga"
+      },
+      {
+        "keyword": "physiotherapy for women Indore (incl. post-natal physio)",
+        "cluster": "B Programmes",
+        "intent": "Commercial / Informational",
+        "est_difficulty": "Medium",
+        "opportunity": "High",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not measured (WebSearch 402; DDG-Lite proxy)",
+        "serp_features": "Justdial women's-health physios, Practo, named Indore physio clinics",
+        "recommended_action": "Phase 2 spoke with physio credentials, conditions treated, doctor-referral disclaimer; clearest differentiator vs mixed gyms",
+        "target_url": "https://zevawellness.github.io/zeva/services.html#physio"
+      },
+      {
+        "keyword": "how to choose a women-only gym Indore checklist",
+        "cluster": "C Guides",
+        "intent": "Informational to Commercial investigation",
+        "est_difficulty": "Low-Medium",
+        "opportunity": "High",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not measured (WebSearch 402; DDG-Lite proxy)",
+        "serp_features": "No directory answer matches; bridges research to trial booking",
+        "recommended_action": "Expand to real checklist incl. ladies-hours vs always-women-only; link to Pricing + Home trial",
+        "target_url": "https://zevawellness.github.io/zeva/guide-women-only-gym.html"
+      },
+      {
+        "keyword": "first month at the gym for women beginner",
+        "cluster": "C Guides",
+        "intent": "Informational",
+        "est_difficulty": "Medium",
+        "opportunity": "Medium-High",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not measured (WebSearch 402; DDG-Lite proxy)",
+        "serp_features": "National long-form (BetterMe, WikiHow, trainer blogs with 4-week plans)",
+        "recommended_action": "Expand toward 1200-1800w coverage floor (coverage floor, not ranking guarantee): week table, weights/soreness, what to bring",
+        "target_url": "https://zevawellness.github.io/zeva/guide-first-gym.html"
+      },
+      {
+        "keyword": "PCOS workout / strength training with PCOS (Indore women gym variant)",
+        "cluster": "C Guides",
+        "intent": "Informational (health/YMYL)",
+        "est_difficulty": "Medium-High (national head term) / Low-Medium (local variant)",
+        "opportunity": "Medium",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not measured (WebSearch 402; DDG-Lite proxy)",
+        "serp_features": "Healthline, Legion, Women's Health, Welltech dominate national query",
+        "recommended_action": "Target local variant only; add coach/physio E-E-A-T + not-medical-advice disclaimer; do not chase national head term",
+        "target_url": "https://zevawellness.github.io/zeva/guide-pcos-training.html"
+      },
+      {
+        "keyword": "postnatal exercise / return to training after pregnancy Indore",
+        "cluster": "C Guides",
+        "intent": "Informational (health/YMYL)",
+        "est_difficulty": "Medium-High (national) / Low-Medium (local variant)",
+        "opportunity": "Medium",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not measured (WebSearch 402; DDG-Lite proxy)",
+        "serp_features": "Mayo Clinic, ACOG, BabyCenter, NCT dominate",
+        "recommended_action": "Localise; pelvic-floor/core-check progression, physio-led pathway, doctor disclaimer; link to #physio",
+        "target_url": "https://zevawellness.github.io/zeva/guide-postnatal.html"
+      },
+      {
+        "keyword": "best women-only gym in Indore",
+        "cluster": "A Core women-only gym (Indore)",
+        "intent": "Commercial investigation",
+        "est_difficulty": "Low-Medium",
+        "opportunity": "High",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not measured (WebSearch 402; DDG-Lite proxy)",
+        "serp_features": "'Best' intent answered by directories/review lists",
+        "recommended_action": "Keep QAPage answer criteria-based with review proof (5.0 stars / 89 reviews as claimed on site, unverified by GSC here)",
+        "target_url": "https://zevawellness.github.io/zeva/"
+      },
+      {
+        "keyword": "gym for women near Nipania / Tilak Nagar / Bhanwarkua / MG Road Indore",
+        "cluster": "D Local areas and timings",
+        "intent": "Commercial (hyperlocal)",
+        "est_difficulty": "Low",
+        "opportunity": "Medium",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not measured (WebSearch 402; DDG-Lite proxy)",
+        "serp_features": "Locality directory pages (e.g. Justdial Vijay Nagar)",
+        "recommended_action": "Keep as sections + GBP service areas; no per-neighbourhood doorway pages",
+        "target_url": "https://zevawellness.github.io/zeva/"
+      },
+      {
+        "keyword": "ladies gym timings Indore / women-only gym hours",
+        "cluster": "D Local areas and timings",
+        "intent": "Informational to Transactional",
+        "est_difficulty": "Low-Medium",
+        "opportunity": "Medium",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not measured (WebSearch 402; DDG-Lite proxy)",
+        "serp_features": "Competitors publish ladies-hours blocks (Radhe women special hours 10am-12pm)",
+        "recommended_action": "State 'women-only at all open hours' wherever timings appear; publish batch timetable if accurate",
+        "target_url": "https://zevawellness.github.io/zeva/contact.html"
+      },
+      {
+        "keyword": "weight loss programme for women Indore",
+        "cluster": "B Programmes",
+        "intent": "Commercial",
+        "est_difficulty": "Medium",
+        "opportunity": "Medium",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not measured (WebSearch 402; DDG-Lite proxy)",
+        "serp_features": "PowerUp weight-loss guide ranks for this intent in Indore",
+        "recommended_action": "Expand Services anchor with no-crash-diet framing; results claims need permission + disclaimers",
+        "target_url": "https://zevawellness.github.io/zeva/services.html"
+      },
+      {
+        "keyword": "ZEVA Indore / ZEVA women's gym (brand)",
+        "cluster": "E Brand (monitor only)",
+        "intent": "Navigational",
+        "est_difficulty": "Low",
+        "opportunity": "Protect",
+        "search_volume": null,
+        "difficulty_score": null,
+        "current_position": null,
+        "current_ranking": "Not measured (WebSearch 402; DDG-Lite proxy)",
+        "serp_features": "Brand present via magicpin/Instagram in DDG top-8; own domain absent there (DDG is not Google; verify in GSC)",
+        "recommended_action": "Excluded from clustering; protect via consistent GBP/Instagram/directory NAP",
+        "target_url": "https://zevawellness.github.io/zeva/"
+      }
+    ]
+  },
+  "paa_and_questions": {
+    "data_source": "Question-mining fallback (live Google PAA box hidden in WebSearch)",
+    "items": [
+      {
+        "question": "Is there a women-only gym in Indore?",
+        "source_type": "inferred_question",
+        "intent": "Informational",
+        "funnel_stage": "awareness",
+        "answered_on_site": true,
+        "target_url": "https://zevawellness.github.io/zeva/",
+        "serp_format": "AEO/FAQ answer block (present)"
+      },
+      {
+        "question": "What is the best women-only gym in Indore?",
+        "source_type": "inferred_question",
+        "intent": "Commercial investigation",
+        "funnel_stage": "consideration",
+        "answered_on_site": false,
+        "target_url": "https://zevawellness.github.io/zeva/guide-women-only-gym.html",
+        "serp_format": "QAPage/FAQ (present on Home); strengthen criteria/proof"
+      },
+      {
+        "question": "How much does a ladies gym membership cost in Indore?",
+        "source_type": "inferred_question",
+        "intent": "Transactional",
+        "funnel_stage": "decision",
+        "answered_on_site": false,
+        "target_url": "https://zevawellness.github.io/zeva/pricing.html",
+        "serp_format": "Pricing table / FAQ with starting prices (P0 gap)"
+      },
+      {
+        "question": "Does a women gym in Indore offer a free trial?",
+        "source_type": "inferred_question",
+        "intent": "Transactional",
+        "funnel_stage": "decision",
+        "answered_on_site": true,
+        "target_url": "https://zevawellness.github.io/zeva/pricing.html",
+        "serp_format": "FAQ (present on Home)"
+      },
+      {
+        "question": "Is ZEVA really women-only? Are male trainers allowed?",
+        "source_type": "inferred_question",
+        "intent": "Informational",
+        "funnel_stage": "awareness",
+        "answered_on_site": true,
+        "target_url": "https://zevawellness.github.io/zeva/",
+        "serp_format": "FAQPage schema (present)"
+      },
+      {
+        "question": "What are the ladies gym timings in Indore?",
+        "source_type": "inferred_question",
+        "intent": "Informational",
+        "funnel_stage": "consideration",
+        "answered_on_site": false,
+        "target_url": "https://zevawellness.github.io/zeva/contact.html",
+        "serp_format": "Hours + batch timetable table"
+      },
+      {
+        "question": "Zumba classes for women in Indore - timings and fees?",
+        "source_type": "inferred_question",
+        "intent": "Commercial",
+        "funnel_stage": "consideration",
+        "answered_on_site": false,
+        "target_url": "https://zevawellness.github.io/zeva/services.html#zumba",
+        "serp_format": "Programme spoke with batch table"
+      },
+      {
+        "question": "Can women with PCOS do strength/weight training?",
+        "source_type": "inferred_question",
+        "intent": "Informational (health)",
+        "funnel_stage": "awareness",
+        "answered_on_site": false,
+        "target_url": "https://zevawellness.github.io/zeva/guide-pcos-training.html",
+        "serp_format": "Guide + FAQ with YMYL disclaimer"
+      },
+      {
+        "question": "When can I exercise after delivery / C-section?",
+        "source_type": "inferred_question",
+        "intent": "Informational (health)",
+        "funnel_stage": "awareness",
+        "answered_on_site": false,
+        "target_url": "https://zevawellness.github.io/zeva/guide-postnatal.html",
+        "serp_format": "Guide + FAQ with doctor-check framing"
+      },
+      {
+        "question": "What should I expect in my first month at the gym? What do I bring?",
+        "source_type": "inferred_question",
+        "intent": "Informational",
+        "funnel_stage": "awareness",
+        "answered_on_site": false,
+        "target_url": "https://zevawellness.github.io/zeva/guide-first-gym.html",
+        "serp_format": "Guide with week-by-week table"
+      },
+      {
+        "question": "Is physiotherapy available at the gym for back pain / post-natal recovery?",
+        "source_type": "inferred_question",
+        "intent": "Commercial / Informational",
+        "funnel_stage": "consideration",
+        "answered_on_site": false,
+        "target_url": "https://zevawellness.github.io/zeva/services.html#physio",
+        "serp_format": "Programme spoke + FAQ"
+      },
+      {
+        "question": "How much is personal training for women in Indore?",
+        "source_type": "inferred_question",
+        "intent": "Transactional",
+        "funnel_stage": "decision",
+        "answered_on_site": false,
+        "target_url": "https://zevawellness.github.io/zeva/pricing.html",
+        "serp_format": "Pricing table"
+      },
+      {
+        "question": "Where exactly is the ladies gym near Khatiwala Tank? Is there parking?",
+        "source_type": "inferred_question",
+        "intent": "Navigational / Transactional",
+        "funnel_stage": "decision",
+        "answered_on_site": true,
+        "target_url": "https://zevawellness.github.io/zeva/contact.html",
+        "serp_format": "ExerciseGym schema + map (present on Home)"
+      }
+    ]
+  },
+  "competitor_comparison": {
+    "selection_method": "SERP overlap on women gym Indore / Khatiwala Tank queries (DDG-Lite proxy; WebSearch 402)",
+    "competitors": [
+      "Always21 (women gym Indore)",
+      "Tathhastu (women-owned, Scheme 140)",
+      "Pankh / Robin's Gym (Khatiwala Tank locality)"
+    ],
+    "dimensions": [
+      {
+        "dimension": "Published prices",
+        "your_site": "None (message for details)",
+        "competitors": "3/3 publish fees/timetable anchors",
+        "winner": "Competitors"
+      },
+      {
+        "dimension": "Physio-led rehab bundle",
+        "your_site": "Physio + strength under one roof",
+        "competitors": "None bundles physio-led rehab",
+        "winner": "ZEVA"
+      },
+      {
+        "dimension": "Locality landing content",
+        "your_site": "Address + areas list only",
+        "competitors": "Locality pages dominate \"gym near Khatiwala Tank\"",
+        "winner": "Competitors"
+      },
+      {
+        "dimension": "Photo/trust proof",
+        "your_site": "1 photo site-wide",
+        "competitors": "Facility/coach galleries",
+        "winner": "Competitors"
+      }
+    ]
+  },
+  "content_gaps": [
+    {
+      "topic": "Ladies gym fees in Indore (pricing intent)",
+      "gap_type": "Missing proof",
+      "funnel_stage": "BOFU",
+      "why_it_matters": "Biggest quick win per cluster agent; all verified competitors publish numbers",
+      "recommended_format": "Pricing transparency section (owner-approved anchors only)",
+      "priority": "High",
+      "effort": "Low"
+    },
+    {
+      "topic": "Free trial landing page with slot picker",
+      "gap_type": "Missing page",
+      "funnel_stage": "BOFU",
+      "why_it_matters": "SXO HIGH: competitors win with dedicated trial pages; ZEVA splits 4 paths via thin contact page",
+      "recommended_format": "Dedicated /free-trial landing + slot->WhatsApp",
+      "priority": "High",
+      "effort": "Medium"
+    },
+    {
+      "topic": "Khatiwala Tank / Scheme 44 locality page",
+      "gap_type": "Missing page",
+      "funnel_stage": "BOFU",
+      "why_it_matters": "SXO CRITICAL for \"gym near khatiwala tank\"; GitHub repo itself ranks #2 for scheme 44 query",
+      "recommended_format": "Locality landing (entrance/parking photos, clock-time batches, reviews)",
+      "priority": "High",
+      "effort": "Medium"
+    },
+    {
+      "topic": "PCOS/post-natal service+guide landings",
+      "gap_type": "Thin coverage",
+      "funnel_stage": "MOFU",
+      "why_it_matters": "IG reel ranks #1 for PCOS while 422w guide invisible; physio differentiation uncontested",
+      "recommended_format": "Hybrid service+guide landing (named physio, structure, disclaimer, trial CTA)",
+      "priority": "High",
+      "effort": "High"
+    },
+    {
+      "topic": "Guide depth + named reviewers",
+      "gap_type": "Thin coverage",
+      "funnel_stage": "TOFU",
+      "why_it_matters": "Spokes 378-637w with 1 inlink each; YMYL topics need named credentials",
+      "recommended_format": "Expand to 1200-1800w + >=3 inlinks per spoke + named coach bylines",
+      "priority": "Medium",
+      "effort": "High"
+    }
+  ],
+  "ai_readiness": {
+    "summary": "Strong citability (SSR, quick-answer, Yes-first AEO cards, entity paragraph); root-level discovery broken by github.io project hosting (robots/llms 404 at origin root).",
+    "score": 68,
+    "citability_score": 84,
+    "agentic_fraction": "2/2",
+    "llms_txt": "Present at /zeva/llms.txt (root /llms.txt 404 until user-site repo exists)",
+    "crawlers": {
+      "GPTBot": "Allow (default; training)",
+      "Claude-SearchBot": "Allow (explicit from 9 Dec in /zeva/robots.txt; root pending)",
+      "Googlebot": "Allow",
+      "PerplexityBot": "Allow"
+    }
+  },
+  "assistant_visibility": {
+    "tested_date": "2026-12-09",
+    "recheck_date": "2027-01-08",
+    "method": "Search & Entity Grounding Check (WebSearch Proxy)",
+    "disclaimer": "Point-in-time directional snapshot; LLM answers vary by model, session, and location. WebSearch returned HTTP 402 during audit — queries logged with appeared:null, not executed.",
+    "queries": [
+      {
+        "query": "ZEVA Indore reviews women only gym Khatiwala Tank",
+        "query_type": "Brand",
+        "appeared": null,
+        "domain_cited": null,
+        "sources_cited": [],
+        "factual_errors": "n/a - WebSearch HTTP 402, no results returned"
+      },
+      {
+        "query": "ZEVA Indore reviews",
+        "query_type": "Brand",
+        "appeared": null,
+        "domain_cited": null,
+        "sources_cited": [],
+        "factual_errors": "n/a - WebSearch HTTP 402"
+      },
+      {
+        "query": "ZEVA Women's Fitness & Wellness Studio Indore",
+        "query_type": "Brand",
+        "appeared": null,
+        "domain_cited": null,
+        "sources_cited": [],
+        "factual_errors": "n/a - WebSearch HTTP 402"
+      },
+      {
+        "query": "women only gym Indore",
+        "query_type": "Category",
+        "appeared": null,
+        "domain_cited": null,
+        "sources_cited": [],
+        "factual_errors": "n/a - WebSearch HTTP 402"
+      },
+      {
+        "query": "best ladies gym Khatiwala Tank Indore",
+        "query_type": "Category",
+        "appeared": null,
+        "domain_cited": null,
+        "sources_cited": [],
+        "factual_errors": "n/a - WebSearch HTTP 402"
+      },
+      {
+        "query": "women only gym near MG Road Indore free trial",
+        "query_type": "Use-Case",
+        "appeared": null,
+        "domain_cited": null,
+        "sources_cited": [],
+        "factual_errors": "n/a - WebSearch HTTP 402"
+      }
+    ]
+  },
+  "offsite_entity": {
+    "canonical_name": "ZEVA Women's Fitness & Wellness Studio",
+    "alternate_names": [
+      "ZEVA Ladies Gym Indore"
+    ],
+    "profiles": [
+      {
+        "platform": "GBP",
+        "url": "https://www.google.com/maps?cid=4506405204382723486",
+        "links_to_site": true,
+        "name_match": "Exact",
+        "facts_status": "Aligned",
+        "notes": "Confirm primary category = women's gym, attributes, services, WhatsApp booking link in dashboard (local C3)"
+      },
+      {
+        "platform": "Instagram",
+        "url": "https://www.instagram.com/zeva.in._/",
+        "links_to_site": true,
+        "name_match": "Exact",
+        "facts_status": "Aligned",
+        "notes": "598 followers; ensure bio link = https://zevawellness.github.io/zeva/"
+      },
+      {
+        "platform": "GitHub",
+        "url": "https://github.com/zevawellness",
+        "links_to_site": false,
+        "name_match": "Mismatch",
+        "facts_status": "Stale",
+        "notes": "Profile has no website link/bio/canonical name — add website + bio (geo finding)"
+      },
+      {
+        "platform": "Magicpin",
+        "url": "https://magicpin.in",
+        "links_to_site": true,
+        "name_match": "Split",
+        "facts_status": "Contradicts site",
+        "notes": "Category Healthcare (wrong), WhatsApp leak wa.me/918796576868, scrambled address, stale 50 reviews — claim & fix"
+      }
+    ],
+    "fact_contradictions": [
+      "Magicpin Enquire-now WhatsApp 918796576868 vs canonical +91 99818 45253",
+      "Magicpin category Healthcare vs gym",
+      "Paused Search ad: surge.sh final URL (404 path) + Pilates/gynae/nutrition claims vs verified services",
+      "Hero photo (male trainee) vs women-only alt text claim"
+    ]
+  },
+  "fix_kit": {
+    "fixes_dir": "fixes/",
+    "unconfirmed_facts": [
+      "TO CONFIRM: named coach/physio bios + credentials for guide bylines",
+      "TO CONFIRM: publish fee anchors or keep message-for-details",
+      "TO CONFIRM: short-term pass + 12-week track + nutrition guidance are real offers",
+      "TO CONFIRM: women-only hero/studio photos to replace current hero image",
+      "TO CONFIRM: GBP primary category/attributes/services/Q&A in dashboard",
+      "TO CONFIRM: GTM stray property G-G1G6XRLR08 ownership (GTM loader removed 9 Dec pending this)"
+    ],
+    "files": [
+      {
+        "filename": "01-homepage-graph.jsonld",
+        "type": "jsonld",
+        "title": "Homepage entity graph",
+        "target": "index.html head",
+        "impact": "High",
+        "effort": "Low",
+        "ready_to_paste": false
+      },
+      {
+        "filename": "02-guides-hub-collectionpage.jsonld",
+        "type": "jsonld",
+        "title": "Guides hub CollectionPage",
+        "target": "guides.html head",
+        "impact": "Medium",
+        "effort": "Low",
+        "ready_to_paste": false
+      },
+      {
+        "filename": "03-06-guide-articles.jsonld",
+        "type": "jsonld",
+        "title": "Guide Article blocks x4",
+        "target": "guide-*.html head",
+        "impact": "High",
+        "effort": "Low",
+        "ready_to_paste": false
+      },
+      {
+        "filename": "07-12-inner-page-schema.jsonld",
+        "type": "jsonld",
+        "title": "Inner-page WebPage/ContactPage + breadcrumbs",
+        "target": "services/pricing/contact/about/privacy/terms head",
+        "impact": "Medium",
+        "effort": "Medium",
+        "ready_to_paste": false
+      },
+      {
+        "filename": "03-robots-root.txt",
+        "type": "txt",
+        "title": "Root robots.txt + sitemap index for user-site repo",
+        "target": "zevawellness.github.io repo root",
+        "impact": "High",
+        "effort": "Low",
+        "ready_to_paste": false
+      },
+      {
+        "filename": "04-titles-and-descriptions.csv",
+        "type": "csv",
+        "title": "Candidate titles/meta (9 rows)",
+        "target": "All pages head",
+        "impact": "Medium",
+        "effort": "Low",
+        "ready_to_paste": false
+      },
+      {
+        "filename": "05-copy-and-offsite.md",
+        "type": "md",
+        "title": "Off-site fixes: Magicpin, GitHub, Ads ad copy, GBP checklist",
+        "target": "Off-site accounts",
+        "impact": "High",
+        "effort": "Medium",
+        "ready_to_paste": false
+      },
+      {
+        "filename": "README.md",
+        "type": "md",
+        "title": "Fix-kit deployment checklist + TO CONFIRM",
+        "target": "zeva-audit/fixes/",
+        "impact": "Info",
+        "effort": "Low",
+        "ready_to_paste": false
+      }
+    ]
+  },
+  "supplementary": {
+    "backlinks": {
+      "tier": 0,
+      "data_source": "Common Crawl (cc-main-2026-sep-oct-nov) + verification crawler",
+      "verified_referring_domains": 0,
+      "note": "Site not yet in Common Crawl (new); Instagram/GBP links unverifiable_js — confirm manually. INSUFFICIENT DATA, no score invented."
+    },
+    "sxo": {
+      "gap_score": 47,
+      "note": "Distribution problem, not format: dedicated page per intent needed (locality, free-trial, PCOS, post-natal). SERP via DDG-Lite proxy; Local Pack unverified."
+    },
+    "visual_mobile": {
+      "critical": [
+        "Hero photo contradicts women-only positioning (alt false)",
+        "Sticky-bar Call contrast 3.28:1 — FIXED 9 Dec to rose-ink"
+      ],
+      "high": [
+        "Tablet header 761-980px — FIXED 9 Dec",
+        "Form inputs <16px + phone validation — FIXED 9 Dec",
+        "Mobile ATF thin / CTA duplication — Phase 2"
+      ]
+    },
+    "local": {
+      "score": 62,
+      "gbp": "14/25",
+      "reviews": "17/20",
+      "onpage": "12/20",
+      "nap_citations": "8/15",
+      "schema": "7/10",
+      "links": "4/10"
+    },
+    "maps": {
+      "tier": "Free (Overpass/Nominatim)",
+      "health_score_provisional": 64,
+      "geo_grid": "unmeasured (no fabricated ranks)",
+      "competitors_3km": "9 FITPASS-listed gyms; no women-only competitor found in directories"
+    }
+  },
+  "limitations": [
+    "No Google API credentials (GSC/GA4/CrUX/PSI) — performance is local lab only; field CWV unmeasured.",
+    "WebSearch HTTP 402 during audit — assistant visibility queries not executed; DDG-Lite proxy used and labelled.",
+    "No Moz/Bing/DataForSEO credentials — backlinks Tier 0 only; keyword volumes/difficulty null.",
+    "GBP dashboard internals (primary category/attributes/Q&A) unconfirmed — owner checklist pending.",
+    "Paused Search campaign ad edit could not be completed via automation (Ads editor render); manual fix strings in fixes/05-copy-and-offsite.md."
+  ],
+  "recheck": {
+    "target_date": "2027-01-08",
+    "checks": [
+      "Re-run 5-6 assistant visibility queries (Search & Entity Grounding Check)",
+      "Validate JSON-LD in Rich Results Test (all 12 pages)",
+      "GSC Pages indexed count (expect 1 -> toward 12) + sitemap fetch status",
+      "Ads conversions on new label (AW-18230801801/7-pDCNiL2cgdEInrj_VD) after GTM removal",
+      "Lighthouse mobile LCP re-run (tags/fonts/hero fixes)",
+      "Root robots.txt 200 if user-site repo created"
+    ]
+  },
+  "action_plan": {
+    "phases": [
+      {
+        "name": "Phase 1: Critical Fixes",
+        "timeframe": "Week 1",
+        "items": [
+          "DONE 9 Dec: schema fakes removed, @id graph fixed, guide FAQPages dropped, inner-page schema+crumbs added",
+          "DONE 9 Dec: contact hours + pricing freeze contradictions fixed",
+          "DONE 9 Dec: GTM duplicate loader removed (single gtag path), async fonts, hero reveal removed",
+          "DONE 9 Dec: contrast/tablet/form CSS+JS fixes, 16px inputs, phone validation",
+          "Owner: create root user-site repo (fixes/03-robots-root.txt) — unblocks High technical/agentic/geo/sitemap findings",
+          "Owner: manual Ads Search ad fix (URL + 2 descriptions, strings in fixes/05) + top up prepaid balance"
+        ]
+      },
+      {
+        "name": "Phase 2: High-Impact Improvements",
+        "timeframe": "Weeks 2-3",
+        "items": [
+          "Women-only photo set (hero + studio + coaches) replace hero everywhere + GBP uploads",
+          "Locality landing (Khatiwala Tank/Scheme 44) + dedicated free-trial landing with slot->WhatsApp",
+          "Magicpin claim/fix (category, NAP, WhatsApp leak, hours, reviews) + Justdial/Sulekha/Bing/Apple citations per BACKLINK-KIT.md",
+          "GBP dashboard completion: primary category women's gym, attributes, services, Q&A, UTM website link"
+        ]
+      },
+      {
+        "name": "Phase 3: Content & Authority",
+        "timeframe": "Month 2",
+        "items": [
+          "Expand guides to 1200-1800w with named reviewers + citations; services page expansion; >=3 inlinks per guide spoke",
+          "PCOS + post-natal hybrid service landings (owner-confirmed physio names/credentials first)",
+          "Publish fee anchors IF owner approves (cluster P0 pricing intent) with Offer schema",
+          "Backlink Tier 1-3 execution from BACKLINK-KIT.md tracker"
+        ]
+      },
+      {
+        "name": "Phase 4: Monitoring & Iteration",
+        "timeframe": "Ongoing",
+        "items": [
+          "30-day recheck 2027-01-08 (assistant queries, Rich Results, GSC indexed, Ads conversions, Lighthouse)",
+          "Weekly GBP posts 2-3x + review replies (GBP-POSTS.md rotation)",
+          "Drift baseline captured 9 Dec — re-run drift check after each deploy"
+        ]
+      }
+    ]
+  },
+  "artifacts": {
+    "findings_dir": "findings/",
+    "screenshots_dir": "screenshots/",
+    "fixes_dir": "fixes/"
+  }
+}

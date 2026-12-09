@@ -1,0 +1,321 @@
+{
+  "audit": {
+    "site": "https://zevawellness.github.io/zeva/",
+    "entity": "ZEVA Women's Fitness & Wellness Studio, Indore",
+    "scope": "Content quality (QRG 11 Sep 2025): E-E-A-T, readability, depth/thin/duplicate, cross-page fact consistency, false-claim check, AI-citation readiness, title/meta quality",
+    "pages_crawled_canonical": 12,
+    "duplicate_url_note": "/ and /index.html share title/description/H1 (canonical -> /); counted once as home",
+    "method": "Reused output_dir/raw/crawl-summary.json + homepage.json; fetched 11 uncached pages via bundled render_page.py --mode auto --json (all is_spa:false); scored content_quality.py on extracted_text per page; metadata_template.py on 12 crawl title/description pairs; visible-text + JSON-LD scan of all 12 pages against orchestrator-verified facts",
+    "verified_facts_baseline": {
+      "type": "women-only gym above Zepto",
+      "address": "Plot 796, Khatiwala Tank, Scheme 44, Indore 452014",
+      "hours": "Mon-Sat 6:00-21:00, Sun 7:00-12:00",
+      "phone": "+91 99818 45253",
+      "rating": "5.0 stars / 89 Google reviews",
+      "offer": "free trial; membership tiers 1/3/6/12 months; no published prices",
+      "terms": "NO freeze/transfer/refund/cancellation",
+      "services_verified": ["strength training", "yoga", "Zumba", "physiotherapy", "personal training", "cardio / weight-loss coaching"]
+    },
+    "date": "2026-12-09"
+  },
+  "scores": {
+    "overall_content_quality": 62,
+    "overall_content_quality_note": "Human QRG judgement: strong prose/readability capped by 1 critical + 2 high trust defects, thin services/guides, anonymous YMYL authorship",
+    "content_quality_py_mean": 76.6,
+    "content_quality_py_note": "Advisory deterministic scorer (filler/AI-pattern/density/repetition); NOT an AI-authorship detector. Zero filler/AI-pattern hits site-wide.",
+    "eeat_composite_internal_weights": 45,
+    "eeat_note": "Internal skill scoring model (Experience 20 / Expertise 25 / Authoritativeness 25 / Trustworthiness 30); Google publishes no numeric E-E-A-T weights",
+    "ai_citation_readiness": 57,
+    "ai_citation_readiness_note": "Unweighted mean of per-page scores in pages[]; home (82) is the only strong citation surface"
+  },
+  "eeat_breakdown": {
+    "experience": {
+      "score": 36,
+      "weight_pct": 20,
+      "signals_present": ["assessment-first first-visit narrative", "concrete studio facts: above Zepto, first floor, street parking, mats/equipment provided", "guide-first-gym week-by-week walkthrough"],
+      "signals_missing": ["no named member stories/testimonials on-site (only aggregate 5.0/89 + outbound Google link on home)", "no coach/member names or photos", "1 image site-wide (home hero); about/services/contact/pricing/guides have 0 images per crawl-summary", "no case studies or results journeys"]
+    },
+    "expertise": {
+      "score": 47,
+      "weight_pct": 25,
+      "signals_present": ["competent guide content: progressive overload, soreness vs pain, cycle-aware scaling, pelvic-floor/diastasis checks, red-flag stop rules", "explicit 'Educational, not medical advice - speak to your doctor/gynaecologist' disclaimers on PCOS + postnatal guides", "core-and-pelvic-floor assessment before loading postnatal clients"],
+      "signals_missing": ["author is unnamed 'ZEVA coaching & physio team' on all 4 guides", "no credentials/qualifications/registrations/experience years for any coach or physio", "no medical reviewer named", "no sources/citations behind health-mechanism claims (e.g. insulin sensitivity)"]
+    },
+    "authoritativeness": {
+      "score": 41,
+      "weight_pct": 25,
+      "signals_present": ["5.0 stars / 89 Google reviews linked from home + GBP cid in schema", "Instagram @zeva.in._ linked site-wide"],
+      "signals_missing": ["no press/association/certification/award mentions", "no named experts", "guides cite no external sources"]
+    },
+    "trustworthiness": {
+      "score": 54,
+      "weight_pct": 30,
+      "signals_present": ["full street address + phone on all pages; email on privacy/terms", "thorough dated Privacy Policy (updated 6 Nov 2026: collection, retention 24mo enquiries/8yr financial, rights, 30-day response, DP Board complaint route)", "Terms dated 1 Dec 2026 with explicit section 4 no-freeze/no-refund policy", "honest no-prices rationale + 'quoted in writing, no hidden joining fee'"],
+      "signals_missing": ["CRITICAL: pricing FAQ freeze promise contradicts Terms section 4", "HIGH: contact page Sunday hours wrong/vague", "schema priceRange RsRs while site says prices never published", "FAQPage answers on guides exist only in schema, not visible", "no email on contact page body"]
+    }
+  },
+  "deterministic_checks": {
+    "content_quality_py": {
+      "tool": "content_quality.py on extracted_text (advisory)",
+      "pages": {
+        "home": {"overall": 94, "filler": 0, "ai_pattern": 0, "density": 0.955, "repetition": 15, "flags": []},
+        "about": {"overall": 70, "filler": 0, "ai_pattern": 0, "density": 0.084, "repetition": 3, "flags": ["low-density"]},
+        "services": {"overall": 69, "filler": 0, "ai_pattern": 0, "density": 0.079, "repetition": 2, "flags": ["low-density", "thin-content"]},
+        "pricing": {"overall": 71, "filler": 0, "ai_pattern": 0, "density": 0.178, "repetition": 4, "flags": ["low-density", "thin-content"]},
+        "contact": {"overall": 89, "filler": 0, "ai_pattern": 0, "density": 0.923, "repetition": 2, "flags": ["thin-content"]},
+        "guides": {"overall": 70, "filler": 0, "ai_pattern": 0, "density": 0.192, "repetition": 6, "flags": ["low-density", "thin-content"]},
+        "guide-first-gym": {"overall": 69, "filler": 0, "ai_pattern": 0, "density": 0.024, "repetition": 7, "flags": ["low-density"]},
+        "guide-pcos-training": {"overall": 72, "filler": 0, "ai_pattern": 0, "density": 0.179, "repetition": 5, "flags": ["low-density"]},
+        "guide-postnatal": {"overall": 68, "filler": 0, "ai_pattern": 0, "density": 0.034, "repetition": 6, "flags": ["low-density", "thin-content"]},
+        "guide-women-only-gym": {"overall": 76, "filler": 0, "ai_pattern": 0, "density": 0.318, "repetition": 4, "flags": []},
+        "privacy": {"overall": 86, "filler": 0, "ai_pattern": 0, "density": 0.643, "repetition": 13, "flags": []},
+        "terms": {"overall": 85, "filler": 0, "ai_pattern": 0, "density": 0.634, "repetition": 11, "flags": []}
+      }
+    },
+    "metadata_template_py": {
+      "tool": "metadata_template.py --pairs-file (12 crawl pairs; /index.html duplicate excluded)",
+      "site_risk": "low",
+      "templated_count": 0,
+      "templated_ratio": 0.0,
+      "shared_cta_phrases": {},
+      "site_flags": [],
+      "low_flags": [
+        {"url": "https://zevawellness.github.io/zeva/guide-pcos-training.html", "flag": "brand_suffix_in_description", "severity": "low"},
+        {"url": "https://zevawellness.github.io/zeva/guide-postnatal.html", "flag": "brand_suffix_in_description", "severity": "low"},
+        {"url": "https://zevawellness.github.io/zeva/services.html", "flag": "brand_suffix_in_description (possessive 'Explore ZEVA's...' - likely false positive; description length/enumeration is the real issue)", "severity": "low"}
+      ]
+    }
+  },
+  "fact_contradictions": [
+    {
+      "id": "FC-1",
+      "fact": "membership freeze",
+      "severity": "critical",
+      "status": "contradiction",
+      "evidence": [
+        {"page": "pricing.html", "quote": "Can I pause my membership? Yes - memberships include a freeze option for travel, illness or life getting in the way. Tell us in advance and we'll adjust the end date."},
+        {"page": "terms.html section 4", "quote": "we do not offer membership freezes, membership transfers, refunds, or cancellations... No freeze: membership time cannot be paused, suspended or frozen."}
+      ],
+      "verified_truth": "NO freeze (per orchestrator-verified facts; Terms is correct, pricing FAQ is false)",
+      "fix": "Replace pricing FAQ answer with the no-freeze/no-transfer/no-refund/no-cancellation position; audit ad/WhatsApp copy for repeats of the freeze promise"
+    },
+    {
+      "id": "FC-2",
+      "fact": "Sunday opening hours",
+      "severity": "high",
+      "status": "contradiction",
+      "evidence": [
+        {"page": "contact.html", "quote": "Studio hours: Monday - Saturday: Morning & evening batches; Sunday: By appointment (no clock times anywhere on page)"},
+        {"page": "home (x4) + ExerciseGym schema", "quote": "Monday-Saturday 6:00 am - 9:00 pm; Sunday 7:00 am - 12:00 pm (openingHoursSpecification 06:00-21:00 / 07:00-12:00)"}
+      ],
+      "verified_truth": "Sun 7:00-12:00 (contact page is wrong/vague)",
+      "fix": "contact.html: state 'Mon-Sat 6am-9pm, Sun 7am-12pm'; also add hours to the other 10 pages that omit them"
+    },
+    {
+      "id": "FC-3",
+      "fact": "Google review count phrasing",
+      "severity": "low",
+      "status": "inconsistent_form",
+      "evidence": [
+        {"page": "home meta description", "quote": "Rated 5.0 stars by 89+ women"},
+        {"page": "home body + entity block + AggregateRating schema", "quote": "Rated 5.0 on Google - 89 reviews / ratingValue 5.0, reviewCount 89"}
+      ],
+      "verified_truth": "5.0 / 89 reviews",
+      "fix": "Normalise to '89 Google reviews' everywhere (also drops the unverified reviewer-gender assertion)"
+    },
+    {
+      "id": "FC-4",
+      "fact": "guide last-updated date",
+      "severity": "low",
+      "status": "inconsistent_form",
+      "evidence": [
+        {"page": "all 4 guides (visible byline)", "quote": "Last updated 5 Dec 2026"},
+        {"page": "all 4 guides (Article JSON-LD dateModified)", "quote": "2026-12-03"}
+      ],
+      "fix": "Align schema dateModified with visible byline date"
+    },
+    {
+      "id": "FC-5",
+      "fact": "named services scope",
+      "severity": "medium",
+      "status": "inconsistent_taxonomy",
+      "evidence": [
+        {"page": "terms.html section 1", "quote": "including strength training, yoga and mobility, Zumba and dance fitness, physiotherapy and rehabilitation, and personal training (5 named; weight loss/functional/cardio absent)"},
+        {"page": "services.html / home / contact form", "quote": "8 programmes incl. Weight loss & transformation, Functional training, Cardio"}
+      ],
+      "fix": "Align Terms section 1 with the marketed programme list (or vice versa); confirm functional training and weight-loss track are real, bookable offers"
+    },
+    {
+      "id": "FC-6",
+      "fact": "membership availability right now",
+      "severity": "medium",
+      "status": "ambiguous",
+      "evidence": [
+        {"page": "pricing.html", "quote": "Right now: the free trial and one-to-one personal training. (immediately above 1/3/6/12-month membership cards, all 'Enquire about...')"}
+      ],
+      "fix": "Clarify whether membership blocks are currently sold or enquiry-only; sentence currently reads as if only trial + 1:1 are available"
+    }
+  ],
+  "false_or_unverified_claims": [
+    {"claim": "membership freeze option (pricing FAQ)", "verdict": "FALSE vs Terms s.4 + verified facts", "severity": "critical", "pages": ["pricing.html"]},
+    {"claim": "Sunday by appointment (contact hours)", "verdict": "CONTRADICTS verified Sun 7-12", "severity": "high", "pages": ["contact.html"]},
+    {"claim": "Functional training as distinct 7th programme (kettlebells/sleds/carries)", "verdict": "BEYOND verified offered list (strength, yoga, Zumba, physio, PT, cardio/weight-loss coaching) - verify real offer or merge into strength copy", "severity": "medium", "pages": ["services.html", "home", "contact.html"]},
+    {"claim": "short-term pass for brief Indore stays (pricing FAQ)", "verdict": "UNVERIFIED - no such tier in verified 1/3/6/12 set", "severity": "medium", "pages": ["pricing.html"]},
+    {"claim": "FAQPage answers on guides (15 Q&As)", "verdict": "SCHEMA-ONLY content, invisible in body; incl. efficacy claim 'better energy and sleep within two to three weeks, visible changes ... over eight to twelve weeks'", "severity": "high", "pages": ["guide-first-gym.html", "guide-pcos-training.html", "guide-postnatal.html", "guide-women-only-gym.html"]},
+    {"claim": "'best women-only gym in Indore' QAPage self-answer authored by ZEVA", "verdict": "UNVERIFIED SUPERLATIVE (self-published)", "severity": "medium", "pages": ["home (JSON-LD only)"]},
+    {"claim": "12-week weight-loss/transformation track; practical nutrition guidance", "verdict": "Weight-loss coaching verified; fixed 12-week shape + nutrition scope UNVERIFIED - confirm coaches deliver it and keep clear of dietitian claims (pcos guide correctly refers OUT to a qualified dietitian)", "severity": "medium", "pages": ["services.html", "home", "contact.html"]},
+    {"claim": "studio cleaned daily; batches are small; 5 min from MG Road; Vijay Nagar 10 min; Palasia 12 min; street parking", "verdict": "UNVERIFIED operational/distance claims (plausible, unevidenced on-site)", "severity": "low", "pages": ["guide-women-only-gym.html", "home"]},
+    {"claim": "priceRange RsRs (ExerciseGym schema)", "verdict": "Implies known price band while pricing/terms state prices are quoted, never published", "severity": "low", "pages": ["home (JSON-LD)"], "note": "schema fix belongs to technical pass; content claim flagged here"},
+    {"claim": "6-7 min read times on guides", "verdict": "INFLATED - guides are 302-411 extracted words (~1.5-2 min reading time)", "severity": "low", "pages": ["guide-first-gym.html", "guide-pcos-training.html", "guide-postnatal.html", "guide-women-only-gym.html"]},
+    {"claim": "Pilates (and CrossFit/sauna/steam/spinning/aqua/swimming/childcare/massage/salon/nutritionist-as-staff)", "verdict": "ABSENT - 0 hits in raw HTML incl. JSON-LD on all 12 pages; dietitian mention is an external referral, not a service claim", "severity": "none - CLEAR", "pages": ["all"]}
+  ],
+  "cross_page_consistency_summary": {
+    "phone": "PASS - +91 99818 45253 identical in text and tel: links on all 12 pages",
+    "address": "PASS - Plot 796 Khatiwala Tank Scheme (No.) 44 Indore 452014 on all pages (footer at minimum); trivial 'Scheme 44' vs 'Scheme No. 44' variants; 'above Zepto' omitted on some pages",
+    "hours": "FAIL - correct only on home; contradicted on contact; absent on other 10 pages",
+    "rating": "PARTIAL - 5.0/89 consistent where stated (home only, modulo FC-3 '89+')",
+    "free_trial": "PASS - one session + assessment, consistently described",
+    "tiers_and_prices": "PASS on 1/3/6/12 + no published prices (see FC-6 ambiguity + short-term-pass note)",
+    "no_freeze_terms": "FAIL - see FC-1",
+    "entity_name": "PASS with variants - legal long form consistent; OG short forms drift ('ZEVA Women's Studio', 'ZEVA Indore')"
+  },
+  "pages": [
+    {
+      "slug": "home", "url": "https://zevawellness.github.io/zeva/", "type": "homepage", "floor_words": 500,
+      "words_extracted": 814, "words_crawl": 1442, "depth_verdict": "pass (depth), repetition concern",
+      "title": "ZEVA - Women-Only Gym in Indore | Free Trial - Khatiwala Tank", "title_len": 61,
+      "meta_description_len": 164, "meta_issue": "overlength + '89+ women' drift (FC-3); candidate row in Fix Kit CSV",
+      "h1": "Strong is a feeling. Let's build it.",
+      "readability": {"fre": 69, "fk_grade": 6.9, "avg_sentence_words": 12.9},
+      "content_quality_py": 94, "ai_citation_readiness": 82,
+      "issues": ["intra-page triplication: hero quick-answer + 8 AEO cards + 6 FAQ (+schema) + entity paragraph restate same facts (repetition_score 15)", "QAPage JSON-LD self-answer 'best women-only gym in Indore' (unverified superlative)", "priceRange RsRs schema vs no-published-prices policy", "programme cards near-duplicate services.html copy"],
+      "strengths": ["entity paragraph + quick-answer block are model citable passages (name/type/address/hours/services/rating/trial/phone)", "visible FAQ matches FAQPage schema", "hours correct x4 + schema"]
+    },
+    {
+      "slug": "about", "url": "https://zevawellness.github.io/zeva/about.html", "type": "about", "floor_words": 500,
+      "words_extracted": 367, "words_crawl": 447, "depth_verdict": "thin",
+      "title": "About ZEVA - Women-Only Gym in Indore", "title_len": 37, "meta_description_len": 169,
+      "meta_issue": "overlength; candidate row in CSV. OG title differs ('A Women-Only Studio') - harmless social variant",
+      "h1": "A room built for women to take up space.", "readability": {"fre": 67, "fk_grade": 8.0, "avg_sentence_words": 16.6},
+      "content_quality_py": 70, "ai_citation_readiness": 45,
+      "issues": ["no founder/team/names/credentials/history (core E-E-A-T gap for an About page)", "space section is text tiles; 0 photos", "no entity fact block (hours/rating)"],
+      "strengths": ["clear values/positioning copy, non-generic voice"]
+    },
+    {
+      "slug": "services", "url": "https://zevawellness.github.io/zeva/services.html", "type": "service page", "floor_words": 800,
+      "words_extracted": 262, "words_crawl": 376, "depth_verdict": "FAIL - thin (33% of floor extracted)",
+      "title": "Women-Only Classes in Indore | Strength, Yoga, Zumba & Physio - ZEVA", "title_len": 68, "meta_description_len": 171,
+      "meta_issue": "title+description overlength; meta enumerates 8 programmes (detector low flag); candidate row in CSV",
+      "h1": "Find the way you like to move.", "readability": {"fre": 67, "fk_grade": 7.3, "avg_sentence_words": 13.7},
+      "content_quality_py": 69, "ai_citation_readiness": 55,
+      "issues": ["~25-30 words per programme; no batch times/formats/FAQs/outcomes per programme", "functional training + 12-week nutrition-guidance claims unverified (see false_or_unverified_claims)", "0 images", "no hours/rating/address facts on-page"],
+      "strengths": ["clean numbered programme structure, plain descriptions"]
+    },
+    {
+      "slug": "pricing", "url": "https://zevawellness.github.io/zeva/pricing.html", "type": "pricing/service", "floor_words": 800,
+      "words_extracted": 231, "words_crawl": 570, "depth_verdict": "thin in extracted (card-heavy); visible text carries tiers/inclusions/FAQs",
+      "title": "Women-Only Gym Membership Indore | Free Trial - ZEVA", "title_len": 52, "meta_description_len": 164,
+      "meta_issue": "candidate row in CSV (state tiers + no-prices-online explicitly)",
+      "h1": "Simple options. No hard sell.", "readability": {"fre": 79, "fk_grade": 4.9, "avg_sentence_words": 10.8},
+      "content_quality_py": 71, "ai_citation_readiness": 50,
+      "issues": ["CRITICAL freeze FAQ false vs Terms s.4 (FC-1)", "short-term pass unverified offer", "'Right now: free trial and 1:1' ambiguity vs membership cards (FC-6)", "no prices - verified/intentional, rationale honestly explained; inclusions list is a strength"],
+      "strengths": ["tier cards 1/3/6/12 consistent with home + guide schema", "'in writing, no hidden joining fee' trust copy"]
+    },
+    {
+      "slug": "contact", "url": "https://zevawellness.github.io/zeva/contact.html", "type": "contact/location", "floor_words": 500,
+      "words_extracted": 136, "words_crawl": 220, "depth_verdict": "thin (acceptable for contact ONLY if facts correct - they are not)",
+      "title": "Contact ZEVA - Women-Only Gym Khatiwala Tank, Indore", "title_len": 52, "meta_description_len": 147,
+      "meta_issue": "candidate row in CSV embeds correct hours",
+      "h1": "Come see the space for yourself.", "readability": {"fre": 75, "fk_grade": 5.5, "avg_sentence_words": 10.8},
+      "content_quality_py": 89, "ai_citation_readiness": 40,
+      "issues": ["HIGH: 'Sunday: By appointment', no clock times (FC-2)", "no email address on page body (email only on privacy/terms)", "form interest list includes functional training + transformation (unverified taxonomy)"],
+      "strengths": ["NAP + landmark + phone clear; WhatsApp deep-link form honest about mechanism"]
+    },
+    {
+      "slug": "guides", "url": "https://zevawellness.github.io/zeva/guides.html", "type": "hub", "floor_words": null,
+      "words_extracted": 159, "words_crawl": 177, "depth_verdict": "thin hub (cards + CTA only)",
+      "title": "Women's Fitness Guides for Indore | ZEVA", "title_len": 40, "meta_description_len": 140, "meta_issue": "none material",
+      "h1": "Straight answers, before you join.", "readability": {"fre": 72, "fk_grade": 7.2, "avg_sentence_words": 15.9},
+      "content_quality_py": 70, "ai_citation_readiness": 35,
+      "issues": ["no intro/entity facts/hours/rating to cite", "each guide linked only from hub (1 inlink per crawl) - discovery depends on hub + home links"]
+    },
+    {
+      "slug": "guide-first-gym", "url": "https://zevawellness.github.io/zeva/guide-first-gym.html", "type": "blog guide", "floor_words": 1500,
+      "words_extracted": 411, "words_crawl": 482, "depth_verdict": "thin (27% of floor)",
+      "title": "First Month at the Gym for Women | ZEVA Indore", "title_len": 46, "meta_description_len": 146, "meta_issue": "none material",
+      "h1": "Your first month at the gym, demystified.", "readability": {"fre": 83, "fk_grade": 4.8, "avg_sentence_words": 12.4},
+      "content_quality_py": 69, "ai_citation_readiness": 62,
+      "issues": ["byline 'ZEVA coaching & physio team', no named author/credentials", "'6 min read' vs 411 words (inflated)", "4 FAQPage Q&As schema-only incl. 2-3wk/8-12wk results claim", "byline date 5 Dec 2026 vs schema dateModified 2026-12-03 (FC-4)"],
+      "strengths": ["specific, reassuring, accurate beginner guidance; strong headings"]
+    },
+    {
+      "slug": "guide-pcos-training", "url": "https://zevawellness.github.io/zeva/guide-pcos-training.html", "type": "blog guide (YMYL)", "floor_words": 1500,
+      "words_extracted": 345, "words_crawl": 422, "depth_verdict": "thin (23% of floor)",
+      "title": "PCOS Strength Training Guide for Women | ZEVA Indore", "title_len": 52, "meta_description_len": 149,
+      "meta_issue": "brand_suffix_in_description low flag; candidate row in CSV",
+      "h1": "Strength training with PCOS, without the guesswork.", "readability": {"fre": 61, "fk_grade": 7.9, "avg_sentence_words": 12.6},
+      "content_quality_py": 72, "ai_citation_readiness": 60,
+      "issues": ["YMYL topic, anonymous team authorship, no citations/reviewer", "insulin-sensitivity mechanism asserted without source", "4 FAQPage Q&As schema-only", "7 min read vs 345 words; FC-4 date mismatch"],
+      "strengths": ["clear educational-not-medical-advice disclaimer + doctor/gynaecologist referral", "correctly refers nutrition plans OUT to qualified dietitian (no false in-house claim)", "cycle-aware programming caveats"]
+    },
+    {
+      "slug": "guide-postnatal", "url": "https://zevawellness.github.io/zeva/guide-postnatal.html", "type": "blog guide (YMYL)", "floor_words": 1500,
+      "words_extracted": 303, "words_crawl": 378, "depth_verdict": "thin (20% of floor)",
+      "title": "Post-Natal Return to Training Guide | ZEVA Indore", "title_len": 49, "meta_description_len": 153,
+      "meta_issue": "brand_suffix_in_description low flag; candidate row in CSV",
+      "h1": "Coming back after pregnancy, safely.", "readability": {"fre": 58, "fk_grade": 8.4, "avg_sentence_words": 13.1},
+      "content_quality_py": 68, "ai_citation_readiness": 60,
+      "issues": ["YMYL topic, anonymous authorship, no reviewer/citations", "'physiotherapy team can assess core/pelvic floor' - physio credentials unevidenced", "4 FAQPage Q&As schema-only", "7 min read vs 303 words; FC-4"],
+      "strengths": ["good safety sequencing: clearance -> pelvic floor/diastasis assessment -> breathing/walking -> progressive load; red-flag stop rules; disclaimer"]
+    },
+    {
+      "slug": "guide-women-only-gym", "url": "https://zevawellness.github.io/zeva/guide-women-only-gym.html", "type": "blog guide", "floor_words": 1500,
+      "words_extracted": 327, "words_crawl": 396, "depth_verdict": "thin (22% of floor)",
+      "title": "How to Choose a Women-Only Gym in Indore | ZEVA", "title_len": 47, "meta_description_len": 144, "meta_issue": "none material",
+      "h1": "Seven things to check before you join.", "readability": {"fre": 77, "fk_grade": 4.9, "avg_sentence_words": 9.6},
+      "content_quality_py": 76, "ai_citation_readiness": 65,
+      "issues": ["self-comparison tail asserts 'cleaned daily', 'batches are small' (unverified)", "3 FAQPage Q&As schema-only incl. cost answer", "6 min read vs 327 words; FC-4; anonymous byline"],
+      "strengths": ["checklist format highly citable; fair, non-disparaging competitor framing; advises checking cancellation/refund terms before paying (which makes the pricing.html freeze error worse by contrast)"]
+    },
+    {
+      "slug": "privacy", "url": "https://zevawellness.github.io/zeva/privacy.html", "type": "legal", "floor_words": null,
+      "words_extracted": 766, "words_crawl": 788, "depth_verdict": "pass",
+      "title": "Privacy Policy - ZEVA Women's Fitness & Wellness Studio, Indore", "title_len": 63, "meta_description_len": 170,
+      "meta_issue": "overlength; candidate row in CSV (low priority)",
+      "h1": "Privacy policy", "readability": {"fre": 54, "fk_grade": 9.8, "avg_sentence_words": 16.4},
+      "content_quality_py": 86, "ai_citation_readiness": 70,
+      "issues": ["none material; repetition 13 is legal boilerplate"],
+      "strengths": ["specific: Google lead forms, cookies/Ads/Analytics, retention periods, user rights, 30-day response, Data Protection Board route, age-16+ scope, dated 6 Nov 2026, email + phone + address"]
+    },
+    {
+      "slug": "terms", "url": "https://zevawellness.github.io/zeva/terms.html", "type": "legal", "floor_words": null,
+      "words_extracted": 561, "words_crawl": 582, "depth_verdict": "pass",
+      "title": "Terms & Conditions - ZEVA Women's Fitness & Wellness Studio, Indore", "title_len": 67, "meta_description_len": 182,
+      "meta_issue": "longest title/description on site; candidate row in CSV (low priority)",
+      "h1": "Terms & conditions", "readability": {"fre": 51, "fk_grade": 10.3, "avg_sentence_words": 16.9},
+      "content_quality_py": 85, "ai_citation_readiness": 65,
+      "issues": ["section 1 named-services list narrower than services.html marketing (FC-5)", "is itself contradicted by pricing.html freeze FAQ (FC-1) - terms page is the correct side"],
+      "strengths": ["section 4 model citable passage: explicit no-freeze/no-transfer/no-refund/no-cancellation with plain-language bullets; fees-quoted-directly; health/liability; Indore jurisdiction; dated 1 Dec 2026"]
+    }
+  ],
+  "duplicate_content": {
+    "cross_page_exact_sentences": "none material (only privacy/terms contact block repeats verbatim)",
+    "intra_home_triplication": "moderate - quick-answer + AEO cards + FAQ/schema + entity paragraph restate the same facts; repetition_score 15",
+    "home_vs_services_near_duplicate": "low-moderate - home programme cards are tightened rewordings of services.html blurbs; services.html adds too little to be a true destination page",
+    "duplicate_url": "/index.html duplicates home title/description/H1 (canonical -> /)"
+  },
+  "keyword_and_readability_summary": "Natural localisation-led keyword use ('women-only gym Indore', 'Khatiwala Tank'), no stuffing; FRE 51-83, FK grade 4.8-10.3, avg sentence 10-17 words; plain en-IN English; legal pages appropriately denser",
+  "recommendations_priority": [
+    {"priority": "critical", "action": "pricing.html: replace freeze FAQ with Terms s.4 position (no freeze/transfer/refund/cancellation); audit WhatsApp/ad copy for the same promise"},
+    {"priority": "high", "action": "contact.html: correct Sunday hours to 7am-12pm + add Mon-Sat clock times; propagate hours to GBP if wrong there too"},
+    {"priority": "high", "action": "Publish the 15 guide FAQ Q&As in visible body text or remove FAQPage schema; evidence/soften 2-3wk results claim"},
+    {"priority": "high", "action": "Expand services.html to 800+ words (per-programme detail, FAQs, photos, entity fact block)"},
+    {"priority": "high", "action": "Add named authors+credentials+reviewer and sources to PCOS/postnatal guides; expand toward real topical coverage; fix read-times"},
+    {"priority": "medium", "action": "Verify or remove: functional training as distinct programme, short-term pass, 12-week track shape, cleaned-daily/small-batch/drive-time claims; align Terms s.1 service list"},
+    {"priority": "medium", "action": "about.html: named team/bios, founder story, studio photos; add entity fact block"},
+    {"priority": "medium", "action": "Normalise '89+ women' -> '89 Google reviews'; add hours/rating to services/pricing/contact pages + metas (Fix Kit CSV)"},
+    {"priority": "low", "action": "Home: de-duplicate one fact-restatement layer; retire/reframe self-authored QAPage 'best gym' claim; remove/align RsRs priceRange (with technical pass)"},
+    {"priority": "low", "action": "Align guide schema dateModified with byline dates; apply 9 Fix Kit metadata rows"}
+  ],
+  "fix_kit": "fixes/04-titles-and-descriptions.csv (9 candidate rows: home, about, services, pricing, contact, guide-pcos-training, guide-postnatal, privacy, terms)"
+}

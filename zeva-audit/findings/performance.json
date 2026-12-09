@@ -1,0 +1,105 @@
+{
+  "category": "performance",
+  "url": "https://zevawellness.github.io/zeva/",
+  "date": "2026-12-09",
+  "platform": "GitHub Pages (github.io) static site",
+  "method": {
+    "lab": {
+      "tool": "Lighthouse 13.5.0 local (mobile simulated throttling: RTT 150ms, ~1.47Mbps down, 4x CPU, Moto G Power 412x823)",
+      "mobile_score": 48,
+      "mobile_score_wrapped_run": 41,
+      "desktop_score": 75,
+      "raw_files": ["raw/lighthouse-performance-mobile.json", "raw/lighthouse-performance-desktop.json"],
+      "note": "Run-to-run variance 41-48 on identical mobile runs via wrapper vs direct; metrics below from the direct full-LHR mobile run."
+    },
+    "field": {
+      "status": "unmeasured",
+      "reason": "PageSpeed Insights API keyless-quota rate-limited (error returned by pagespeed_check.py); no Google API key configured; no CrUX data obtained or invented. INP/LCP/CLS field p75 unknown."
+    },
+    "assets_measured_via": "curl HEAD/GET + render_page.py --mode auto (raw, not SPA)",
+    "thresholds_good": {"lcp_s": 2.5, "inp_ms": 200, "cls": 0.1}
+  },
+  "core_web_vitals": {
+    "lcp": {"lab_mobile_s": 4.94, "lab_desktop_s": 2.03, "lab_mobile_verdict": "poor", "lab_element_mobile": "p.lede in .hero-copy (text)", "lab_element_desktop": "img.hero-art__photo", "element_render_delay_ms_mobile": 1287, "element_render_delay_ms_desktop": 1437, "field": "unmeasured"},
+    "inp": {"lab": null, "field": "unmeasured", "lab_proxies_mobile": {"total_blocking_time_ms": 1698, "max_potential_fid_ms": 898, "bootup_time_s": 2.3}, "note": "INP is not measurable in lab; TBT/maxPotentialFID are proxies only, driven mainly by tag scripts. Own main.min.js bootup 63ms."},
+    "cls": {"lab_mobile": 0.0, "lab_desktop": 0.062, "desktop_culprit": ".hero-art shifted by Manrope/Fraunces web-font swap", "field": "unmeasured", "lab_verdict": "good (both form factors)"},
+    "other_lab_mobile": {"fcp_s": 3.53, "tti_s": 8.18, "speed_index_s": 3.53, "simulated_ttfb_ms": 605, "server_response_time_audit": "pass"},
+    "other_lab_desktop": {"fcp_s": 1.03, "tti_s": 2.39}
+  },
+  "page_weight_mobile_lab": {
+    "total_transfer_bytes": 893582, "requests": 28,
+    "by_type_bytes": {"script": 597624, "font": 174000, "image": 97681, "stylesheet": 11101, "document": 10882, "other": 2294},
+    "third_party_tag_stack_bytes": 590837,
+    "dom_elements": 458
+  },
+  "assets": {
+    "html": {"raw_bytes": 44491, "gzip_bytes": 10463},
+    "assets/css/style.min.css": {"raw_bytes": 41969, "gzip_transfer_bytes": 9844, "render_blocking_wasted_ms_lab": 172},
+    "assets/js/main.min.js": {"raw_bytes": 9813, "gzip_transfer_bytes": 3427, "bootup_ms_lab": 63},
+    "assets/img/hero.webp": {"bytes": 96272, "note": "preloaded, fetchpriority=high, picture/webp matched; no srcset/sizes"},
+    "assets/img/hero.jpg": {"bytes": 201124, "note": "non-WebP fallback + og:image only; not downloaded by modern browsers"},
+    "assets/img/favicon.svg": {"bytes": 653}
+  },
+  "render_blocking_lab": {
+    "est_savings_ms": 1750,
+    "fonts_css_wasted_ms": 944,
+    "fonts_css_transfer_bytes": 1257,
+    "style_min_css_wasted_ms": 172
+  },
+  "fonts": {
+    "request": "Fraunces ital,opsz,wght@0,9..144,300..700;1,9..144,300..600 & Manrope:wght@300..800&display=swap",
+    "css_raw_bytes": 4890, "font_face_rules": 24, "display_swap": true,
+    "files_actually_fetched_lab": [
+      {"file": "fraunces italic latin woff2", "transfer_bytes": 81565, "note": "serves mainly .display-italic span in H1"},
+      {"file": "fraunces normal latin woff2", "transfer_bytes": 67457},
+      {"file": "manrope latin woff2", "transfer_bytes": 24978}
+    ],
+    "total_font_transfer_bytes": 174000,
+    "preconnect": ["fonts.googleapis.com", "fonts.gstatic.com (crossorigin)"]
+  },
+  "third_party_tags": {
+    "loaders_measured_lab": [
+      {"src": "https://www.googletagmanager.com/gtag/js?id=AW-18230801801", "in_html": "direct <head> async", "transfer_bytes": 204312, "resource_bytes": 628578, "main_thread_ms": 287, "bootup_ms": 1238},
+      {"src": "https://www.googletagmanager.com/gtm.js?id=GTM-T8Z89NZL", "in_html": "direct <head> async", "transfer_bytes": 185534, "resource_bytes": 556288, "main_thread_ms": 157, "bootup_ms": 641},
+      {"src": "https://www.googletagmanager.com/gtag/js?id=G-DRYV3XCVF6&cx=c&gtm=4e6c71h1", "in_html": "loaded by GTM container", "transfer_bytes": 200687, "resource_bytes": 610181, "main_thread_ms": 113, "bootup_ms": 458}
+    ],
+    "also_observed_firing": ["GA4 collect tid=G-DRYV3XCVF6", "GA4 collect tid=G-G1G6XRLR08 (NOT in HTML - verify GTM container intent)", "AW viewthrough conversion + rmkt collect via DoubleClick"],
+    "unused_js_savings_kib_lab": 173,
+    "own_js_note": "gtag_report_conversion() returns true immediately - conversion stub pattern is correct and should be kept"
+  },
+  "caching_github_pages": {
+    "cache_control_all_first_party": "max-age=600",
+    "expires": "+600s", "etag": "present", "server": "GitHub.com", "edge_region": "centralindia", "edge_cache_node": "cache-bom (Fastly/Varnish)",
+    "cache_insight_est_savings_bytes": 101376,
+    "hero_webp_wasted_bytes": 88620,
+    "fixable_on_github_io": false,
+    "note": "GitHub Pages imposes max-age=600 and ignores _headers; long immutable caching requires a custom domain behind a CDN. ETag/304 revalidation mitigates repeat views."
+  },
+  "ttfb_evidence": {
+    "curl_cold_local_ms_range": [390, 660],
+    "note": "Includes DNS/TLS from auditing machine in India to centralindia edge; HTML X-Cache HIT when warm. Simulated TTFB subpart in lab LCP breakdown: 93ms mobile / 85ms desktop. TTFB is not the bottleneck; render-blocking + tags are."
+  },
+  "findings": [
+    {"severity": "critical", "id": "PERF-1-triple-tag-load", "title": "Three Google tag libraries loaded simultaneously (AW direct + GTM + GTM-loaded GA4 gtag) = 590,837B transfer, 557ms main-thread", "evidence": "Lighthouse third-parties-insight + bootup-time + unused-javascript (173KiB savings, all tag files)", "recommendation": "Consolidate to ONE loader path (GTM-only or direct gtag-only for AW+G-DRYV3XCVF6); keep dataLayer conversion stub; optionally delay tag load past LCP/first interaction; audit GTM container (fires undisclosed G-G1G6XRLR08)", "expected_impact": "high: ~-390KB transfer, most of 1,698ms lab TBT, lower INP risk"},
+    {"severity": "critical", "id": "PERF-2-render-blocking-fonts-css", "title": "Google Fonts stylesheet is render-blocking (944ms wasted) and gates LCP text paint via 3 woff2 chain ending ~1.5s", "evidence": "render-blocking-insight est. 1,750ms total savings; network-dependency-tree-insight longest chain = fonts CSS -> Fraunces woff2", "recommendation": "Self-host subset fonts with local @font-face and preload only needed latin file(s); or async CSS pattern with <noscript> fallback; keep preconnects only if fonts remain remote", "expected_impact": "high: up to ~1.7s lab LCP improvement (estimate)"},
+    {"severity": "high", "id": "PERF-3-hero-reveal-lcp", "title": "Above-fold hero (.hero-copy, .hero-art) starts at opacity:0 via .reveal 0.7s transition, delaying LCP paint", "evidence": "LCP element render delay 1,287ms mobile (p.lede) / 1,437ms desktop (hero img); style.css .reveal rules; main.min.js IntersectionObserver adds .is-visible after deferred load", "recommendation": "Remove .reveal from above-the-fold hero elements; keep reveal only below fold", "expected_impact": "high for mobile LCP (4.94s lab)"},
+    {"severity": "high", "id": "PERF-4-font-payload", "title": "174KB of variable woff2 fetched; 81.5KB italic Fraunces serves one H1 span; full axes requested", "evidence": "Lab network requests: Fraunces italic 81,565B, Fraunces normal 67,457B, Manrope 24,978B; 24 @font-face subset rules in fonts CSS", "recommendation": "Narrow to used weights/styles, subset, drop or statically cut italic axis, self-host; preload at most Manrope latin", "expected_impact": "medium-high: -80..-120KB, earlier text paint, less font-swap CLS"},
+    {"severity": "high", "id": "PERF-5-github-pages-cache-600", "title": "All first-party assets capped at Cache-Control max-age=600 (10 min) on github.io", "evidence": "curl headers for /, style.min.css, main.min.js, hero.webp/jpg: max-age=600, Expires +600s; cache-insight est. 99KiB wasted (hero.webp 88,620B)", "recommendation": "Not fixable on github.io; move to custom domain behind CDN with fingerprinted immutable assets for long TTL; until then rely on ETag revalidation", "expected_impact": "medium (repeat views): ~99KB saved per repeat view in lab model"},
+    {"severity": "medium", "id": "PERF-6-hero-no-srcset", "title": "Single 1400x900 hero source, no srcset/sizes; ~40KiB delivery waste on mobile tall crop", "evidence": "image-delivery-insight: hero.webp 96,272B, wastedBytes 40,472; rendered 376x910 mobile in aspect-ratio 1/1.05 container, object-fit cover", "recommendation": "Responsive WebP srcset (480/828/1200w) + sizes, recompress or AVIF; keep preload matched to picture source; hero.jpg 201KB is fallback/og only, not a page-weight issue", "expected_impact": "medium: ~40KB on mobile"},
+    {"severity": "medium", "id": "PERF-7-continuous-animation", "title": "Infinite animations (marquee 34s, art-breathe 16s, badge/orb) + backdrop-filter blur add style/layout main-thread cost", "evidence": "mainthread-work-breakdown Style&Layout 2,446ms (lab, incl. fonts/tags); forced-reflow unattributed 593ms", "recommendation": "Pause animations when offscreen via IntersectionObserver; keep transform/opacity-only; prefers-reduced-motion already handled", "expected_impact": "low-medium: scroll jank / INP-adjacent on low-end Android"},
+    {"severity": "low", "id": "PERF-8-unused-js-own-code", "title": "Unused-JS savings are ~entirely third-party; own main.min.js is lean", "evidence": "unused-javascript savings 173KiB all in gtag/gtm files; main.min.js 3,427B transfer, 63ms bootup, defer", "recommendation": "No own-JS action; addressed by PERF-1", "expected_impact": "none standalone"}
+  ],
+  "positives": [
+    "CLS lab good: 0 mobile, 0.062 desktop (desktop shift is font-swap, PERF-4)",
+    "Images have explicit width/height; map iframe lazy with fixed height; DOM 458 elements",
+    "main.min.js defer, 9,813B raw / 3,232B gzip; HTML gzip 10,463B",
+    "font-display:swap + preconnect hints correct; hero.webp preload/fetchpriority correct",
+    "Warm edge cache fast (BOM/centralindia, X-Cache HIT); HSTS enabled",
+    "gtag_report_conversion stub returns immediately - tel: links never blocked by tags"
+  ],
+  "verification_next_steps": [
+    "Re-run PSI with a Google API key to obtain field (CrUX) p75 LCP/INP/CLS or confirm no-data status",
+    "Ship web-vitals RUM (onLCP/onINP/onCLS) to GA4 for field INP/CLS on real devices",
+    "After PERF-1..4 fixes, re-run local Lighthouse mobile and target lab LCP <=2.5s, TBT <300ms"
+  ]
+}

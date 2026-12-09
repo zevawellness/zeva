@@ -1,0 +1,25 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "AboutPage",
+      "@id": "https://zevawellness.github.io/zeva/about.html#webpage",
+      "url": "https://zevawellness.github.io/zeva/about.html",
+      "name": "About ZEVA — Women-Only Gym in Indore",
+      "description": "ZEVA is a women-only fitness and wellness studio in Khatiwala Tank, Indore. Learn about our approach: safe space, form-first coaching, physio-led recovery and community.",
+      "inLanguage": "en-IN",
+      "isPartOf": { "@id": "https://zevawellness.github.io/zeva/#website" },
+      "about": { "@id": "https://zevawellness.github.io/zeva/#gym" },
+      "publisher": { "@id": "https://zevawellness.github.io/zeva/#gym" },
+      "mainEntity": { "@id": "https://zevawellness.github.io/zeva/#gym" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://zevawellness.github.io/zeva/about.html#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://zevawellness.github.io/zeva/" },
+        { "@type": "ListItem", "position": 2, "name": "About", "item": "https://zevawellness.github.io/zeva/about.html" }
+      ]
+    }
+  ]
+}

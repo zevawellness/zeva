@@ -32,6 +32,12 @@ Allow: /
 User-agent: Google-InspectionTool
 Allow: /
 
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
 Sitemap: https://zevawellness.github.io/zeva/sitemap.xml
 
 # AI / answer-engine hints

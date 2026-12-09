@@ -1,0 +1,109 @@
+{
+  "audit": "local-seo",
+  "business": "ZEVA Women's Fitness & Wellness Studio, Indore",
+  "site": "https://zevawellness.github.io/zeva/",
+  "date": "2026-12-09",
+  "score_total": 62,
+  "score_max": 100,
+  "business_type": "brick-and-mortar",
+  "industry_vertical": "health-fitness-women-only-gym",
+  "scores": {
+    "gbp_signals": { "score": 14, "weight": 25 },
+    "reviews_reputation": { "score": 17, "weight": 20 },
+    "local_onpage": { "score": 12, "weight": 20 },
+    "nap_citations": { "score": 8, "weight": 15 },
+    "local_schema": { "score": 7, "weight": 10 },
+    "local_links_authority": { "score": 4, "weight": 10 }
+  },
+  "verified_facts": {
+    "address": "Plot No. 796, Khatiwala Tank, Scheme No. 44, Indore 452014",
+    "landmark": "first floor above Zepto store",
+    "phone": "+91 99818 45253",
+    "hours": { "mon_sat": "06:00-21:00", "sun": "07:00-12:00" },
+    "geo": [22.6953898, 75.8598368],
+    "gbp": { "rating": 5.0, "reviews": 89, "cid": 4506405204382723486 },
+    "gbp_posts_2026_12_09": ["Offer: Free trial session this week (9-16 Dec)", "Update: studio tour"],
+    "owner_replied_latest_review": true
+  },
+  "nap_consistency": {
+    "canonical": "ZEVA Women's Fitness & Wellness Studio | Plot No. 796, Khatiwala Tank, Scheme No. 44, Indore 452014 | +91 99818 45253",
+    "sources": [
+      { "source": "homepage visible/footer", "name": "match", "address": "match", "phone": "match", "hours": "match" },
+      { "source": "homepage JSON-LD ExerciseGym", "name": "match", "address": "match", "phone": "variant: +91-99818-45253 (dashed)", "hours": "match", "geo": "match 7dp" },
+      { "source": "contact.html", "name": "match", "address": "match visible; meta abbreviated (Plot 796/Scheme 44)", "phone": "match", "hours": "MISMATCH: Sunday 'By appointment', no clock times", "geo": "meta match; embed is name-query not coords" },
+      { "source": "about/services/pricing/guides footers+meta", "name": "match", "address": "match", "phone": "match", "hours": "absent", "geo": "meta match, no schema" },
+      { "source": "terms/privacy", "name": "match", "address": "match", "phone": "match" },
+      { "source": "llms.txt", "name": "match", "address": "match", "phone": "match", "hours": "match" },
+      { "source": "GBP (verified brief)", "name": "match", "address": "match", "phone": "match", "hours": "match", "geo": "match" },
+      { "source": "Magicpin https://magicpin.in/Indore/Khatiwala-Tank/Healthcare/Zeva-Womens-Fitness-and-Wellness-Studio-Indore-(Madhya-Pradesh)/store/325b36b", "name": "variant: suffix '- Indore (Madhya Pradesh)'", "address": "MISMATCH: 'scheme no 44, 796, Khatiwala Tank, Indore, Madhya Pradesh 452014, Khatiwala Tank, Indore'", "phone": "MISMATCH WhatsApp wa.me/918796576868 vs canonical 919981845253; call tel:+919981845253 match", "hours": "missing", "category": "MISMATCH: Healthcare", "rating": "variant: 5.0 (50) stale vs GBP 5.0/89", "photos": "40 photos" },
+      { "source": "Justdial/Sulekha/IndiaMART/Bing/Apple/Facebook", "status": "not_observable", "detail": "Justdial 403, IndiaMART shell-only, Sulekha guessed URL 404, search tool 402/DDG bot challenge; internal plans list unchecked. Presence unknown - not assumed present or absent." }
+    ]
+  },
+  "gbp": {
+    "rating": 5.0, "review_count": 89,
+    "posts": "Offer+Update published 2026-12-09; prior cadence unknown; 2-3x/week plan exists (GBP-POSTS.md)",
+    "primary_category": "UNVERIFIED - no GBP API access; checklist pending since 2026-11-20",
+    "secondary_categories": "UNVERIFIED",
+    "attributes": "UNVERIFIED",
+    "services_tab": "UNVERIFIED",
+    "products": "UNVERIFIED (draft contains retired 2+1)",
+    "qa": "UNVERIFIED (5 seeded drafts, publication not evidenced)",
+    "photos": "UNVERIFIED count on GBP; Magicpin shows 40 (likely synced); hero photo reportedly shows male trainee (owner note, unverified pixels)"
+  },
+  "reviews": {
+    "rating": 5.0, "count": 89,
+    "velocity_sample": "Magicpin-syndicated Google reviews: 12h ago, 1d ago, 1wk ago, 2wk x2, 4wk ago - steady recent cadence, no visible gap",
+    "themes": ["women-only safety/comfort", "named trainers Saloni/Shalini/Zainab/Sneha", "owner Zeba praised", "clean/well-maintained equipment", "beginner-friendly form coaching"],
+    "flags": ["one review mentions Pilates + gynaecologist (not claimed on site)", "no on-site review widget or individual Review schema", "response rate across all 89 not computable from accessible data; latest replied per brief"],
+    "owner_responses": "latest replied (brief); 7-review backlog cleared 2026-11-20"
+  },
+  "schema": {
+    "homepage": {
+      "type": "ExerciseGym", "correct_subtype": true,
+      "required_present": ["name", "address"],
+      "recommended_present": ["geo 7dp", "openingHoursSpecification exact", "telephone (dashed variant)", "url", "aggregateRating 5.0/89", "priceRange", "paymentAccepted", "hasMap cid", "hasOfferCatalog 6 services"],
+      "gaps": ["sameAs Instagram only", "areaServed bare 'Indore' string", "logo=favicon.svg", "telephone format variant"]
+    },
+    "other_pages": "contact/about/services/pricing: no JSON-LD; guides: minimal about-ExerciseGym stub (name/address/telephone only)"
+  },
+  "location_page": {
+    "type": "single-location",
+    "homepage_visit_section": "strong: address, hours, landmark, parking, geo directions x3, coord embed, areas list (9)",
+    "contact_page": "weak: 220 words, wrong Sunday hours, no clock times, no parking/access prose, name-query embed, no schema",
+    "areas_mismatch": "homepage list 9 areas vs footer blurb 6 areas (footer missing Bhanwarkua, Vijay Nagar, Palasia)",
+    "parking": "homepage only: 'street parking on the lane' x2; absent on contact"
+  },
+  "findings": [
+    { "id": "C1", "severity": "critical", "title": "contact.html Sunday hours contradict verified hours", "evidence": "contact.html live: 'Sunday: By appointment' vs schema/homepage Sun 07:00-12:00" },
+    { "id": "C2", "severity": "critical", "title": "Magicpin WhatsApp enquiries go to wrong number", "evidence": "magicpin store/325b36b wa.me/918796576868 vs canonical wa.me/919981845253" },
+    { "id": "C3", "severity": "critical", "title": "GBP primary category/attributes/services unverified (#1 ranking factor unconfirmed)", "evidence": "no GBP access; MARKETING-LOCAL-SEO-PACK.md S7 unchecked since 2026-11-20; 9 Dec report evidences posts+replies only" },
+    { "id": "C4", "severity": "critical", "title": "Hero photo reportedly shows male trainee vs women-only positioning", "evidence": "ZEVA-REPORT.md L28 owner note; alt text claims women training; pixels not inspected" },
+    { "id": "H1", "severity": "high", "title": "Contact page thin/schema-less/inconsistent embed", "evidence": "220 words, schema_types [], name-query embed vs homepage coord embed" },
+    { "id": "H2", "severity": "high", "title": "Magicpin wrong category (Healthcare), scrambled address, no hours, stale 5.0(50)", "evidence": "live Magicpin fetch store/325b36b" },
+    { "id": "H3", "severity": "high", "title": "Tier-1 India citations not observable (Justdial/Sulekha/IndiaMART/Bing/Apple/Facebook)", "evidence": "Justdial 403, IndiaMART shell, Sulekha 404, search 402/DDG captcha; internal checklists unchecked" },
+    { "id": "H4", "severity": "high", "title": "Freeze policy contradiction pricing vs Terms", "evidence": "pricing.html 'include a freeze option' vs terms.html S4 'No freeze... cannot be paused'" },
+    { "id": "H5", "severity": "high", "title": "sameAs = Instagram only", "evidence": "homepage JSON-LD sameAs single URL" },
+    { "id": "H6", "severity": "high", "title": "Retired 2+1 @ Rs6,000 offer persists in marketing/ads artefacts", "evidence": "GBP-POSTS.md 'no 2+1 (retired)' vs MARKETING packs + Ads UTM zeva_2plus1_2026" },
+    { "id": "M1", "severity": "medium", "title": "Catchment list mismatch footer (6) vs homepage (9); telephone/schema format variants", "evidence": "index.html footer blurb vs areas-list; schema +91-99818-45253" },
+    { "id": "M2", "severity": "medium", "title": "Magicpin description oversells 'nutrition guidance'; review claims Pilates/gynaecologist", "evidence": "Magicpin overview text; Munira Dewaswala review via Magicpin" }
+  ],
+  "top_actions": [
+    "Critical: fix contact.html Sunday/clock hours to verified values",
+    "Critical: confirm GBP primary category=Women's gym, Storefront, pin, phone, UTM website, WhatsApp booking link in business.google.com",
+    "Critical: fix Magicpin WhatsApp number, category, address, hours, offer name",
+    "Critical: replace hero/GBP lead photo if male trainee present",
+    "High: complete GBP attributes/services/products/Q&A (only-where-true); retire 2+1 draft unless live",
+    "High: rebuild contact.html as location hub + @id schema reuse on services/pricing/about",
+    "High: resolve freeze-policy contradiction to one truth",
+    "High: verify-or-create Justdial/Sulekha/IndiaMART/Bing/Apple/Facebook with identical NAP; extend sameAs",
+    "Medium: unify catchment list + telephone format; keep aggregateRating in sync with GBP",
+    "Medium: sustain GBP posts 2-3x/week with real women-only photos; reply <=48h; scrub retired-offer ad assets"
+  ],
+  "limitations": [
+    "No DataForSEO data supplied or called (no MCP as subagent); GBP internal fields, map-pack/grid rankings and exact review velocity not measurable - marked unverified, not failed",
+    "Public GBP fetch returned no readable content; GBP facts from brief snapshot + owner 9 Dec report + Magicpin syndication",
+    "Justdial 403 / IndiaMART shell / Sulekha 404 / search-tool 402 + DDG bot challenge: Tier-1 citation presence unknown",
+    "Hero-photo male-trainee claim is owner-reported (ZEVA-REPORT.md); pixels not inspected",
+    "Review sample = 6 Magicpin-syndicated Google reviews; full response rate not computable"
+  ]
+}

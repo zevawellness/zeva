@@ -1,0 +1,30 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ContactPage",
+      "@id": "https://zevawellness.github.io/zeva/contact.html#webpage",
+      "url": "https://zevawellness.github.io/zeva/contact.html",
+      "name": "Contact ZEVA — Women-Only Gym Khatiwala Tank, Indore",
+      "description": "Visit ZEVA Women's Fitness & Wellness Studio at Plot 796, Khatiwala Tank, Scheme 44, Indore. Call or WhatsApp +91 99818 45253 to book a free trial.",
+      "inLanguage": "en-IN",
+      "isPartOf": { "@id": "https://zevawellness.github.io/zeva/#website" },
+      "about": { "@id": "https://zevawellness.github.io/zeva/#gym" },
+      "publisher": { "@id": "https://zevawellness.github.io/zeva/#gym" },
+      "mainEntity": { "@id": "https://zevawellness.github.io/zeva/#gym" },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+91-99818-45253",
+        "areaServed": "Indore"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://zevawellness.github.io/zeva/contact.html#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://zevawellness.github.io/zeva/" },
+        { "@type": "ListItem", "position": 2, "name": "Contact", "item": "https://zevawellness.github.io/zeva/contact.html" }
+      ]
+    }
+  ]
+}

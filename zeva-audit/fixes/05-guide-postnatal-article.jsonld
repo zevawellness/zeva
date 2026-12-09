@@ -1,0 +1,29 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://zevawellness.github.io/zeva/guide-postnatal.html#article",
+      "headline": "Coming back after pregnancy, safely.",
+      "description": "When and how to return to exercise after pregnancy — core and pelvic floor checks, physio-led progression, and what to avoid. Guidance from ZEVA, Indore.",
+      "image": "https://zevawellness.github.io/zeva/assets/img/hero.jpg",
+      "inLanguage": "en-IN",
+      "author": { "@id": "https://zevawellness.github.io/zeva/#gym" },
+      "publisher": { "@id": "https://zevawellness.github.io/zeva/#gym" },
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-05",
+      "mainEntityOfPage": { "@type": "WebPage", "@id": "https://zevawellness.github.io/zeva/guide-postnatal.html" },
+      "about": { "@id": "https://zevawellness.github.io/zeva/#gym" },
+      "isPartOf": { "@id": "https://zevawellness.github.io/zeva/#website" }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://zevawellness.github.io/zeva/guide-postnatal.html#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://zevawellness.github.io/zeva/" },
+        { "@type": "ListItem", "position": 2, "name": "Guides", "item": "https://zevawellness.github.io/zeva/guides.html" },
+        { "@type": "ListItem", "position": 3, "name": "Post-natal return to training", "item": "https://zevawellness.github.io/zeva/guide-postnatal.html" }
+      ]
+    }
+  ]
+}

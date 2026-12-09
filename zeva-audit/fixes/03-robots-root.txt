@@ -1,0 +1,52 @@
+# Root robots.txt for zevawellness.github.io (user-site repo)
+# Owner: create public repo "zevawellness.github.io" under github.com/zevawellness,
+# enable Pages (source: main branch / root), commit the two files below.
+# 1) robots.txt  2) sitemap.xml (sitemap index pointing at the /zeva/ sitemap)
+# Why: crawlers/agents only read origin-root robots; /zeva/robots.txt alone is undiscoverable.
+
+# ============ FILE 1: robots.txt ============
+User-agent: *
+Allow: /zeva/
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+Sitemap: https://zevawellness.github.io/zeva/sitemap.xml
+
+# ============ FILE 2: sitemap.xml ============
+<?xml version="1.0" encoding="UTF-8"?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <sitemap>
+    <loc>https://zevawellness.github.io/zeva/sitemap.xml</loc>
+  </sitemap>
+</sitemapindex>

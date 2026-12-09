@@ -1,0 +1,153 @@
+{
+  "category": "Maps Visibility",
+  "capability_tier": "Tier 0: free APIs only, no DataForSEO data was passed to this agent",
+  "tier_1_datasets_supplied": [],
+  "dataforseo_credits_consumed": 0,
+  "audit_date": "2026-12-09",
+  "business": {
+    "name": "ZEVA Women's Fitness & Wellness Studio",
+    "alternate_name": "ZEVA Ladies Gym Indore",
+    "category_schema": "ExerciseGym",
+    "address": {
+      "street": "Plot No. 796, Khatiwala Tank, Scheme No. 44",
+      "locality": "Indore",
+      "region": "Madhya Pradesh",
+      "postal_code": "452014",
+      "country": "IN"
+    },
+    "phone_e164": "+919981845253",
+    "geo": { "latitude": 22.6953898, "longitude": 75.8598368 },
+    "website": "https://zevawellness.github.io/zeva/",
+    "google_maps_cid_url": "https://www.google.com/maps?cid=4506405204382723486",
+    "instagram": "https://www.instagram.com/zeva.in._/",
+    "hours": "Mon-Sat 06:00-21:00, Sun 07:00-12:00"
+  },
+  "maps_health_score": {
+    "total_provisional": 64,
+    "total_weighted_exact": 63.6,
+    "note": "Tier 0 provisional public-signal score. Geo-grid dimension excluded and redistributed (GBP +10, Reviews +10, Cross-Platform +5). NOT a measured ranking score.",
+    "dimensions": [
+      { "name": "Geo-Grid Visibility / SoLV", "weight_percent": 0, "score": null, "status": "unmeasured", "weighted_points": null },
+      { "name": "GBP Profile Completeness", "weight_percent": 30, "score_provisional": 62, "weighted_points": 18.6, "status": "provisional_public_signals_only" },
+      { "name": "Review Health", "weight_percent": 30, "score_provisional": 75, "weighted_points": 22.5, "status": "provisional_velocity_and_response_unmeasured" },
+      { "name": "Cross-Platform Presence", "weight_percent": 20, "score": 35, "weighted_points": 7.0, "status": "measured_where_fetchable" },
+      { "name": "Competitor Position", "weight_percent": 10, "score_provisional": 70, "weighted_points": 7.0, "status": "provisional_no_rank_data" },
+      { "name": "Schema & AI Readiness", "weight_percent": 10, "score": 85, "weighted_points": 8.5, "status": "measured_from_corpus" }
+    ]
+  },
+  "geo_grid": {
+    "status": "unmeasured",
+    "solv_percent": null,
+    "queries": ["gym near me", "women gym Indore", "gym Khatiwala Tank"],
+    "ranks_note": "No ranks fabricated. Tier 1 Maps SERP with location_coordinate required.",
+    "reference_points": [
+      { "label": "Studio (Plot 796)", "latitude": 22.6953898, "longitude": 75.8598368, "source": "client brief + site geo meta", "distance_km_from_studio": 0 },
+      { "label": "Khatiwala Tank Garden", "latitude": 22.6976789, "longitude": 75.861118, "source": "Nominatim bounded search", "distance_km_from_studio": 0.29 },
+      { "label": "MG Road (M.G.ROAD segment)", "latitude": 22.7194499, "longitude": 75.8485572, "source": "Nominatim 'M G Road Indore'", "distance_km_from_studio": 2.91 },
+      { "label": "Vijay Nagar Square", "latitude": 22.7511477, "longitude": 75.8955492, "source": "Nominatim bounded search", "distance_km_from_studio": 7.2, "directory_competitor_context": "LyfSkills Vijay Nagar: The Fitness Lounge" },
+      { "label": "Nipania (SICA area)", "latitude": 22.7557635, "longitude": 75.9288749, "source": "Nominatim bounded search", "distance_km_from_studio": 9.76, "directory_competitor_context": "LyfSkills Nipania: BOLT FITNESS CLUB" }
+    ]
+  },
+  "gbp_profile": {
+    "completeness_score_provisional": 62,
+    "rating": 5.0,
+    "review_count": 89,
+    "rating_source": "orchestrator-verified public panel 2026-12-09; corroborated by website schema/hero in raw corpus",
+    "maps_cid_fetch": "returned Maps lite JS shell, no parseable business fields",
+    "observed": ["name", "address", "geo pin/directions links", "phone", "website URL", "hasMap CID", "rating", "review count", "website hours (GBP hours unmeasured)", "schema category ExerciseGym (GBP category unmeasured)", "Instagram in schema sameAs"],
+    "unmeasured": ["GBP primary category", "women-only/female-owned attributes", "services list", "photos count", "Q&A count/content", "posts activity", "messaging/booking adoption", "accessibility/parking attributes", "insights (calls, directions, searches)"]
+  },
+  "review_health": {
+    "google_rating": 5.0,
+    "google_review_count": 89,
+    "velocity_per_month": null,
+    "response_rate": null,
+    "recency_distribution": null,
+    "keyword_themes": null,
+    "cross_platform_reviews": "unmeasured (Justdial fetch HTTP 403)",
+    "status": "provisional"
+  },
+  "cross_platform": [
+    { "platform": "Google Business Profile", "status": "present", "evidence": "CID in schema hasMap; 5.0/89 orchestrator-verified 2026-12-09" },
+    { "platform": "Instagram", "status": "present_active", "evidence": "@zeva.in._ fetched live: 598 followers, 12 following, bio with Plot 796 Khatiwala Tank, posts/reels 2026-11-19 to 2026-12-08" },
+    { "platform": "UltraFit360", "status": "present_incomplete", "evidence": "Listed among 7 Khatiwala Tank gyms; 'No prices or facilities yet'" },
+    { "platform": "FITPASS", "status": "likely_absent_verify_in_app", "evidence": "No ZEVA string in fetched Khatiwala Tank page or Indore landing HTML (247 KB); guessed studio URL 404" },
+    { "platform": "LyfSkills Discover", "status": "absent_from_locality_listing", "evidence": "Khatiwala Tank locality = 1 listing (Robin's Gym 365me) of 123 Indore listings; ZEVA not listed" },
+    { "platform": "OpenStreetMap", "status": "absent_in_public_index", "evidence": "Nominatim name/address searches 0 results x3; Overpass 0 gym/fitness elements within 3 km and 5 km (kumi.systems mirror)" },
+    { "platform": "Justdial", "status": "unmeasured", "evidence": "Fetcher HTTP 403" },
+    { "platform": "Magicpin", "status": "unmeasured", "evidence": "Probe URL 404; no valid listing URL tested" },
+    { "platform": "Sulekha", "status": "unmeasured_for_zeva", "evidence": "Competitor Fitness Point Gym Khatiwala Tank found via search snippet; no ZEVA Sulekha page fetched" },
+    { "platform": "BookMyPlayer", "status": "unmeasured_for_zeva", "evidence": "Competitor Robin's Gym 365me found; no ZEVA page fetched" },
+    { "platform": "Bing Places", "status": "unmeasured", "evidence": "Bing Maps search page fetched, no parseable ZEVA entity; site msvalidate token is literal placeholder 'ZEVA-BING-VERIFY'" },
+    { "platform": "Apple Business Connect / Apple Maps", "status": "unmeasured", "evidence": "Apple Maps search page fetched, no parseable ZEVA entity extracted" }
+  ],
+  "competitors": {
+    "osm_overpass": { "radius_km_tested": [3, 5], "elements_found": 0, "note": "OSM gym tagging sparse near studio; overpass-api.de intermittently 502 (capacity); kumi.systems mirror consistent 0. Not evidence of no competitors." },
+    "fitpass_khatiwala_tank_within_3km": [
+      { "name": "Gold's", "area": "Bhanwar Kuwa", "distance_km_fitpass_stated": 1.0, "rating": 4.6, "rating_count": 213 },
+      { "name": "Shree Gym", "area": "Indra Puri Colony", "distance_km_fitpass_stated": 1.3, "rating": null, "rating_count": null },
+      { "name": "Fitness Point Health Club", "area": "Navlakha", "distance_km_fitpass_stated": 1.5, "rating": 4.6, "rating_count": 7 },
+      { "name": "CJ's Fitness And Dance", "area": "Navlakha", "distance_km_fitpass_stated": 1.5, "rating": 5.0, "rating_count": 1 },
+      { "name": "Maxx Fit The Fitness Studio", "area": "Bhanwar Kuwa", "distance_km_fitpass_stated": 1.6, "rating": 4.8, "rating_count": 19 },
+      { "name": "The Gym Hut", "area": "Navlakha", "distance_km_fitpass_stated": 1.7, "rating": 4.8, "rating_count": 78 },
+      { "name": "Titans Gym", "area": "Navlakha", "distance_km_fitpass_stated": 2.4, "rating": 5.0, "rating_count": 57 },
+      { "name": "Ultimate Desire Gym", "area": "Raj Mohalla", "distance_km_fitpass_stated": 2.7, "rating": 4.3, "rating_count": 8 },
+      { "name": "Cosmos The Gym", "area": "Sudama Nagar", "distance_km_fitpass_stated": 3.0, "rating": 4.5, "rating_count": 89 }
+    ],
+    "ultrafit360_khatiwala_tank_7": ["Robin's Gym 365me", "Talwalkars Tower Square", "Body Rock Cardio Gym", "ZEVA Women's Fitness & Wellness Studio", "Pankh, fitness studio", "Fitance Studio", "Herbalife weight Loss"],
+    "rating_source_note": "FITPASS-displayed ratings; not measured Google Maps ratings. ZEVA Google rating 5.0/89 is top-tier vs these, but Gold's volume (213) exceeds ZEVA."
+  },
+  "schema_readiness": {
+    "score": 85,
+    "homepage_exercise_gym": true,
+    "fields_present": ["geo", "postal address", "openingHoursSpecification", "aggregateRating 5.0/89", "hasMap CID", "sameAs Instagram", "priceRange", "offerCatalog", "geo.position/ICBM meta"],
+    "gaps": ["No schema on about/contact/pricing/services/privacy/terms pages per crawl-summary.json"]
+  },
+  "generated_schema_for_subpages": {
+    "@context": "https://schema.org",
+    "@type": "ExerciseGym",
+    "@id": "https://zevawellness.github.io/zeva/#gym",
+    "name": "ZEVA Women's Fitness & Wellness Studio",
+    "alternateName": "ZEVA Ladies Gym Indore",
+    "telephone": "+91-99818-45253",
+    "address": { "@type": "PostalAddress", "streetAddress": "Plot No. 796, Khatiwala Tank, Scheme No. 44", "addressLocality": "Indore", "addressRegion": "Madhya Pradesh", "postalCode": "452014", "addressCountry": "IN" },
+    "geo": { "@type": "GeoCoordinates", "latitude": 22.6953898, "longitude": 75.8598368 },
+    "hasMap": "https://www.google.com/maps?cid=4506405204382723486",
+    "url": "https://zevawellness.github.io/zeva/",
+    "sameAs": ["https://www.instagram.com/zeva.in._/"],
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "opens": "06:00", "closes": "21:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Sunday", "opens": "07:00", "closes": "12:00" }
+    ],
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "5.0", "reviewCount": "89", "bestRating": "5" },
+    "priceRange": "₹₹"
+  },
+  "prioritized_actions": [
+    { "priority": "Critical", "action": "Claim/complete aggregators with exact canonical NAP + women-only copy: FITPASS, LyfSkills (confirmed absent); verify-then-claim Justdial, Magicpin, Sulekha (currently unmeasured)" },
+    { "priority": "Critical", "action": "Add ZEVA node to OpenStreetMap (leisure=fitness_centre, addr Plot 796/Scheme 44/452014, opening_hours, phone, website, women-only note); currently zero OSM footprint" },
+    { "priority": "Critical", "action": "GBP dashboard audit/fix (unmeasured here): category, women-only attributes, services, entrance+floor photos, messaging/booking, GBP posts cadence mirroring Instagram" },
+    { "priority": "High", "action": "Manually verify Bing Places + Apple Business Connect (unmeasured); replace placeholder msvalidate token 'ZEVA-BING-VERIFY'" },
+    { "priority": "High", "action": "Claim UltraFit360 listing; add hours/prices/facilities/photos (currently 'No prices or facilities yet')" },
+    { "priority": "High", "action": "Review system: steady member asks (+5-10/month target), reply to 100%; velocity/response currently unmeasured" },
+    { "priority": "High", "action": "Seed/answer GBP Q&A (trial, ladies batches, physio, parking, women-only) after in-dashboard check" },
+    { "priority": "Medium", "action": "Add @id ExerciseGym schema to contact/services/pricing pages; extend sameAs as listings claimed" },
+    { "priority": "Medium", "action": "Area content for MG Road (2.91 km), Vijay Nagar (7.2 km), Nipania (9.76 km): distance, route, batch fit" },
+    { "priority": "Medium", "action": "Add phone + booking link to Instagram bio/link-in-bio (not visible in fetched bio)" },
+    { "priority": "Low", "action": "Run Tier 1 geo-grid (DataForSEO Maps SERP location_coordinate) for the 3 queries at studio/MG Road/Vijay Nagar/Nipania; track SoLV monthly" }
+  ],
+  "methods": {
+    "nominatim": "geocoding at <=1 req/sec with User-Agent; bounded viewbox searches for MG Road/Vijay Nagar/Nipania/Khatiwala Tank",
+    "overpass": "overpass.kumi.systems (fitness_centre + name regex, 3 km and 5 km, 0 elements); overpass-api.de intermittently 502 capacity",
+    "direct_fetches": ["instagram.com/zeva.in._", "fitpass.co.in/indore/khatiwala-tank", "ultrafit360.com/gyms/indore/khatiwala-tank", "discover.lyfskills.com Indore gyms", "google.com/maps?cid=4506405204382723486 (lite shell only)", "bing.com/maps + maps.apple.com searches (no parseable entity)", "justdial.com (403)", "magicpin.com probe (404)"],
+    "search_failures": ["WebSearch tool HTTP 402", "DuckDuckGo bot challenge", "Brave search HTTP 429", "Bing web search via shell partially usable for directory discovery"],
+    "corpus_reused": ["raw/homepage.json", "raw/crawl-summary.json", "raw/keyword-discovery.json", "raw/schema-*.json*", "raw/robots.txt"]
+  },
+  "limitations": [
+    "Tier 0 only: all geo-grid ranks/SoLV, GBP API fields, review velocity/response rate/themes, GBP posts/Q&A/insights are unmeasured. No DataForSEO credits consumed.",
+    "Justdial (403), Magicpin (probe 404), Bing/Apple Maps entities, Sulekha/BookMyPlayer ZEVA pages: unmeasured, not proven absent.",
+    "Overpass 0-result is an OSM coverage finding; directories prove >=9 competitors within ~3 km.",
+    "FITPASS ratings/distances are platform-displayed (reference: Khatiwala Tank), not measured Google ratings/ranks.",
+    "GBP completeness 62 and Review Health 75 are provisional on observable signals; dashboard inspection may move them materially.",
+    "External content treated as untrusted data; only structured name/address/rating fields extracted."
+  ]
+}

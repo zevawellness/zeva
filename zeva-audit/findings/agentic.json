@@ -1,0 +1,82 @@
+{
+  "category": "AI Search Readiness",
+  "url": "https://zevawellness.github.io/zeva/",
+  "checked_at": "2026-12-09",
+  "lighthouse": {
+    "version": "13.5.0",
+    "source": "local (PSI HTTP 429 quota exceeded, anonymous consumer; --local fallback used)",
+    "mobile": { "fraction": "2/2", "passed": 2, "counted": 2, "informative": 0 },
+    "desktop": { "fraction": "2/2", "passed": 2, "counted": 2, "informative": 0 },
+    "audits": {
+      "agent-accessibility-tree": "pass (both)",
+      "cumulative-layout-shift": "pass (mobile 0; desktop 0.063)",
+      "webmcp-form-coverage": "not-applicable",
+      "webmcp-registered-tools": "not-applicable",
+      "webmcp-schema-validity": "not-applicable",
+      "llms-txt": "not-applicable (origin-root /llms.txt 404)",
+      "ard-schema": "not-applicable"
+    }
+  },
+  "agent_ux": { "score": 100, "score_status": "complete", "unnamed_interactive": 0, "total_nodes": 988, "interactive_nodes": 45 },
+  "access_policy": {
+    "training": "Intended allow in /zeva/robots.txt (GPTBot, Google-Extended, Applebot-Extended, ClaudeBot); effective allow-by-default — no origin-root robots.txt, no Content-Signal",
+    "search": "Intended allow in /zeva/robots.txt (OAI-SearchBot, PerplexityBot, Bingbot, Google-InspectionTool); effective allow-by-default",
+    "user_triggered": "Intended allow (ChatGPT-User in /zeva/robots.txt); user-triggered agents generally ignore robots.txt — not a security boundary (vendor matrix, checked 2026-09-23)"
+  },
+  "findings": [
+    {
+      "title": "robots.txt 404 at canonical origin-root location; AI allowlist exists only under /zeva/",
+      "severity": "critical",
+      "description": "https://zevawellness.github.io/robots.txt returns 404 (agentic_check robots-reachable=warn, 0 groups parsed). A well-formed AI allowlist exists at /zeva/robots.txt (GPTBot, ChatGPT-User, PerplexityBot, ClaudeBot, Google-Extended, Applebot(-Extended), Bingbot, OAI-SearchBot, Google-InspectionTool all Allow:/) but RFC 9309 crawlers read only the origin-root file, so no deliberate policy is in effect; effective policy is allow-all-by-default.",
+      "recommendation": "Publish robots.txt at the user-site origin root (zevawellness.github.io/robots.txt, from the user-pages repo — GitHub Pages project sites cannot control the root from /zeva/). Confirm by rerunning agentic_check.py until robots-reachable passes and AI groups parse. Keep /zeva/robots.txt only as a non-canonical copy."
+    },
+    {
+      "title": "No Content-Signal declared for any AI agent group",
+      "severity": "warning",
+      "description": "No Content-Signal lines in the /zeva/robots.txt copy and no parsable groups at root. Absence is informational, but no training/search/ai-input preference is formally declared anywhere agents read. Content-Signal is a draft/proposal (Cloudflare CC0; IETF draft expired 2026-04-04; checked 2026-09-23) and does not affect Google Search.",
+      "recommendation": "Owner decides the training policy first; then add Content-Signal to every relevant group in the origin-root robots.txt (agentic_fix.py robots can draft without changing Allow/Disallow). Pages cannot send the header form."
+    },
+    {
+      "title": "llms.txt, llms-full.txt and ai.txt present and well-formed under /zeva/, but origin-root /llms.txt is 404",
+      "severity": "warning",
+      "description": "/zeva/llms.txt (200, H1 + summary + 12 Markdown page links, meets Lighthouse content rules), /zeva/llms-full.txt (200) and /zeva/ai.txt (200) all exist with accurate business facts. Lighthouse probes origin-root /llms.txt -> 404 -> llms-txt audit N/A and excluded from the fraction. llms.txt is a community proposal (llmstxt.org v2), ignored by Google Search; absence at the standard location is an opportunity, not a defect.",
+      "recommendation": "Mirror llms.txt to origin-root /llms.txt if the user-site repo is editable, which makes it a counted Lighthouse pass; otherwise keep the /zeva/ copies as agent-readable references and do not rely on the non-standard LLMs-Txt:/AI-Summary: hints in robots.txt."
+    },
+    {
+      "title": "Review-count inconsistency across AI files (89 vs 68 Google reviews)",
+      "severity": "warning",
+      "description": "/zeva/llms.txt and /zeva/ai.txt state '5.0 out of 5 from 89 Google reviews'; /zeva/llms-full.txt states 'more than 68 Google reviews'. Agents quote whichever file they read, so at least one presented fact is stale.",
+      "recommendation": "Reconcile the review count (and re-verify phone, hours, pricing wording) across llms.txt, ai.txt and llms-full.txt in a single edit; all are static text files editable on GitHub Pages."
+    },
+    {
+      "title": "Primary content server-rendered, CLS and accessibility tree pass (P0 passes)",
+      "severity": "info",
+      "description": "server-rendered=pass (1512 words without JS, no JS-shell marker); Lighthouse agent-accessibility-tree pass on mobile and desktop (0/33 axe rules failed); CLS 0 mobile / 0.063 desktop; Agent-UX heuristic 100/100 complete (988 nodes, 0 unnamed interactive, 31 landmarks; corpus shows labelled nav, single h1 with ordered h2/h3, aria-labelled form inputs). WAF check not tested (no --ua-matrix authorization; GitHub Pages has no site WAF).",
+      "recommendation": "No action. Re-verify after any template change by rerunning lighthouse_agentic.py and agent_ux_check.py."
+    },
+    {
+      "title": "No Markdown content negotiation or .md sibling",
+      "severity": "info",
+      "description": "Accept: text/markdown returns HTML without Vary: Accept or X-Markdown-Tokens; no rel=alternate text/markdown; /zeva.md and /zeva/index.md 404. markdown-delivery=info. No consumer agent is confirmed to request Markdown (checked 2026-09-23); GitHub Pages offers no content negotiation.",
+      "recommendation": "Optional opportunity only: publish a static .md sibling or alternate link if desired. /zeva/llms-full.txt already serves as a full text reference. Do not expect ranking/citation effects."
+    },
+    {
+      "title": "WebMCP absent (0 tools, 1 unannotated WhatsApp lead form)",
+      "severity": "info",
+      "description": "Static scan: 0 registerTool call sites, no navigator/document.modelContext; Lighthouse webmcp audits N/A. The single form is a consequential WhatsApp-handoff lead form. WebMCP is a W3C Community Group draft (WebKit opposes, Mozilla neutral; checked 2026-09-23) — absence is an opportunity, not a defect.",
+      "recommendation": "Skip unless a safe, real agent action exists. If added later: imperative tools bound to the existing handler with human confirmation, full annotations or none (partial annotation creates a counted schema-validity failure risk)."
+    },
+    {
+      "title": "/.well-known discovery documents all absent (security.txt, api-catalog, OAuth metadata, agent-card, UCP, ai-catalog.json)",
+      "severity": "info",
+      "description": "404 at both origin root and /zeva/: security.txt (RFC 9116), /.well-known/api-catalog (RFC 9727), oauth-protected-resource (RFC 9728), oauth-authorization-server (RFC 8414), agent-card.json (A2A), ucp, mcp/server-card.json (SEP-2127 proposal), ai-catalog.json (ARD 1.0 proposal, ard-catalog=na). Except security.txt these apply only if the matching service is operated — ZEVA operates none.",
+      "recommendation": "Optionally publish origin-root /.well-known/security.txt (RFC 9116) from the user-site repo. Publish ai-catalog.json/agent-card/UCP only alongside real MCP/A2A/commerce resources; an invalid catalog adds a counted Lighthouse failure."
+    },
+    {
+      "title": "Unknown URLs return real 404 (no catch-all)",
+      "severity": "info",
+      "description": "http-404=pass: probe URL returns HTTP 404 text/html, catch_all_200=false. This keeps llms-txt/ard-schema audits free of soft-404 false positives.",
+      "recommendation": "No action; preserve real-404 behaviour on GitHub Pages (no SPA fallback routing)."
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "site": "https://zevawellness.github.io/zeva/",
+  "pages_audited": 12,
+  "blocks_detected": 19,
+  "blocks_valid_json": 19,
+  "summary": {
+    "critical": 0,
+    "high": 5,
+    "medium": 5,
+    "info": 4
+  },
+  "findings": [
+    {
+      "id": "SCHEMA-HIGH-01",
+      "severity": "High",
+      "type": "FAQPage invisible content",
+      "pages": ["guide-first-gym.html", "guide-pcos-training.html", "guide-postnatal.html", "guide-women-only-gym.html"],
+      "detail": "All FAQPage Questions/Answers absent from visible page text; FAQ rich results also retired 2026-05-07. Remove FAQPage blocks (fixes 03-06 exclude them) unless a verbatim visible FAQ section is published.",
+      "fix_file": ["03-guide-first-gym-article.jsonld", "04-guide-pcos-training-article.jsonld", "05-guide-postnatal-article.jsonld", "06-guide-women-only-gym-article.jsonld"]
+    },
+    {
+      "id": "SCHEMA-HIGH-02",
+      "severity": "High",
+      "type": "BreadcrumbList mismatch",
+      "pages": ["/"],
+      "detail": "Homepage BreadcrumbList Home>Programmes>Membership>Contact has no visible breadcrumb and is not a page hierarchy. Remove.",
+      "fix_file": ["01-homepage-graph.jsonld"]
+    },
+    {
+      "id": "SCHEMA-HIGH-03",
+      "severity": "High",
+      "type": "@id graph inconsistency",
+      "pages": ["guides.html", "guide-first-gym.html", "guide-pcos-training.html", "guide-postnatal.html", "guide-women-only-gym.html", "/"],
+      "detail": "Article author/publisher/about duplicate Organization/ExerciseGym nodes without @id, disconnected from canonical #gym on 5 pages; QAPage answer author likewise orphaned. Replace with {@id: https://zevawellness.github.io/zeva/#gym}.",
+      "fix_file": ["01-homepage-graph.jsonld", "02-guides-hub-collectionpage.jsonld", "03-guide-first-gym-article.jsonld", "04-guide-pcos-training-article.jsonld", "05-guide-postnatal-article.jsonld", "06-guide-women-only-gym-article.jsonld"]
+    },
+    {
+      "id": "SCHEMA-HIGH-04",
+      "severity": "High",
+      "type": "QAPage misuse",
+      "pages": ["/"],
+      "detail": "'Best women-only gym' QAPage not visible verbatim and is self-promotional, not genuine user Q&A. Remove QAPage.",
+      "fix_file": ["01-homepage-graph.jsonld"]
+    },
+    {
+      "id": "SCHEMA-HIGH-05",
+      "severity": "High",
+      "type": "WebSite SearchAction without search",
+      "pages": ["/"],
+      "detail": "SearchAction target ?q={search_term_string} but static site has no search handler. Remove potentialAction.",
+      "fix_file": ["01-homepage-graph.jsonld"]
+    },
+    {
+      "id": "SCHEMA-MED-01",
+      "severity": "Medium",
+      "type": "Article headline/date mismatch + hub type",
+      "pages": ["guides.html", "guide-first-gym.html", "guide-pcos-training.html", "guide-postnatal.html", "guide-women-only-gym.html"],
+      "detail": "Hub typed Article instead of CollectionPage; guide headlines (OG phrasing) != visible H1; dateModified 2026-12-03 vs visible 'Last updated 5 Dec 2026'. Fixes align headline to H1, dateModified 2026-12-05, hub becomes CollectionPage+ItemList.",
+      "fix_file": ["02-guides-hub-collectionpage.jsonld", "03-guide-first-gym-article.jsonld", "04-guide-pcos-training-article.jsonld", "05-guide-postnatal-article.jsonld", "06-guide-women-only-gym-article.jsonld"]
+    },
+    {
+      "id": "SCHEMA-MED-02",
+      "severity": "Medium",
+      "type": "Missing schema",
+      "pages": ["about.html", "contact.html", "services.html", "pricing.html", "privacy.html", "terms.html"],
+      "detail": "Zero JSON-LD on 6 pages: no WebPage/page-type, no #gym reference, no Service catalog or ContactPage. Fixes add them; BreadcrumbList nodes require visible crumbs first.",
+      "fix_file": ["07-services-webpage-services.jsonld", "08-pricing-webpage-offers.jsonld", "09-contact-contactpage.jsonld", "10-about-webpage.jsonld", "11-privacy-webpage.jsonld", "12-terms-webpage.jsonld"]
+    },
+    {
+      "id": "SCHEMA-MED-03",
+      "severity": "Medium",
+      "type": "OfferCatalog sanity",
+      "pages": ["/", "pricing.html"],
+      "detail": "Homepage catalog: 6 of 8 visible programmes, no price/priceCurrency/availability/url on any Offer. Fix adds missing services with verified anchor URLs and provider #gym, still price-less (no invented prices).",
+      "fix_file": ["01-homepage-graph.jsonld", "07-services-webpage-services.jsonld", "08-pricing-webpage-offers.jsonld"]
+    },
+    {
+      "id": "SCHEMA-MED-04",
+      "severity": "Medium",
+      "type": "Person author absence (E-E-A-T)",
+      "pages": ["guide-pcos-training.html", "guide-postnatal.html"],
+      "detail": "No Person author anywhere; Organization author is valid but weak for health/YMYL guides. Do not invent named coaches - see unconfirmed_facts.",
+      "fix_file": []
+    },
+    {
+      "id": "SCHEMA-MED-05",
+      "severity": "Medium",
+      "type": "Speakable on ExerciseGym",
+      "pages": ["/"],
+      "detail": "Speakable selectors .hero-answer, .aeo-card h3, .aeo-card p all exist in HTML, but specification is attached to ExerciseGym instead of WebPage. Moved to WebPage #webpage in fix.",
+      "fix_file": ["01-homepage-graph.jsonld"]
+    },
+    {
+      "id": "SCHEMA-INFO-01",
+      "severity": "Info",
+      "type": "FAQPage retired rich result",
+      "pages": ["/"],
+      "detail": "Homepage FAQPage is visible/valid (6 Q&A in <details>, minor Q5 text drift) but Google retired FAQ rich results 2026-05-07. Kept in fix for unconfirmed AI benefit only.",
+      "fix_file": ["01-homepage-graph.jsonld"]
+    },
+    {
+      "id": "SCHEMA-INFO-02",
+      "severity": "Info",
+      "type": "priceRange encoding - verified NOT a wire bug",
+      "pages": ["/"],
+      "detail": "raw/homepage.html bytes at priceRange: E2 82 B9 E2 82 B9 = correct UTF-8 rupee sign x2 (U+20B9), page charset utf-8; homepage.json shows \\u20b9 escapes. Complaint is cp1252 mojibake in downstream tooling. priceRange/paymentAccepted/currenciesAccepted omitted from fix as unverified (TO CONFIRM).",
+      "fix_file": ["01-homepage-graph.jsonld"]
+    },
+    {
+      "id": "SCHEMA-INFO-03",
+      "severity": "Info",
+      "type": "Pass - ExerciseGym core + guide breadcrumbs",
+      "pages": ["/", "guides.html", "guide-first-gym.html", "guide-pcos-training.html", "guide-postnatal.html", "guide-women-only-gym.html"],
+      "detail": "ExerciseGym name/address/geo/telephone/hours 06:00-21:00 Mon-Sat + 07:00-12:00 Sun/hasMap cid 4506405204382723486/aggregateRating 5.0 reviewCount 89/sameAs Instagram all pass and match visible content. Guide BreadcrumbLists exactly match visible trails.",
+      "fix_file": ["01-homepage-graph.jsonld", "02-guides-hub-collectionpage.jsonld"]
+    }
+  ],
+  "detection": {
+    "/": ["ExerciseGym", "FAQPage", "QAPage", "WebSite", "BreadcrumbList"],
+    "about.html": [],
+    "contact.html": [],
+    "services.html": [],
+    "pricing.html": [],
+    "guides.html": ["Article", "BreadcrumbList"],
+    "guide-first-gym.html": ["Article", "BreadcrumbList", "FAQPage"],
+    "guide-pcos-training.html": ["Article", "BreadcrumbList", "FAQPage"],
+    "guide-postnatal.html": ["Article", "BreadcrumbList", "FAQPage"],
+    "guide-women-only-gym.html": ["Article", "BreadcrumbList", "FAQPage"],
+    "privacy.html": [],
+    "terms.html": []
+  },
+  "unconfirmed_facts": [
+    "priceRange RsRs (live on homepage, outside verified set)",
+    "paymentAccepted",
+    "currenciesAccepted",
+    "membership/programme prices, priceCurrency, availability for priced Offers",
+    "named Person author/coach/physio with jobTitle, credentials, sameAs",
+    "proper publisher logo raster file and dimensions (current favicon.svg)",
+    "founder/employee entities",
+    "contact email or contactPoint beyond verified telephone +91-99818-45253"
+  ],
+  "fix_files": [
+    "01-homepage-graph.jsonld",
+    "02-guides-hub-collectionpage.jsonld",
+    "03-guide-first-gym-article.jsonld",
+    "04-guide-pcos-training-article.jsonld",
+    "05-guide-postnatal-article.jsonld",
+    "06-guide-women-only-gym-article.jsonld",
+    "07-services-webpage-services.jsonld",
+    "08-pricing-webpage-offers.jsonld",
+    "09-contact-contactpage.jsonld",
+    "10-about-webpage.jsonld",
+    "11-privacy-webpage.jsonld",
+    "12-terms-webpage.jsonld"
+  ]
+}

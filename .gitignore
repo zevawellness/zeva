@@ -19,3 +19,6 @@ _cdpmulti.js
 
 # local Chrome/CDP debug helpers
 /_*.js
+
+zeva-audit/raw/
+zeva-audit/screenshots/

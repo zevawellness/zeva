@@ -1,0 +1,132 @@
+{
+  "site": "https://zevawellness.github.io/zeva/",
+  "business": "ZEVA Women's Fitness & Wellness Studio, Indore",
+  "audit_date": "2026-12-09",
+  "technical_score": 80,
+  "score_basis": "No Critical blockers; deduction for High root robots/sitemap discovery failure (project-site path), Medium alias linking/thin pages/title-meta length, Low security-header/IndexNow/tag-weight items",
+  "tools_run": [
+    "transport_check.py https://zevawellness.github.io/zeva/",
+    "page_checks.py --file raw/homepage.html --base-url https://zevawellness.github.io/zeva/ (45 checks)",
+    "sitemap_discovery.py https://zevawellness.github.io/zeva/ --json",
+    "curl -I probes: root vs /zeva/ robots, sitemap, http->https, trailing slash"
+  ],
+  "categories": {
+    "crawlability": "fail_architecture_root_robots_404",
+    "indexability": "pass_with_medium_alias_issue",
+    "security": "partial_tls_hsts_pass_other_headers_missing_github_pages_limit",
+    "url_structure": "partial_duplicate_index_html_alias",
+    "mobile": "pass_static_inspection_touch_targets_not_measured",
+    "core_web_vitals": "not_measured_source_inspection_only",
+    "structured_data_detection": "pass_homepage_5_jsonld_blocks_0_invalid",
+    "js_rendering": "pass_static_is_spa_false",
+    "indexnow": "not_detected_in_homepage_html"
+  },
+  "crawl_summary": {
+    "pages_crawled": 13,
+    "all_status_200": true,
+    "redirect_chains": 0,
+    "broken_internal_links": 0,
+    "orphan_urls": 0,
+    "robots_status_at_origin_root": "unavailable_4xx_404"
+  },
+  "issues": [
+    {
+      "id": "T1",
+      "severity": "High",
+      "category": "Crawlability",
+      "title": "robots.txt/sitemap invisible at origin root (GitHub Pages project site)",
+      "evidence": {
+        "root_robots": "https://zevawellness.github.io/robots.txt -> 404",
+        "root_sitemap": "https://zevawellness.github.io/sitemap.xml -> 404",
+        "zeva_robots": "https://zevawellness.github.io/zeva/robots.txt -> 200 (590 bytes, Allow:/ for * and AI bots, declares Sitemap: https://zevawellness.github.io/zeva/sitemap.xml)",
+        "zeva_sitemap": "https://zevawellness.github.io/zeva/sitemap.xml -> 200, 12 canonical URLs, lastmod 2026-12-05",
+        "sitemap_discovery": "declared=[], found=[], warnings=[robots.txt returned HTTP 404]"
+      },
+      "fix": "Submit /zeva/sitemap.xml manually in GSC/Bing now; proper fix is custom domain (root robots controllable) or user-site root repo robots declaring the /zeva/ sitemap. Remove non-standard LLMs-Txt/AI-Summary robots lines."
+    },
+    {
+      "id": "T2",
+      "severity": "Medium",
+      "category": "Indexability/URL",
+      "title": "Internal links target duplicate alias /zeva/index.html, not canonical /zeva/",
+      "evidence": "homepage.html href=\"index.html\" x3 (lines 233,249,703); crawl: /zeva/index.html 12 inlinks vs /zeva/ 0 inlinks; both 200, identical title/H1, canonical https://zevawellness.github.io/zeva/ on both",
+      "fix": "Replace href=\"index.html\" with href=\"./\" or absolute /zeva/ in all templates"
+    },
+    {
+      "id": "T3",
+      "severity": "Medium",
+      "category": "Indexability",
+      "title": "Thin pages under 300 words",
+      "evidence": {
+        "https://zevawellness.github.io/zeva/contact.html": 220,
+        "https://zevawellness.github.io/zeva/guides.html": 177,
+        "range_other_pages": "376-1442 words"
+      },
+      "fix": "Expand contact (directions/parking/areas/hours) and guides hub summaries"
+    },
+    {
+      "id": "T4",
+      "severity": "Medium",
+      "category": "On-page",
+      "title": "Homepage title/meta marginally over display heuristics",
+      "evidence": {
+        "title": "61 chars: ZEVA — Women-Only Gym in Indore | Free Trial · Khatiwala Tank",
+        "meta_description": "164 chars: Women-only gym in Indore — strength, yoga, Zumba & physio above Zepto, Khatiwala Tank. Rated 5.0★ by 89+ women. Book a free trial: call or WhatsApp +91 99818 45253.",
+        "page_checks_summary": "45 checks, Critical 0, High 0, Medium 2"
+      },
+      "fix": "Trim ~5 chars each if desired; low truncation risk only"
+    },
+    {
+      "id": "T5",
+      "severity": "Medium",
+      "category": "Security",
+      "title": "Security headers missing (GitHub Pages platform limit)",
+      "evidence": {
+        "present": "Strict-Transport-Security: max-age=31556952 (no includeSubDomains/preload)",
+        "absent": ["Content-Security-Policy", "X-Content-Type-Options", "X-Frame-Options/frame-ancestors", "Referrer-Policy", "Permissions-Policy"],
+        "tls": "verified TLSv1.3 TLS_AES_128_GCM_SHA256, cert *.github.io issuer Let's Encrypt YR2, expires 2027-02-26 (79 days)",
+        "http_redirect_zeva_path": "http://zevawellness.github.io/zeva/ -> 301 https://zevawellness.github.io/zeva/ (PASS; transport_check High was scoped to origin root / which is GitHub 404)",
+        "www_sibling_note": "www.zevawellness.github.io TLS hostname mismatch — not a zeva-controlled host on github.io"
+      },
+      "fix": "Custom domain + CDN header injection, or documented acceptance on *.github.io; meta CSP only with careful testing"
+    },
+    {
+      "id": "T6",
+      "severity": "Low",
+      "category": "Sitemap",
+      "title": "Uniform lastmod on all sitemap URLs",
+      "evidence": "All 12 URLs lastmod=2026-12-05; changefreq/priority present (ignored by Google); hero image sitemap entry present"
+    },
+    {
+      "id": "T7",
+      "severity": "Low",
+      "category": "IndexNow",
+      "title": "IndexNow not detected in homepage HTML",
+      "evidence": "No IndexNow script/key reference in sampled homepage.html; key filename unknown so key-file absence not proven"
+    },
+    {
+      "id": "T8",
+      "severity": "Low",
+      "category": "Core Web Vitals (unmeasured risk)",
+      "title": "Multiple head tag scripts may compete with hero/fonts",
+      "evidence": "gtag.js AW-18230801801 + GTM-T8Z89NZL + inline GA4 G-DRYV3XCVF6 in head; positives: hero preload fetchpriority=high WebP, img width/height 1400x900, font preconnect+display=swap, iframe lazy, JS defer. No CWV metrics claimed. Thresholds: LCP<=2.5s INP<=200ms CLS<=0.1"
+    },
+    {
+      "id": "T9",
+      "severity": "Low",
+      "category": "On-page",
+      "title": "lang attribute en vs en-IN mismatch; no hreflang (correct for single-language)",
+      "evidence": "page_checks lang=en; og:locale=en_IN; WebSite inLanguage=en-IN"
+    }
+  ],
+  "passes": [
+    "All 13 crawled URLs HTTP 200, 0 broken internal links, 0 orphans, 0 redirect chains",
+    "Self-canonical homepage https://zevawellness.github.io/zeva/; meta robots index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1; no noindex anywhere in crawl",
+    "http->https 301 1-hop for /zeva/; /zeva -> /zeva/ 301",
+    "Viewport present; 0 missing-alt images; 0 links without text; 0 mixed content; 1 H1/page; charset utf-8",
+    "Static rendering: is_spa=false, 1399 words in raw HTML, content not JS-dependent",
+    "/zeva/sitemap.xml valid, exactly 12 canonical URLs (alias correctly excluded)",
+    "TLS verified TLSv1.3; /zeva/llms.txt 200 (3294b), /zeva/ai.txt 200 (1699b)"
+  ],
+  "counts": { "Critical": 0, "High": 1, "Medium": 4, "Low": 4 }
+}
