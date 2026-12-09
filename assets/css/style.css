@@ -2040,3 +2040,26 @@ form[data-whatsapp-form] input, form[data-whatsapp-form] select, form[data-whats
 @media (max-width: 760px) {
   .offer-strip a { white-space: nowrap; }
 }
+
+/* 3D scroll design 2026-12-09: depth grids, card lift, parallax orbs, themed scrollbar */
+.grid-2, .grid-3, .grid-4 { perspective: 1200px; }
+.card { transition: transform 0.45s var(--ease), box-shadow 0.45s var(--ease); }
+.card:hover { transform: translateY(-5px); box-shadow: var(--shadow); }
+[data-tilt].is-visible { transition: transform 0.18s ease-out, box-shadow 0.45s var(--ease); }
+.hero-art__orb { translate: 0 calc(var(--hero-p, 0) * 42px); }
+.hero-art__badge { translate: 0 calc(var(--hero-p, 0) * -30px); }
+.section-head h2 { position: relative; }
+.section-head h2::after {
+  content: "";
+  display: block;
+  width: 64px;
+  height: 4px;
+  border-radius: 999px;
+  margin-top: 0.55em;
+  background: linear-gradient(90deg, var(--rose-ink), var(--peach));
+}
+.section-head--center h2::after { margin-inline: auto; }
+::-webkit-scrollbar { width: 11px; height: 11px; }
+::-webkit-scrollbar-track { background: var(--cream-2); }
+::-webkit-scrollbar-thumb { background: var(--rose-ink); border-radius: 999px; border: 3px solid var(--cream-2); }
+html { scrollbar-color: var(--rose-ink) var(--cream-2); }

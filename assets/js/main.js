@@ -236,7 +236,7 @@
     tiltEls.forEach(function (el) {
       el.style.transformStyle = "preserve-3d";
 
-      function resetTilt() { el.style.transform = ""; }
+      function resetTilt() { el.style.transform = ""; el.style.transition = ""; }
 
       function applyTilt(x, y) {
         var r = el.getBoundingClientRect();
@@ -248,6 +248,9 @@
           "rotateX(" + rx.toFixed(2) + "deg) rotateY(" + ry.toFixed(2) + "deg) translateZ(" + TILT_LIFT + "px)";
       }
 
+      el.addEventListener("pointerenter", function () {
+        el.style.transition = "transform .18s ease-out";
+      });
       el.addEventListener("pointermove", function (e) {
         cancelAnimationFrame(el._zevaTiltRaf || 0);
         el._zevaTiltRaf = requestAnimationFrame(function () { applyTilt(e.clientX, e.clientY); });
