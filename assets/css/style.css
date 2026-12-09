@@ -2063,3 +2063,13 @@ form[data-whatsapp-form] input, form[data-whatsapp-form] select, form[data-whats
 ::-webkit-scrollbar-track { background: var(--cream-2); }
 ::-webkit-scrollbar-thumb { background: var(--rose-ink); border-radius: 999px; border: 3px solid var(--cream-2); }
 html { scrollbar-color: var(--rose-ink) var(--cream-2); }
+
+/* Gallery (2026-12-09): women training photos */
+.gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; }
+.gallery-grid figure { border-radius: 22px; overflow: hidden; box-shadow: var(--shadow-sm); }
+.gallery-grid img { width: 100%; height: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; transition: transform 0.7s var(--ease); }
+.gallery-grid figure:hover img { transform: scale(1.05); }
+.page-fig { border-radius: 22px; overflow: hidden; box-shadow: var(--shadow-sm); }
+.page-fig img { width: 100%; height: auto; display: block; }
+.photo-credit { font-size: 0.75rem; color: var(--muted); margin-top: 0.6rem; }
+.photo-credit a { text-decoration: underline; text-underline-offset: 2px; }
