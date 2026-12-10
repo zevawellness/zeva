@@ -17,7 +17,7 @@ Phone / WhatsApp: +91 99818 45253
 Website: https://zevawellness.github.io/zeva/
 Email: info.zevawellness@gmail.com
 Instagram: https://www.instagram.com/zeva.in._/
-Hours: Mon–Sat 6:00 AM–9:00 PM · Sun 7:00 AM–12:00 PM
+Hours: Mon–Sat 6:00 AM–9:00 PM · Sunday closed
 Category: Women's gym / Ladies gym / Fitness center
 ```
 
@@ -28,13 +28,13 @@ Category: Women's gym / Ladies gym / Fitness center
 ## 2) COPY BLOCKS (paste into directories)
 
 ### Short description (~150 chars)
-Women-only gym in Khatiwala Tank, Indore — strength, yoga, Zumba & physiotherapy. All-female coaches. Free trial. Call/WhatsApp +91 99818 45253.
+Women-only gym in Khatiwala Tank, Indore — strength, yoga, Zumba & physiotherapy. All-female coaches. ₹500 trial. Call/WhatsApp +91 99818 45253.
 
 ### Medium description (~300 chars)
-ZEVA is a 100% women-only fitness and wellness studio in Khatiwala Tank, Indore, above the Zepto store near MG Road. We offer strength training, yoga and mobility, Zumba, physiotherapy and rehab, personal training and weight-loss coaching — led by all-female coaches in a safe, supportive space. Free trial session available. Open Mon–Sat 6 am–9 pm, Sun 7 am–12 pm.
+ZEVA is a 100% women-only fitness and wellness studio in Khatiwala Tank, Indore, above the Zepto store near MG Road. We offer strength training, yoga and mobility, Zumba, physiotherapy and rehab, personal training and weight-loss coaching — led by all-female coaches in a safe, supportive space. ₹500 trial session available. Open Mon–Sat 6 am–9 pm, Sunday closed.
 
 ### Long description (~600 chars)
-ZEVA Women's Fitness & Wellness Studio is a women-only gym in Khatiwala Tank, Scheme No. 44, Indore (above Zepto, five minutes from MG Road). Every member, guest and coach on the floor is a woman. Programmes include progressive strength training, yoga and mobility, Zumba and dance fitness, physiotherapy and rehab, personal training, functional training, cardio and weight-loss coaching. Sessions are assessment-led and scaled to your body — ideal for beginners, post-natal recovery, PCOS-friendly training and injury rehab. A free trial session is available. Call or WhatsApp +91 99818 45253 to book.
+ZEVA Women's Fitness & Wellness Studio is a women-only gym in Khatiwala Tank, Scheme No. 44, Indore (above Zepto, five minutes from MG Road). Every member, guest and coach on the floor is a woman. Programmes include progressive strength training, yoga and mobility, Zumba and dance fitness, physiotherapy and rehab, personal training, functional training, cardio and weight-loss coaching. Sessions are assessment-led and scaled to your body — ideal for beginners, post-natal recovery, PCOS-friendly training and injury rehab. A ₹500 trial session is available. Call or WhatsApp +91 99818 45253 to book.
 
 ### Tagline (60 chars)
 Women-only fitness & wellness studio in Indore.
@@ -44,7 +44,7 @@ Women-only fitness & wellness studio in Indore.
 - Secondary: Yoga studio · Weight-loss service · Physiotherapist · Personal trainer
 
 ### Services list (for directories with service fields)
-Strength training · Yoga & mobility · Zumba & dance fitness · Physiotherapy & rehab · Personal training · Functional training · Cardio · Weight-loss coaching · Free trial session
+Strength training · Yoga & mobility · Zumba & dance fitness · Physiotherapy & rehab · Personal training · Functional training · Cardio · Weight-loss coaching · ₹500 trial session
 
 ### Keywords (use naturally, never stuffed)
 women's gym Indore · ladies gym Indore · women-only gym Khatiwala Tank · ladies fitness center Indore · women's strength training Indore · PCOS workout Indore · post-natal fitness Indore · physiotherapy for women Indore · Zumba classes for women Indore
@@ -82,7 +82,7 @@ women's gym Indore · ladies gym Indore · women-only gym Khatiwala Tank · ladi
 |---|----------|-------|--------|
 | 16 | Women's fitness / wellness blogs (Indore) | Guest post or mention | ☐ |
 | 17 | Local Indore city blogs / "best gyms in Indore" lists | Email to be included | ☐ |
-| 18 | Indore influencer / mom-blogger roundups | Offer a free trial for a mention | ☐ |
+| 18 | Indore influencer / mom-blogger roundups | Offer a ₹500 trial for a mention | ☐ |
 | 19 | Eventbrite / local workshop listings | If you run a workshop | ☐ |
 | 20 | Google Maps "Local Guides" community posts | Not a link but boosts visibility | ☐ |
 

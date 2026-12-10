@@ -4,7 +4,7 @@ Ready to copy-paste into **business.google.com → Posts**.
 Post 2–3× per week. Always attach a real photo. Always use the WhatsApp CTA button.
 
 **CTA links (use the one that matches the post):**
-- WhatsApp: `https://wa.me/919981845253?text=Hi%20ZEVA!%20I%27d%20like%20to%20book%20a%20free%20trial.`
+- WhatsApp: `https://wa.me/919981845253?text=Hi%20ZEVA!%20I%27d%20like%20to%20book%20a%20trial%20%E2%82%B9500.`
 - Call: `tel:+919981845253`
 - Website: `https://zevawellness.github.io/zeva/?utm_source=google&utm_medium=gbp&utm_campaign=gbp`
 - Directions: `https://www.google.com/maps/dir/?api=1&destination=22.6953898,75.8598368`
@@ -15,14 +15,14 @@ Post 2–3× per week. Always attach a real photo. Always use the WhatsApp CTA b
 
 ## OFFER POSTS
 
-### Offer 1 — Free trial (main conversion post)
-**Title:** Free trial session this week
+### Offer 1 — ₹500 trial (main conversion post)
+**Title:** Trial session ₹500 this week (adjusted on joining)
 **Body:**
 Thinking about starting? Your first session at ZEVA is free — a short movement assessment plus a coached workout, no commitment.
 
 Women-only studio above Zepto, Khatiwala Tank, Indore. Strength, yoga, Zumba and physio under one roof, with all-female coaches.
 
-Mon–Sat 6 am–9 pm · Sun 7 am–12 pm.
+Mon–Sat 6 am–9 pm · Sunday closed.
 **CTA:** Book / WhatsApp
 
 ### Offer 2 — Flexible membership tiers
@@ -44,7 +44,7 @@ Book a free assessment this week at ZEVA, Khatiwala Tank, Indore.
 **CTA:** WhatsApp
 
 ### Offer 4 — First-month friendly (value, no fake price)
-**Title:** New here? Start with a free trial
+**Title:** New here? Start with a ₹500 trial
 **Body:**
 Come see the space, meet a coach and try a session before you decide. No pressure, no commitment — just bring comfortable clothes and water.
 
@@ -92,16 +92,16 @@ Ask us on WhatsApp whether physio is right for you.
 **Body:**
 Every trainer and physio on our floor is a woman. That's deliberate — it's what makes ZEVA feel like the safest room in your day.
 
-Come meet the team. Free trial sessions available this week.
+Come meet the team. ₹500 trial sessions available this week.
 **CTA:** Book / WhatsApp
 
-### Update 5 — Sunday hours
-**Title:** Sunday, 7 am–12 pm
+### Update 5 — Sunday closed
+**Title:** Sunday closed — rest day, back Monday 6 am
 **Body:**
-The studio is open Sunday mornings. Walk in for a session or a trial and a coach will show you around.
+Sundays are our rest day — the studio reopens Monday at 6 am. Book your Mon–Sat trial on WhatsApp and we’ll confirm your slot.
 
 Plot No. 796, Khatiwala Tank, Scheme No. 44, Indore — above Zepto.
-**CTA:** Directions
+**CTA:** WhatsApp
 
 ### Update 6 — PCOS / women's health (educational)
 **Title:** Training that works with PCOS
@@ -116,7 +116,7 @@ Educational, not medical advice — check with your doctor, then let our coaches
 **Body:**
 89 women have reviewed ZEVA on Google — and we're rated 5.0. Real members, real sessions, real progress (shared only with permission).
 
-Curious? Book a free trial and see the space for yourself.
+Curious? Book a ₹500 trial and see the space for yourself.
 **CTA:** Book / WhatsApp
 
 ### Update 8 — Location hook
@@ -133,10 +133,10 @@ Open Mon–Sat 6 am–9 pm. Come see it.
 
 | Week | Mon | Wed | Fri |
 |------|-----|-----|-----|
-| 1 | Offer 1 (free trial) | Update 1 (tour) | Update 2 (beginners) |
+| 1 | Offer 1 (₹500 trial) | Update 1 (tour) | Update 2 (beginners) |
 | 2 | Offer 2 (tiers) | Update 3 (physio) | Update 7 (reviews) |
 | 3 | Offer 5 (6 am) | Update 4 (coaches) | Update 8 (location) |
-| 4 | Offer 3 (physio bundle) | Update 6 (PCOS) | Offer 4 (free trial) |
+| 4 | Offer 3 (physio bundle) | Update 6 (PCOS) | Offer 4 (₹500 trial) |
 
 Rotate weekly after that. Keep Offer 1 in the rotation monthly — it's the highest-intent post.
 

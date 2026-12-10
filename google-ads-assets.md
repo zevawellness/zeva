@@ -1,5 +1,5 @@
 # Google Ads — ZEVA Indore campaign
-### Phase: free trial + commitment tiers (2+1 Offer 2026 — EXPIRED, retired)
+### Phase: ₹500 trial + commitment tiers (2+1 Offer 2026 — EXPIRED, retired)
 
 **Business:** ZEVA Women's Fitness & Wellness Studio — Women-only (Indore, Khatiwala Tank)
 **Phone:** +91 99818 45253
@@ -36,7 +36,7 @@ Display path: `zeva-women / indore`
 4. Ladies Gym in Indore
 5. Fitness Studio Khatiwala Tank
 6. Call +91 99818 45253
-7. Free Trial Session
+7. ₹500 Trial Session
 8. Strength • Yoga • Zumba
 9. Small Groups Strength
 10. Physio + Personal Training
@@ -48,7 +48,7 @@ Display path: `zeva-women / indore`
 
 **Descriptions (4):** *(max 90 chars each)*
 
-1. Women-only studio in Indore. Strength, yoga, Zumba & physio. Free trial first.
+1. Women-only studio in Indore. Strength, yoga, Zumba & physio. ₹500 trial first.
 2. Commitments from 1 month — 1, 3, 6 or 12 months. Longer plans cost less per month.
 3. New to the gym? Try a free session in our women-only studio in Khatiwala Tank.
 4. All-female coaches & physios. A safe, supportive women-only space above Zepto, Indore.
@@ -86,14 +86,14 @@ Link the campaign to the **"ZEVA Women's Fitness & Wellness Studio"** Google Bus
 3. **Get Directions** → `https://www.google.com/maps?cid=-4506405204382723486`
 4. **Commitments from 1 Month** → `https://zevawellness.github.io/zeva/pricing.html#commitments`
 5. **Programmes** → `https://zevawellness.github.io/zeva/services.html`
-6. **Book Free Trial** → `https://zevawellness.github.io/zeva/contact.html`
+6. **Book ₹500 Trial** → `https://zevawellness.github.io/zeva/contact.html`
 
 Each with a short description line (≤35 chars).
 
 ---
 
 ## 7. Callout assets
-Women Only · Certified Trainers · Physio Onsite · Free Trial Session · Coach-Led Plans · Above Zepto
+Women Only · Certified Trainers · Physio Onsite · ₹500 Trial Session · Coach-Led Plans · Above Zepto
 
 ---
 
@@ -125,4 +125,4 @@ Confirm the campaign targets **Indore** (not all of MP). Add a **bid adjustment 
 | No directions | Location asset not linked to GBP | Link Location asset to "ZEVA Women's Fitness & Wellness Studio" |
 | No calls | Call asset missing / wrong number | Add Call asset = +91 99818 45253 (Call reporting ON) |
 | No messages | Message asset missing / GBP Chat off | Add Message (WhatsApp) asset + enable GBP Messaging |
-| Low conversions | Final URL / ad copy not aligned with the offer | Final URL = website; ad copy = **Free trial + commitment tiers** |
+| Low conversions | Final URL / ad copy not aligned with the offer | Final URL = website; ad copy = **₹500 trial + commitment tiers** |
