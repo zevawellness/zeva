@@ -1,0 +1,120 @@
+{
+  "audit": "local-seo-delta-round2",
+  "business": "ZEVA Women's Fitness & Wellness Studio, Indore",
+  "site": "https://zevawellness.github.io/zeva/",
+  "date": "2026-12-10",
+  "round1_score": 62,
+  "score_total": 65,
+  "score_max": 100,
+  "score_delta": 3,
+  "business_type": "brick-and-mortar",
+  "industry_vertical": "health-fitness-women-only-gym",
+  "scores": {
+    "gbp_signals": { "score": 13, "weight": 25, "round1": 14, "delta": -1, "note": "GBP hours (Sun 7-12) and Offer (free trial) both contradict site; category/attributes/services/Q&A still unverified" },
+    "reviews_reputation": { "score": 17, "weight": 20, "round1": 17, "delta": 0, "note": "5.0/89 unchanged, consistent sitewide including new pages" },
+    "local_onpage": { "score": 15, "weight": 20, "round1": 12, "delta": 3, "note": "contact fixed, locality+trial pages live, Rs500 CTAs; held back by Sunday-open and free residuals" },
+    "nap_citations": { "score": 8, "weight": 15, "round1": 8, "delta": 0, "note": "site NAP clean; GBP Sun hours contradict site; Magicpin unchanged; Tier-1 not observable" },
+    "local_schema": { "score": 8, "weight": 10, "round1": 7, "delta": 1, "note": "Mon-Sat only hours, Rs500 offer, sitewide #gym linking; sameAs/areaServed gaps unchanged" },
+    "local_links_authority": { "score": 4, "weight": 10, "round1": 4, "delta": 0, "note": "sameAs Instagram only" }
+  },
+  "verified_facts": {
+    "address": "Plot No. 796, Khatiwala Tank, Scheme No. 44, Indore 452014",
+    "landmark": "first floor above Zepto store",
+    "phone": "+91 99818 45253",
+    "hours_canonical_site": { "mon_sat": "06:00-21:00", "sun": "Closed" },
+    "geo": [22.6953898, 75.8598368],
+    "gbp_known_from_brief_not_observed": { "rating": 5.0, "reviews": 89, "cid": 4506405204382723486, "sunday_hours_public": "07:00-12:00 (CONTRADICTS site Sunday Closed)", "offer_post": "Free trial session this week, published 2026-12-09, valid 9-16 Dec (CONTRADICTS site Rs500 adjustable trial)" },
+    "trial_canonical_site": "Rs500 trial session, adjusted against membership if joining"
+  },
+  "resolved_since_round1": [
+    "contact.html Sunday hours fixed to Sunday Closed + Mon-Sat clock times; map embed standardised to geo coordinates; ContactPage schema added",
+    "homepage schema openingHoursSpecification now Mon-Sat 06:00-21:00 only (verified live); offer renamed Rs500 trial session; 8-offer catalog",
+    "schema coverage: about/services/pricing/privacy/terms/guides-hub + new pages now entity-linked to #gym (round-1 zero-schema gap closed)",
+    "freeze-policy contradiction fixed: pricing.html now no-freeze matching Terms S4",
+    "hero cropped: pixels inspected this round - single woman in frame, no male trainee; homepage og dims 560x900; alt updated",
+    "4 stock women photos added sitewide, all labelled illustrative with Wikimedia/CC BY credits and generic truthful alt text",
+    "locality page khatiwala-tank.html and free-trial.html live, in sitemap (16 URLs), footer-linked sitewide; Rs500 trial CTAs/titles sitewide",
+    "review count 89 consistent across schema/meta/visible copy/llms.txt"
+  ],
+  "nap_consistency": {
+    "canonical": "ZEVA Women's Fitness & Wellness Studio | Plot No. 796, Khatiwala Tank, Scheme No. 44, Indore 452014 | +91 99818 45253 | Mon-Sat 06:00-21:00, Sunday Closed",
+    "sources": [
+      { "source": "homepage visible/schema/meta", "name_address_phone": "match (schema phone dashed variant)", "hours": "MISMATCH residual: Visit list Sunday 7:00 am-12:00 pm (index.html:725) vs schema/AEO/entity Sunday Closed", "trial": "MISMATCH residuals: CTA band 'Your first session is on us' (639), entity fact 'Free first session' (816)" },
+      { "source": "contact.html", "name_address_phone": "match visible; meta abbreviated Plot 796/Scheme 44", "hours": "match: Mon-Sat 6-9, Sunday Closed", "geo": "match: embed now geo coordinates" },
+      { "source": "khatiwala-tank.html (new)", "name_address_phone": "match", "hours": "MISMATCH residual: hours list Sunday 7-12 (218) + lede 'Sunday mornings' (248) vs own FAQ/schema Sunday Closed" },
+      { "source": "free-trial.html (new)", "name_address_phone": "match", "hours": "match: Sunday closed", "trial": "Rs500 adjusted canonical; residuals: FAQ Q 'Is the trial really free?' (112/296), 'Come train, free' (225)" },
+      { "source": "pricing.html", "name_address_phone": "match", "trial": "MISMATCH residuals: meta 'a free first trial' (45/51/60/76), FAQ 'Is the trial really free? Yes...' (380-381)", "freeze": "FIXED: no-freeze now matches Terms" },
+      { "source": "llms.txt", "hours": "match: Sunday closed", "trial": "MISMATCH residual: 'The first session is free' (line 40)" },
+      { "source": "GBP (brief-known, NOT observed in this audit)", "name_address_phone": "match per brief", "hours": "MISMATCH: Sun 07:00-12:00 vs site Closed", "offer": "MISMATCH: 'Free trial session this week' 9-16 Dec vs site Rs500 adjustable" },
+      { "source": "Magicpin live 2026-12-10 https://magicpin.in/Indore/Khatiwala-Tank/Healthcare/Zeva-Womens-Fitness-and-Wellness-Studio-Indore-(Madhya-Pradesh)/store/325b36b", "status": "ALL DEFECTS STILL OPEN", "category": "MISMATCH: Healthcare breadcrumb", "address": "MISMATCH: 'scheme no 44, 796, Khatiwala Tank, Indore, Madhya Pradesh 452014, Khatiwala Tank, Indore'", "phone": "call tel:+919981845253 match; WhatsApp wa.me/918796576868 MISMATCH (HTML-verified 10 Dec)", "hours_visible": "none displayed", "hours_embedded_feed": "multiSourceTimings source=google: Mon-Sat 6AM-9PM, Sunday Closed (conflicts with brief-known GBP public Sun 7-12; feed reviews crawled 2026-08-22)", "rating": "5.0 (50) stale vs GBP 5.0/89", "product": "'Free No-Obligation Studio Walkthrough' - now doubly wrong vs Rs500 trial" },
+      { "source": "Justdial/Sulekha/IndiaMART/Bing/Apple/Facebook", "status": "not_observable_carried_from_round1", "detail": "Not re-probed round 2; round-1: Justdial 403, IndiaMART shell, Sulekha 404, search limits. Presence unknown." }
+    ]
+  },
+  "gbp_edit_steps": {
+    "sunday_hours": [
+      "business.google.com -> select ZEVA profile -> Edit profile -> Hours (Maps app: profile icon -> Your Business Profile -> Edit profile -> Hours)",
+      "Set Sunday = Closed (remove 7:00 am-12:00 pm); leave Mon-Sat 06:00-21:00 unchanged",
+      "Check Special/holiday hours for any Sunday 7-12 entry and delete it",
+      "Save/Apply, then verify public listing shows Sunday Closed in a fresh view",
+      "If editor already shows Sunday Closed, public display is lagging - record that; Magicpin embedded Google timings already read Sunday Closed"
+    ],
+    "offer_post": [
+      "business.google.com -> ZEVA profile -> Posts -> Offer published 2026-12-09 ('Free trial session this week', 9-16 Dec)",
+      "Menu ... -> Edit post: title 'Rs500 trial session - adjusted against your membership if you join'; body: assessment + coached workout, no commitment, WhatsApp/call to book",
+      "Keep wa.me/919981845253 redeem link; set fresh validity dates",
+      "If no Edit option exists for the published Offer: end/delete it and publish a corrected replacement - never leave both live",
+      "Publish, verify public profile Offer section shows Rs500 wording; also check GBP Products/Services for free-trial entries (owner-only check, not observable here)"
+    ],
+    "not_claimed": "No GBP dashboard internals (category/attributes/services/Q&A/booking/photos) observed or asserted in this delta audit"
+  },
+  "reviews": {
+    "rating": 5.0, "count": 89, "count_status": "unchanged vs round 1; brief GBP-known count matches site schema/meta/llms exactly",
+    "velocity_sample": "Magicpin syndicated Google sample: same six reviewers as round 1 (newest Fatema Shabbir 12h ago) - no new sample evidence",
+    "response_rate": "not computable from accessible data; latest-reply behaviour per round-1 brief carried, not re-verified"
+  },
+  "schema": {
+    "homepage": { "type": "ExerciseGym", "correct_subtype": true, "openingHours": "Mon-Sat 06:00-21:00 ONLY (verified live) - matches canonical", "offer": "Rs500 trial session (renamed)", "aggregateRating": "5.0/89 matches", "gaps": ["sameAs Instagram only", "areaServed bare Indore", "telephone dashed variant", "logo=favicon.svg", "priceRange/payment retained live, unverified"] },
+    "coverage": "contact ContactPage, about AboutPage, services ItemList(8), pricing WebPage+offers, guides CollectionPage, privacy/terms WebPage, free-trial/khatiwala WebPage+FAQ+Breadcrumb - all referencing #gym; round-1 coverage gap closed"
+  },
+  "location_page": {
+    "type": "single-location",
+    "homepage_visit": "strong (address/parking/geo embed/areas); Visit hours list still Sun 7-12 residual",
+    "khatiwala_tank_page": "live, unique local copy (parking, travel times, signage), geo embed, cid reviews link, FAQ+Breadcrumb schema; undermined by Sun 7-12 hours list (218) + 'Sunday mornings' lede (248); nav aria-current wrongly on Contact (180)",
+    "free_trial_page": "live; date/slot -> WhatsApp; Rs500-adjusted H1; FAQ visible=schema but Q framed 'really free'; slug free-trial.html retained (copy must change, URL can stay)",
+    "contact_page": "improved: correct hours, geo embed, ContactPage schema; still lacks parking/access prose + review proof",
+    "catchment_mismatch": "footer 6 areas vs homepage/locality 9 areas - persists"
+  },
+  "findings": [
+    { "id": "C1", "severity": "critical", "status": "open_offsite", "title": "GBP public Sunday hours 7-12 contradict site Sunday Closed", "evidence": "brief-known GBP Sun 07:00-12:00 vs live site schema Mon-Sat only + Sunday Closed copy; exact GBP edit steps in gbp_edit_steps.sunday_hours", "caveat": "GBP state brief-supplied, not observed; Magicpin embedded Google timings read Sunday Closed - owner dashboard check settles which source is stale" },
+    { "id": "C2", "severity": "critical", "status": "open_offsite", "title": "GBP Offer post still promises FREE trial (9-16 Dec) vs site Rs500 adjustable", "evidence": "brief: Offer published 2026-12-09 'Free trial session this week' 9-16 Dec; site Rs500 everywhere in titles/schema/free-trial.html; edit steps in gbp_edit_steps.offer_post" },
+    { "id": "C3", "severity": "critical", "status": "open_onsite_regression_vs_brief", "title": "Sunday-open residuals live on homepage + locality page despite 'closed everywhere'", "evidence": "index.html:725 Visit list Sun 7:00 am-12:00 pm; khatiwala-tank.html:218 same + :248 'Sunday mornings' lede; both pages' FAQ/schema/entity say Sunday Closed (live-verified)" },
+    { "id": "C4", "severity": "critical", "status": "open_onsite", "title": "'Free trial' residuals remain live sitewide vs Rs500 canonical", "evidence": "index.html:639 'first session is on us', :816 'Free first session'; pricing.html:45/51/60/76 meta + :380-381 FAQ 'really free? Yes'; free-trial.html:112/296 FAQ Q + :225 'Come train, free'; guide-first-gym.html:190 CTA to contact.html; pcos-programme.html:212 'free'; llms.txt:40 'first session is free'" },
+    { "id": "H1", "severity": "high", "status": "open_external", "title": "Magicpin defects unchanged (re-verified live 10 Dec)", "evidence": "Healthcare category, scrambled address, wa.me/918796576868, 5.0(50), 'Free No-Obligation Studio Walkthrough', no visible hours; embedded Google feed timings Sun Closed + categories incl Gym/Fitness center/Yoga (Aug-2026 crawl, weak hint only)" },
+    { "id": "H2", "severity": "high", "status": "unverified_unchanged", "title": "GBP primary category/attributes/services/Q&A still unverified (#1 factor unconfirmed)", "evidence": "no GBP access round 1 or 2; owner dashboard verification required" },
+    { "id": "H3", "severity": "high", "status": "unknown_unchanged", "title": "Tier-1 India citations still not observable", "evidence": "carried from round 1 (403/shell/404/bot limits); nothing round-2 evidences new citations" },
+    { "id": "R1", "severity": "resolved", "title": "Round-1 C1 contact Sunday hours - FIXED", "evidence": "contact.html:210-218 Mon-Sat 6-9 + Sunday Closed; geo embed; ContactPage schema" },
+    { "id": "R2", "severity": "resolved", "title": "Round-1 C4 hero male trainee - FIXED site-side", "evidence": "hero.jpg pixels inspected 10 Dec: single woman in frame; alt/og updated; subpage og dims still 1400x900 (low)" },
+    { "id": "R3", "severity": "resolved", "title": "Round-1 H4 freeze contradiction - FIXED", "evidence": "pricing.html:385 no-freeze matches terms.html S4" },
+    { "id": "R4", "severity": "resolved", "title": "Schema Mon-Sat only + Rs500 offer + sitewide coverage - DONE", "evidence": "live homepage JSON-LD verified; all pages entity-linked" },
+    { "id": "M1", "severity": "medium", "title": "Contact still lacks parking/access prose + review proof; catchment 6-vs-9 mismatch persists; sameAs IG-only; dashed telephone format", "evidence": "contact.html body; footer blurb vs homepage areas; homepage schema sameAs" }
+  ],
+  "top_actions": [
+    "Critical: GBP dashboard Sunday->Closed edit (steps in gbp_edit_steps.sunday_hours), verify public listing",
+    "Critical: GBP dashboard edit/replace free-trial Offer to Rs500-adjustable before 16 Dec expiry (steps in gbp_edit_steps.offer_post)",
+    "Critical: fix Sunday residuals index.html:725, khatiwala-tank.html:218 and :248",
+    "Critical: sweep all C4 free-trial residuals to canonical Rs500-adjusted wording (incl. llms.txt:40, pricing meta/FAQ, guide-first-gym CTA+destination)",
+    "High: Magicpin merchant fixes - WhatsApp number, category Fitness/Gym, canonical address, visible hours, Rs500 product rename",
+    "High: verify/record GBP Info (primary category Women's gym, Storefront, pin, phone, UTM website, WhatsApp booking, only-where-true attributes, services/Q&A); check GBP lead photo is not old uncropped hero - never upload credited stock as real studio photos",
+    "High: verify-or-create Justdial/Sulekha/IndiaMART/Bing/Apple/Facebook with identical NAP+hours, then extend sameAs",
+    "Medium: contact parking/access prose + review proof; unify catchment list",
+    "Low: subpage og:image dims 1400x900->560x900; khatiwala nav aria-current; hero alt 'guiding/coach' overclaim; schema telephone format + areaServed enrichment",
+    "Ongoing: GBP posts 2-3x/week with real photos; reply <=48h; sync aggregateRating/review count whenever GBP moves off 89"
+  ],
+  "limitations": [
+    "No GBP dashboard/API access: GBP Sunday hours + Offer text/dates are brief-supplied known facts, not independently observed; no GBP internal field claimed verified; Magicpin embedded Google feed (Sunday Closed, Aug-2026 categories) conflicts with brief-known GBP Sunday state - owner check required",
+    "No DataForSEO data supplied or called (subagent has no MCP); rankings/geo-grid/exact review velocity unmeasurable",
+    "Tier-1 citations not re-probed this round - status unknown carried from round 1, not claimed changed",
+    "Hero pixels inspected (local hero.jpg); stock photos judged from HTML alt/credits, not pixel-by-pixel; GBP photo set not observable",
+    "Review count 89 corroborated brief-vs-site; velocity/response-rate not recomputed (Magicpin sample = same six reviewers)"
+  ]
+}

@@ -1,0 +1,2826 @@
+{
+ "home": {
+  "url": "https://zevawellness.github.io/zeva/",
+  "local_file": "index.html",
+  "live_eq_local": false,
+  "firstdiff": {
+   "idx": 0,
+   "live": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <!-- Google tag (gtag.js) -->\n  <script async src=\"ht",
+   "local": "﻿<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <!-- Google tag (gtag.js) -->\n  <script async src=\"h"
+  },
+  "live_len": 47263,
+  "local_len": 47252,
+  "block_count": 4,
+  "blocks": [
+   {
+    "index": 0,
+    "chars": 4532,
+    "parse_ok": true,
+    "error": null,
+    "context": "https://schema.org",
+    "nodes": [
+     {
+      "@type": "ExerciseGym",
+      "@id": "https://zevawellness.github.io/zeva/#gym",
+      "url": "https://zevawellness.github.io/zeva/",
+      "name": "ZEVA Women's Fitness & Wellness Studio"
+     }
+    ],
+    "raw_head": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"ExerciseGym\",\n  \"@id\": \"https://zevawellness.github.io/zeva/#gym\",\n  \"name\": \"ZEVA Women's Fitness & Wellness Studio\",\n  \"alternateName\": \"ZEVA Ladies"
+   },
+   {
+    "index": 1,
+    "chars": 2025,
+    "parse_ok": true,
+    "error": null,
+    "context": "https://schema.org",
+    "nodes": [
+     {
+      "@type": "FAQPage",
+      "@id": null,
+      "url": null,
+      "name": null
+     }
+    ],
+    "raw_head": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"FAQPage\",\n  \"mainEntity\": [\n    {\n      \"@type\": \"Question\",\n      \"name\": \"Is ZEVA really women-only?\",\n      \"acceptedAnswer\": {\n        \"@type\": \"A"
+   },
+   {
+    "index": 2,
+    "chars": 319,
+    "parse_ok": true,
+    "error": null,
+    "context": "https://schema.org",
+    "nodes": [
+     {
+      "@type": "WebSite",
+      "@id": "https://zevawellness.github.io/zeva/#website",
+      "url": "https://zevawellness.github.io/zeva/",
+      "name": "ZEVA Women's Fitness & Wellness Studio"
+     }
+    ],
+    "raw_head": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"WebSite\",\n  \"name\": \"ZEVA Women's Fitness & Wellness Studio\",\n  \"url\": \"https://zevawellness.github.io/zeva/\",\n  \"inLanguage\": \"en-IN\",\n  \"publisher\":"
+   },
+   {
+    "index": 3,
+    "chars": 697,
+    "parse_ok": true,
+    "error": null,
+    "context": "https://schema.org",
+    "nodes": [
+     {
+      "@type": "WebPage",
+      "@id": "https://zevawellness.github.io/zeva/#webpage",
+      "url": "https://zevawellness.github.io/zeva/",
+      "name": "ZEVA — Women-Only Gym in Indore | ₹500 Trial · Khatiwala Tank"
+     }
+    ],
+    "raw_head": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"WebPage\",\n  \"@id\": \"https://zevawellness.github.io/zeva/#webpage\",\n  \"url\": \"https://zevawellness.github.io/zeva/\",\n  \"name\": \"ZEVA — Women-Only Gym i"
+   }
+  ],
+  "parsed_blocks": [
+   {
+    "@context": "https://schema.org",
+    "@type": "ExerciseGym",
+    "@id": "https://zevawellness.github.io/zeva/#gym",
+    "name": "ZEVA Women's Fitness & Wellness Studio",
+    "alternateName": "ZEVA Ladies Gym Indore",
+    "description": "Women-only fitness and wellness studio in Indore offering strength training, yoga, Zumba, physiotherapy, weight loss and personal training.",
+    "telephone": "+91-99818-45253",
+    "address": {
+     "@type": "PostalAddress",
+     "streetAddress": "Plot No. 796, Khatiwala Tank, Scheme No. 44",
+     "addressLocality": "Indore",
+     "addressRegion": "Madhya Pradesh",
+     "postalCode": "452014",
+     "addressCountry": "IN"
+    },
+    "areaServed": "Indore",
+    "geo": {
+     "@type": "GeoCoordinates",
+     "latitude": 22.6953898,
+     "longitude": 75.8598368
+    },
+    "hasMap": "https://www.google.com/maps?cid=4506405204382723486",
+    "openingHoursSpecification": [
+     {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+       "Monday",
+       "Tuesday",
+       "Wednesday",
+       "Thursday",
+       "Friday",
+       "Saturday"
+      ],
+      "opens": "06:00",
+      "closes": "21:00"
+     }
+    ],
+    "sameAs": [
+     "https://www.instagram.com/zeva.in._/"
+    ],
+    "url": "https://zevawellness.github.io/zeva/",
+    "image": "https://zevawellness.github.io/zeva/assets/img/hero.jpg",
+    "logo": "https://zevawellness.github.io/zeva/assets/img/favicon.svg",
+    "priceRange": "₹₹",
+    "paymentAccepted": "Cash, UPI, debit and credit cards",
+    "currenciesAccepted": "INR",
+    "slogan": "Strong is a feeling. Let's build it.",
+    "keywords": "women's gym Indore, ladies gym Indore, women-only gym Khatiwala Tank, ladies fitness center Indore, women's strength training Indore, PCOS workout Indore, post-natal fitness Indore, physiotherapy for women Indore, Zumba classes for women Indore",
+    "knowsAbout": [
+     "Strength training for women",
+     "PCOS-friendly exercise",
+     "Post-natal fitness",
+     "Physiotherapy and rehabilitation",
+     "Women's wellness"
+    ],
+    "aggregateRating": {
+     "@type": "AggregateRating",
+     "ratingValue": "5.0",
+     "reviewCount": "89",
+     "bestRating": "5"
+    },
+    "hasOfferCatalog": {
+     "@type": "OfferCatalog",
+     "name": "Women's fitness programmes",
+     "itemListElement": [
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "₹500 trial session"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Strength training for women"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Yoga and mobility"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Zumba and dance fitness"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Physiotherapy and rehab"
+       }
+      },
+      {
+       "@type": "Offer",
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Personal training"
+       }
+      },
+      {
+       "@type": "Offer",
+       "provider": {
+        "@id": "https://zevawellness.github.io/zeva/#gym"
+       },
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Weight loss and transformation",
+        "serviceType": "Weight loss",
+        "provider": {
+         "@id": "https://zevawellness.github.io/zeva/#gym"
+        },
+        "url": "https://zevawellness.github.io/zeva/services.html#weightloss"
+       }
+      },
+      {
+       "@type": "Offer",
+       "provider": {
+        "@id": "https://zevawellness.github.io/zeva/#gym"
+       },
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Functional training",
+        "serviceType": "Functional training",
+        "provider": {
+         "@id": "https://zevawellness.github.io/zeva/#gym"
+        },
+        "url": "https://zevawellness.github.io/zeva/services.html#functional"
+       }
+      },
+      {
+       "@type": "Offer",
+       "provider": {
+        "@id": "https://zevawellness.github.io/zeva/#gym"
+       },
+       "itemOffered": {
+        "@type": "Service",
+        "name": "Cardio",
+        "serviceType": "Cardio",
+        "provider": {
+         "@id": "https://zevawellness.github.io/zeva/#gym"
+        },
+        "url": "https://zevawellness.github.io/zeva/services.html#cardio"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "Is ZEVA really women-only?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Yes. Every member, guest and trainer on the floor is a woman. It's the whole point - a space where you can train without being watched or managed."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "I'm a complete beginner. Will I feel out of place?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Not at all. Most women start exactly where you are. Your first session includes a short assessment, and your coach will scale every movement to your current level."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Do I need to book before visiting?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Yes, please call or WhatsApp ahead so a coach is free to show you around and take you through the trial. Walk-ins are welcome but may have to wait."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Do you offer physiotherapy and rehab?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Yes. Physiotherapy is available as one-to-one sessions for back, knee, shoulder and post-natal concerns, and it can be combined with your training plan."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Where exactly is the studio?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Plot No. 796, Khatiwala Tank, Scheme No. 44, Indore 452014 - above the Zepto store, near MG Road. Call or WhatsApp +91 99818 45253 for directions."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "What should I bring to my first session?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Comfortable workout clothes, sports shoes and a water bottle. Mats and equipment are provided. Come a few minutes early so we can show you around."
+      }
+     }
+    ]
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "ZEVA Women's Fitness & Wellness Studio",
+    "url": "https://zevawellness.github.io/zeva/",
+    "inLanguage": "en-IN",
+    "publisher": {
+     "@id": "https://zevawellness.github.io/zeva/#gym"
+    },
+    "@id": "https://zevawellness.github.io/zeva/#website"
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": "https://zevawellness.github.io/zeva/#webpage",
+    "url": "https://zevawellness.github.io/zeva/",
+    "name": "ZEVA — Women-Only Gym in Indore | ₹500 Trial · Khatiwala Tank",
+    "inLanguage": "en-IN",
+    "isPartOf": {
+     "@id": "https://zevawellness.github.io/zeva/#website"
+    },
+    "about": {
+     "@id": "https://zevawellness.github.io/zeva/#gym"
+    },
+    "primaryImageOfPage": {
+     "@type": "ImageObject",
+     "url": "https://zevawellness.github.io/zeva/assets/img/hero.jpg"
+    },
+    "speakable": {
+     "@type": "SpeakableSpecification",
+     "cssSelector": [
+      ".hero-answer",
+      ".aeo-card h3",
+      ".aeo-card p"
+     ]
+    }
+   }
+  ],
+  "crumbs_found": false,
+  "crumbs_attrs": "",
+  "crumbs": [],
+  "details": [
+   {
+    "q": "Is ZEVA really women-only?",
+    "a": "Yes. Every member, guest and trainer on the floor is a woman. It's the whole point — a space where you can train without being watched or managed."
+   },
+   {
+    "q": "I'm a complete beginner. Will I feel out of place?",
+    "a": "Not at all. Most women start exactly where you are. Your first session includes a short assessment, and your coach will scale every movement to your current level."
+   },
+   {
+    "q": "Do I need to book before visiting?",
+    "a": "Yes, please call or WhatsApp ahead so a coach is free to show you around and take you through the trial. Walk-ins are welcome but may have to wait."
+   },
+   {
+    "q": "Do you offer physiotherapy and rehab?",
+    "a": "Yes. Physiotherapy is available as one-to-one sessions for back, knee, shoulder and post-natal concerns, and it can be combined with your training plan."
+   },
+   {
+    "q": "Where exactly is the studio?",
+    "a": "Plot No. 796, Khatiwala Tank, Scheme No. 44, Indore 452014 — above the Zepto store. Get directions"
+   },
+   {
+    "q": "What should I bring to my first session?",
+    "a": "Comfortable workout clothes, sports shoes and a water bottle. Mats and equipment are provided. Come a few minutes early so we can show you around."
+   }
+  ],
+  "visible_snippets": {
+   "Sunday[^.]{0,120}": [
+    "Sunday closed",
+    "Sunday closed",
+    "Sunday 7:00 am – 12:00 pm Get directions on Google Maps Call +91 99818 45253 Good to know Questions, answered Is ZEVA really w",
+    "Sunday closed",
+    "Sunday closed Rating 5"
+   ],
+   "Mon[^.]{0,120}": [
+    "Mon to Sat · women-only 100% women-only All levels welcome Khatiwala Tank, Indore Quick answer ZEVA is a women-only gym in ",
+    "Mon–Sat 6 am–9 pm",
+    "mons): squat by Nenad Stojkovic · deadlift & band by Shixart1985 · CC BY 2",
+    "Monday to Saturday 6:00 am – 9:00 pm",
+    "month terms — ask on WhatsApp for current details",
+    "Monday – Saturday 6:00 am – 9:00 pm Sunday 7:00 am – 12:00 pm Get directions on Google Maps Call +91 99818 45253 Good to kn"
+   ],
+   "Monday[^.]{0,120}": [
+    "Monday to Saturday 6:00 am – 9:00 pm",
+    "Monday – Saturday 6:00 am – 9:00 pm Sunday 7:00 am – 12:00 pm Get directions on Google Maps Call +91 99818 45253 Good to know ",
+    "Monday–Saturday 6 am–9 pm and Sunday closed"
+   ],
+   "6 am[^.]{0,80}": [
+    "6 am – 9 pm Mon to Sat · women-only 100% women-only All levels welcome Khatiwala Tan",
+    "6 am–9 pm",
+    "6 am–9 pm and Sunday closed",
+    "6 am–9 pm · Sunday closed Rating 5"
+   ],
+   "₹500[^.]{0,160}": [
+    "₹500 Trial · Khatiwala Tank Skip to content ✦ ₹500 trial session this week — women-only studio in Khatiwala Tank, Indore · Book on WhatsApp or call +91 99818 45253 ",
+    "₹500 trial Women-only gym · Khatiwala Tank, Indore Strong is a feeling",
+    "₹500 trial WhatsApp us Get directions Khatiwala Tank · 5 min from MG Road Open 6 am – 9 pm Mon to Sat · women-only 100% women-only All levels welcome Khatiwala Tank",
+    "₹500 trial",
+    "₹500 trial We'll open WhatsApp with your details ready to send",
+    "₹500 trial? Yes"
+   ],
+   "500[^.]{0,120}": [
+    "500 Trial · Khatiwala Tank Skip to content ✦ ₹500 trial session this week — women-only studio in Khatiwala Tank, Indore · B",
+    "500 trial Women-only gym · Khatiwala Tank, Indore Strong is a feeling",
+    "500 trial WhatsApp us Get directions Khatiwala Tank · 5 min from MG Road Open 6 am – 9 pm Mon to Sat · women-only 100% wome",
+    "500 trial",
+    "500 trial We'll open WhatsApp with your details ready to send",
+    "500 trial? Yes"
+   ]
+  },
+  "visible_text_len": 9345
+ },
+ "services": {
+  "url": "https://zevawellness.github.io/zeva/services.html",
+  "local_file": "services.html",
+  "live_eq_local": false,
+  "firstdiff": {
+   "idx": 0,
+   "live": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <!-- Google tag (gtag.js) -->\n  <script async src=\"ht",
+   "local": "﻿<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <!-- Google tag (gtag.js) -->\n  <script async src=\"h"
+  },
+  "live_len": 23515,
+  "local_len": 23516,
+  "block_count": 1,
+  "blocks": [
+   {
+    "index": 0,
+    "chars": 5595,
+    "parse_ok": true,
+    "error": null,
+    "context": "https://schema.org",
+    "nodes": [
+     {
+      "@type": "WebPage",
+      "@id": "https://zevawellness.github.io/zeva/services.html#webpage",
+      "url": "https://zevawellness.github.io/zeva/services.html",
+      "name": "Women-Only Classes in Indore | Strength, Yoga, Zumba & Physio — ZEVA"
+     },
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://zevawellness.github.io/zeva/services.html#breadcrumb",
+      "url": null,
+      "name": null
+     }
+    ],
+    "raw_head": "{\n  \"@context\": \"https://schema.org\",\n  \"@graph\": [\n    {\n      \"@type\": \"WebPage\",\n      \"@id\": \"https://zevawellness.github.io/zeva/services.html#webpage\",\n      \"url\": \"https://zevawellness.github."
+   }
+  ],
+  "parsed_blocks": [
+   {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "WebPage",
+      "@id": "https://zevawellness.github.io/zeva/services.html#webpage",
+      "url": "https://zevawellness.github.io/zeva/services.html",
+      "name": "Women-Only Classes in Indore | Strength, Yoga, Zumba & Physio — ZEVA",
+      "description": "Explore ZEVA's women-only programmes in Indore: strength training, yoga and mobility, Zumba, physiotherapy, personal training, weight loss, functional training and cardio.",
+      "inLanguage": "en-IN",
+      "isPartOf": {
+       "@id": "https://zevawellness.github.io/zeva/#website"
+      },
+      "about": {
+       "@id": "https://zevawellness.github.io/zeva/#gym"
+      },
+      "publisher": {
+       "@id": "https://zevawellness.github.io/zeva/#gym"
+      },
+      "mainEntity": {
+       "@type": "ItemList",
+       "name": "Women's fitness programmes",
+       "itemListElement": [
+        {
+         "@type": "ListItem",
+         "position": 1,
+         "item": {
+          "@type": "Service",
+          "@id": "https://zevawellness.github.io/zeva/services.html#strength",
+          "name": "Strength training",
+          "serviceType": "Strength training",
+          "provider": {
+           "@id": "https://zevawellness.github.io/zeva/#gym"
+          },
+          "url": "https://zevawellness.github.io/zeva/services.html#strength"
+         }
+        },
+        {
+         "@type": "ListItem",
+         "position": 2,
+         "item": {
+          "@type": "Service",
+          "@id": "https://zevawellness.github.io/zeva/services.html#yoga",
+          "name": "Yoga & mobility",
+          "serviceType": "Yoga and mobility",
+          "provider": {
+           "@id": "https://zevawellness.github.io/zeva/#gym"
+          },
+          "url": "https://zevawellness.github.io/zeva/services.html#yoga"
+         }
+        },
+        {
+         "@type": "ListItem",
+         "position": 3,
+         "item": {
+          "@type": "Service",
+          "@id": "https://zevawellness.github.io/zeva/services.html#zumba",
+          "name": "Zumba & dance fitness",
+          "serviceType": "Zumba",
+          "provider": {
+           "@id": "https://zevawellness.github.io/zeva/#gym"
+          },
+          "url": "https://zevawellness.github.io/zeva/services.html#zumba"
+         }
+        },
+        {
+         "@type": "ListItem",
+         "position": 4,
+         "item": {
+          "@type": "Service",
+          "@id": "https://zevawellness.github.io/zeva/services.html#physio",
+          "name": "Physiotherapy",
+          "serviceType": "Physiotherapy",
+          "provider": {
+           "@id": "https://zevawellness.github.io/zeva/#gym"
+          },
+          "url": "https://zevawellness.github.io/zeva/services.html#physio"
+         }
+        },
+        {
+         "@type": "ListItem",
+         "position": 5,
+         "item": {
+          "@type": "Service",
+          "@id": "https://zevawellness.github.io/zeva/services.html#personal",
+          "name": "Personal training",
+          "serviceType": "Personal training",
+          "provider": {
+           "@id": "https://zevawellness.github.io/zeva/#gym"
+          },
+          "url": "https://zevawellness.github.io/zeva/services.html#personal"
+         }
+        },
+        {
+         "@type": "ListItem",
+         "position": 6,
+         "item": {
+          "@type": "Service",
+          "@id": "https://zevawellness.github.io/zeva/services.html#weightloss",
+          "name": "Weight loss & transformation",
+          "serviceType": "Weight loss",
+          "provider": {
+           "@id": "https://zevawellness.github.io/zeva/#gym"
+          },
+          "url": "https://zevawellness.github.io/zeva/services.html#weightloss"
+         }
+        },
+        {
+         "@type": "ListItem",
+         "position": 7,
+         "item": {
+          "@type": "Service",
+          "@id": "https://zevawellness.github.io/zeva/services.html#functional",
+          "name": "Functional training",
+          "serviceType": "Functional training",
+          "provider": {
+           "@id": "https://zevawellness.github.io/zeva/#gym"
+          },
+          "url": "https://zevawellness.github.io/zeva/services.html#functional"
+         }
+        },
+        {
+         "@type": "ListItem",
+         "position": 8,
+         "item": {
+          "@type": "Service",
+          "@id": "https://zevawellness.github.io/zeva/services.html#cardio",
+          "name": "Cardio",
+          "serviceType": "Cardio",
+          "provider": {
+           "@id": "https://zevawellness.github.io/zeva/#gym"
+          },
+          "url": "https://zevawellness.github.io/zeva/services.html#cardio"
+         }
+        }
+       ]
+      }
+     },
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://zevawellness.github.io/zeva/services.html#breadcrumb",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://zevawellness.github.io/zeva/"
+       },
+       {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Programmes",
+        "item": "https://zevawellness.github.io/zeva/services.html"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "crumbs_found": true,
+  "crumbs_attrs": "{'class': 'crumbs', 'aria-label': 'Breadcrumb'}",
+  "crumbs": [
+   {
+    "href": "./",
+    "text": "Home"
+   },
+   {
+    "href": null,
+    "text": "/",
+    "span_attrs": {
+     "aria-hidden": "true"
+    }
+   },
+   {
+    "href": null,
+    "text": "Programmes",
+    "span_attrs": {
+     "aria-current": "page"
+    }
+   }
+  ],
+  "details": [],
+  "visible_snippets": {
+   "₹500[^.]{0,160}": [
+    "₹500 trial Home / Programmes Programmes Find the way you like to move",
+    "₹500 trial Ask on WhatsApp ZEVA Women's fitness & wellness A women-only fitness and wellness studio in Indore — strength, yoga, Zumba and physiotherapy in one safe,",
+    "₹500 trial Khatiwala Tank studio Programmes Strength training Yoga & mobility Zumba & dance Physiotherapy Personal training Visit Plot No"
+   ],
+   "500[^.]{0,120}": [
+    "500 trial Home / Programmes Programmes Find the way you like to move",
+    "500 trial Ask on WhatsApp ZEVA Women's fitness & wellness A women-only fitness and wellness studio in Indore — strength, yo",
+    "500 trial Khatiwala Tank studio Programmes Strength training Yoga & mobility Zumba & dance Physiotherapy Personal training "
+   ]
+  },
+  "visible_text_len": 3133
+ },
+ "pricing": {
+  "url": "https://zevawellness.github.io/zeva/pricing.html",
+  "local_file": "pricing.html",
+  "live_eq_local": false,
+  "firstdiff": {
+   "idx": 0,
+   "live": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <!-- Google tag (gtag.js) -->\n  <script async src=\"ht",
+   "local": "﻿<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <!-- Google tag (gtag.js) -->\n  <script async src=\"h"
+  },
+  "live_len": 26684,
+  "local_len": 26805,
+  "block_count": 1,
+  "blocks": [
+   {
+    "index": 0,
+    "chars": 4543,
+    "parse_ok": true,
+    "error": null,
+    "context": "https://schema.org",
+    "nodes": [
+     {
+      "@type": "WebPage",
+      "@id": "https://zevawellness.github.io/zeva/pricing.html#webpage",
+      "url": "https://zevawellness.github.io/zeva/pricing.html",
+      "name": "Women-Only Gym Membership Indore | ₹500 Trial — ZEVA"
+     },
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://zevawellness.github.io/zeva/pricing.html#breadcrumb",
+      "url": null,
+      "name": null
+     }
+    ],
+    "raw_head": "{\n  \"@context\": \"https://schema.org\",\n  \"@graph\": [\n    {\n      \"@type\": \"WebPage\",\n      \"@id\": \"https://zevawellness.github.io/zeva/pricing.html#webpage\",\n      \"url\": \"https://zevawellness.github.i"
+   }
+  ],
+  "parsed_blocks": [
+   {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "WebPage",
+      "@id": "https://zevawellness.github.io/zeva/pricing.html#webpage",
+      "url": "https://zevawellness.github.io/zeva/pricing.html",
+      "name": "Women-Only Gym Membership Indore | ₹500 Trial — ZEVA",
+      "description": "ZEVA membership options in Indore: a free first trial, studio memberships for group programmes, and one-to-one personal training. Ask for current rates on WhatsApp.",
+      "inLanguage": "en-IN",
+      "isPartOf": {
+       "@id": "https://zevawellness.github.io/zeva/#website"
+      },
+      "about": {
+       "@id": "https://zevawellness.github.io/zeva/#gym"
+      },
+      "publisher": {
+       "@id": "https://zevawellness.github.io/zeva/#gym"
+      },
+      "mainEntity": {
+       "@type": "OfferCatalog",
+       "name": "Membership options",
+       "itemListElement": [
+        {
+         "@type": "Offer",
+         "provider": {
+          "@id": "https://zevawellness.github.io/zeva/#gym"
+         },
+         "itemOffered": {
+          "@type": "Service",
+          "name": "₹500 trial session",
+          "serviceType": "₹500 trial session",
+          "provider": {
+           "@id": "https://zevawellness.github.io/zeva/#gym"
+          },
+          "url": "https://zevawellness.github.io/zeva/pricing.html"
+         }
+        },
+        {
+         "@type": "Offer",
+         "provider": {
+          "@id": "https://zevawellness.github.io/zeva/#gym"
+         },
+         "itemOffered": {
+          "@type": "Service",
+          "name": "Personal training",
+          "serviceType": "Personal training",
+          "provider": {
+           "@id": "https://zevawellness.github.io/zeva/#gym"
+          },
+          "url": "https://zevawellness.github.io/zeva/services.html#personal"
+         }
+        },
+        {
+         "@type": "Offer",
+         "provider": {
+          "@id": "https://zevawellness.github.io/zeva/#gym"
+         },
+         "itemOffered": {
+          "@type": "Service",
+          "name": "Membership — 1 month",
+          "serviceType": "Membership",
+          "provider": {
+           "@id": "https://zevawellness.github.io/zeva/#gym"
+          },
+          "url": "https://zevawellness.github.io/zeva/pricing.html#commitments"
+         }
+        },
+        {
+         "@type": "Offer",
+         "provider": {
+          "@id": "https://zevawellness.github.io/zeva/#gym"
+         },
+         "itemOffered": {
+          "@type": "Service",
+          "name": "Membership — 3 months",
+          "serviceType": "Membership",
+          "provider": {
+           "@id": "https://zevawellness.github.io/zeva/#gym"
+          },
+          "url": "https://zevawellness.github.io/zeva/pricing.html#commitments"
+         }
+        },
+        {
+         "@type": "Offer",
+         "provider": {
+          "@id": "https://zevawellness.github.io/zeva/#gym"
+         },
+         "itemOffered": {
+          "@type": "Service",
+          "name": "Membership — 6 months",
+          "serviceType": "Membership",
+          "provider": {
+           "@id": "https://zevawellness.github.io/zeva/#gym"
+          },
+          "url": "https://zevawellness.github.io/zeva/pricing.html#commitments"
+         }
+        },
+        {
+         "@type": "Offer",
+         "provider": {
+          "@id": "https://zevawellness.github.io/zeva/#gym"
+         },
+         "itemOffered": {
+          "@type": "Service",
+          "name": "Membership — 12 months",
+          "serviceType": "Membership",
+          "provider": {
+           "@id": "https://zevawellness.github.io/zeva/#gym"
+          },
+          "url": "https://zevawellness.github.io/zeva/pricing.html#commitments"
+         }
+        }
+       ]
+      }
+     },
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://zevawellness.github.io/zeva/pricing.html#breadcrumb",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://zevawellness.github.io/zeva/"
+       },
+       {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Membership",
+        "item": "https://zevawellness.github.io/zeva/pricing.html"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "crumbs_found": true,
+  "crumbs_attrs": "{'class': 'crumbs', 'aria-label': 'Breadcrumb'}",
+  "crumbs": [
+   {
+    "href": "./",
+    "text": "Home"
+   },
+   {
+    "href": null,
+    "text": "/",
+    "span_attrs": {
+     "aria-hidden": "true"
+    }
+   },
+   {
+    "href": null,
+    "text": "Membership",
+    "span_attrs": {
+     "aria-current": "page"
+    }
+   }
+  ],
+  "details": [
+   {
+    "q": "Why aren't prices listed on the website?",
+    "a": "Because they genuinely change — longer memberships cost less per month, and seasonal offers come and go. Rather than show a number that's out of date, we send the current rate on WhatsApp, in writing."
+   },
+   {
+    "q": "Is the trial really free?",
+    "a": "Yes. One session plus a short assessment, with no obligation to join. We'd rather you try the room before paying for it."
+   },
+   {
+    "q": "Can I pause my membership?",
+    "a": "No — memberships can't be paused or frozen. Terms run for your chosen period (1, 3, 6 or 12 months), with no freeze, transfer, refund or cancellation. Message us and we'll help you pick the term that fits."
+   },
+   {
+    "q": "Do you offer shorter commitments?",
+    "a": "We offer 1, 3, 6 and 12-month options, plus single personal-training sessions. If you're in Indore only briefly, ask about a short-term pass."
+   },
+   {
+    "q": "Is there a joining fee?",
+    "a": "No hidden joining fee. Whatever we quote is the full amount for the duration discussed — ask us to confirm it in writing."
+   }
+  ],
+  "visible_snippets": {
+   "Mon[^.]{0,120}": [
+    "month Every program below is women-only and coach-led",
+    "month — nothing here is priced until we quote you",
+    "month A focused starter block: build the habit, learn the rig, get your assessment baseline",
+    "month Mid block 3 months Three months to build real momentum — strength, mobility and confidence in the room",
+    "months Long block 6 months Six months of consistent training — the rhythm that turns a visit into a practice",
+    "months Long block 12 months A full year of consistent training — the longest, most complete block we offer"
+   ],
+   "₹500[^.]{0,160}": [
+    "₹500 Trial — ZEVA Skip to content ZEVA Women's fitness & wellness Home About Programmes Guides Membership Contact +91 99818 45253 Book a ₹500 trial Home / Membershi",
+    "₹500 trial",
+    "₹500 trial Free One session + assessment A proper first visit: tour the studio, talk through your goals, and try a session with a coach nearby",
+    "₹500 trial and one-to-one personal training",
+    "₹500 trial, meet a coach and see the studio",
+    "₹500 trial Call +91 99818 45253 ZEVA Women's fitness & wellness A women-only fitness and wellness studio in Indore — strength, yoga, Zumba and physiotherapy in one "
+   ],
+   "500[^.]{0,120}": [
+    "500 Trial — ZEVA Skip to content ZEVA Women's fitness & wellness Home About Programmes Guides Membership Contact +91 99818 ",
+    "500 trial Home / Membership Membership Simple options",
+    "500 trial",
+    "500 trial Free One session + assessment A proper first visit: tour the studio, talk through your goals, and try a session w",
+    "500 trial and one-to-one personal training",
+    "500 trial, meet a coach and see the studio"
+   ]
+  },
+  "visible_text_len": 4204
+ },
+ "contact": {
+  "url": "https://zevawellness.github.io/zeva/contact.html",
+  "local_file": "contact.html",
+  "live_eq_local": false,
+  "firstdiff": {
+   "idx": 0,
+   "live": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <!-- Google tag (gtag.js) -->\n  <script async src=\"ht",
+   "local": "﻿<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <!-- Google tag (gtag.js) -->\n  <script async src=\"h"
+  },
+  "live_len": 18681,
+  "local_len": 18682,
+  "block_count": 1,
+  "blocks": [
+   {
+    "index": 0,
+    "chars": 1487,
+    "parse_ok": true,
+    "error": null,
+    "context": "https://schema.org",
+    "nodes": [
+     {
+      "@type": "ContactPage",
+      "@id": "https://zevawellness.github.io/zeva/contact.html#webpage",
+      "url": "https://zevawellness.github.io/zeva/contact.html",
+      "name": "Contact ZEVA — Women-Only Gym Khatiwala Tank, Indore"
+     },
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://zevawellness.github.io/zeva/contact.html#breadcrumb",
+      "url": null,
+      "name": null
+     }
+    ],
+    "raw_head": "{\n  \"@context\": \"https://schema.org\",\n  \"@graph\": [\n    {\n      \"@type\": \"ContactPage\",\n      \"@id\": \"https://zevawellness.github.io/zeva/contact.html#webpage\",\n      \"url\": \"https://zevawellness.gith"
+   }
+  ],
+  "parsed_blocks": [
+   {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "ContactPage",
+      "@id": "https://zevawellness.github.io/zeva/contact.html#webpage",
+      "url": "https://zevawellness.github.io/zeva/contact.html",
+      "name": "Contact ZEVA — Women-Only Gym Khatiwala Tank, Indore",
+      "description": "Visit ZEVA Women's Fitness & Wellness Studio at Plot 796, Khatiwala Tank, Scheme 44, Indore. Call or WhatsApp +91 99818 45253 to book a ₹500 trial.",
+      "inLanguage": "en-IN",
+      "isPartOf": {
+       "@id": "https://zevawellness.github.io/zeva/#website"
+      },
+      "about": {
+       "@id": "https://zevawellness.github.io/zeva/#gym"
+      },
+      "publisher": {
+       "@id": "https://zevawellness.github.io/zeva/#gym"
+      },
+      "mainEntity": {
+       "@id": "https://zevawellness.github.io/zeva/#gym"
+      },
+      "contactPoint": {
+       "@type": "ContactPoint",
+       "telephone": "+91-99818-45253",
+       "areaServed": "Indore"
+      }
+     },
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://zevawellness.github.io/zeva/contact.html#breadcrumb",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://zevawellness.github.io/zeva/"
+       },
+       {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Contact",
+        "item": "https://zevawellness.github.io/zeva/contact.html"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "crumbs_found": true,
+  "crumbs_attrs": "{'class': 'crumbs', 'aria-label': 'Breadcrumb'}",
+  "crumbs": [
+   {
+    "href": "./",
+    "text": "Home"
+   },
+   {
+    "href": null,
+    "text": "/",
+    "span_attrs": {
+     "aria-hidden": "true"
+    }
+   },
+   {
+    "href": null,
+    "text": "Contact",
+    "span_attrs": {
+     "aria-current": "page"
+    }
+   }
+  ],
+  "details": [],
+  "visible_snippets": {
+   "Sunday[^.]{0,120}": [
+    "Sunday Closed Exact batch times vary by programme and season — call to confirm the slot you want"
+   ],
+   "Mon[^.]{0,120}": [
+    "Monday – Saturday 6:00 am – 9:00 pm Sunday Closed Exact batch times vary by programme and season — call to confirm the slot"
+   ],
+   "Monday[^.]{0,120}": [
+    "Monday – Saturday 6:00 am – 9:00 pm Sunday Closed Exact batch times vary by programme and season — call to confirm the slot yo"
+   ],
+   "₹500[^.]{0,160}": [
+    "₹500 trial Home / Contact Visit us Come see the space for yourself",
+    "₹500 trial",
+    "₹500 trial Fill this in and we'll open WhatsApp with your details ready to send",
+    "₹500 trial Khatiwala Tank studio Programmes Strength training Yoga & mobility Zumba & dance Physiotherapy Personal training Visit Plot No"
+   ],
+   "500[^.]{0,120}": [
+    "500 trial Home / Contact Visit us Come see the space for yourself",
+    "500 trial",
+    "500 trial Fill this in and we'll open WhatsApp with your details ready to send",
+    "500 trial Khatiwala Tank studio Programmes Strength training Yoga & mobility Zumba & dance Physiotherapy Personal training "
+   ]
+  },
+  "visible_text_len": 2040
+ },
+ "guides": {
+  "url": "https://zevawellness.github.io/zeva/guides.html",
+  "local_file": "guides.html",
+  "live_eq_local": true,
+  "firstdiff": null,
+  "live_len": 14532,
+  "local_len": 14532,
+  "block_count": 1,
+  "blocks": [
+   {
+    "index": 0,
+    "chars": 2366,
+    "parse_ok": true,
+    "error": null,
+    "context": "https://schema.org",
+    "nodes": [
+     {
+      "@type": "CollectionPage",
+      "@id": "https://zevawellness.github.io/zeva/guides.html#webpage",
+      "url": "https://zevawellness.github.io/zeva/guides.html",
+      "name": "Women's Fitness Guides for Indore"
+     },
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://zevawellness.github.io/zeva/guides.html#breadcrumb",
+      "url": null,
+      "name": null
+     }
+    ],
+    "raw_head": "{\n  \"@context\": \"https://schema.org\",\n  \"@graph\": [\n    {\n      \"@type\": \"CollectionPage\",\n      \"@id\": \"https://zevawellness.github.io/zeva/guides.html#webpage\",\n      \"url\": \"https://zevawellness.gi"
+   }
+  ],
+  "parsed_blocks": [
+   {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "CollectionPage",
+      "@id": "https://zevawellness.github.io/zeva/guides.html#webpage",
+      "url": "https://zevawellness.github.io/zeva/guides.html",
+      "name": "Women's Fitness Guides for Indore",
+      "description": "Practical guides for women in Indore — starting at the gym, training with PCOS, returning after pregnancy, and choosing a women-only studio.",
+      "inLanguage": "en-IN",
+      "image": "https://zevawellness.github.io/zeva/assets/img/hero.jpg",
+      "isPartOf": {
+       "@id": "https://zevawellness.github.io/zeva/#website"
+      },
+      "about": {
+       "@id": "https://zevawellness.github.io/zeva/#gym"
+      },
+      "publisher": {
+       "@id": "https://zevawellness.github.io/zeva/#gym"
+      },
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "mainEntity": {
+       "@type": "ItemList",
+       "itemListElement": [
+        {
+         "@type": "ListItem",
+         "position": 1,
+         "name": "Your first month at the gym",
+         "url": "https://zevawellness.github.io/zeva/guide-first-gym.html"
+        },
+        {
+         "@type": "ListItem",
+         "position": 2,
+         "name": "Strength training with PCOS",
+         "url": "https://zevawellness.github.io/zeva/guide-pcos-training.html"
+        },
+        {
+         "@type": "ListItem",
+         "position": 3,
+         "name": "Returning to training after pregnancy",
+         "url": "https://zevawellness.github.io/zeva/guide-postnatal.html"
+        },
+        {
+         "@type": "ListItem",
+         "position": 4,
+         "name": "How to choose a women-only gym in Indore",
+         "url": "https://zevawellness.github.io/zeva/guide-women-only-gym.html"
+        }
+       ]
+      }
+     },
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://zevawellness.github.io/zeva/guides.html#breadcrumb",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://zevawellness.github.io/zeva/"
+       },
+       {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Guides",
+        "item": "https://zevawellness.github.io/zeva/guides.html"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "crumbs_found": true,
+  "crumbs_attrs": "{'class': 'crumbs', 'aria-label': 'Breadcrumb'}",
+  "crumbs": [
+   {
+    "href": "./",
+    "text": "Home"
+   },
+   {
+    "href": null,
+    "text": "/",
+    "span_attrs": {
+     "aria-hidden": "true"
+    }
+   },
+   {
+    "href": null,
+    "text": "Guides",
+    "span_attrs": {
+     "aria-current": "page"
+    }
+   }
+  ],
+  "details": [],
+  "visible_snippets": {
+   "Mon[^.]{0,120}": [
+    "month at the gym What actually happens in week one, how to pick weights, and why soreness is not the goal"
+   ],
+   "₹500[^.]{0,160}": [
+    "₹500 trial Home / Guides Guides Straight answers, before you join",
+    "₹500 trial and see the studio for yourself — no pressure, no commitment",
+    "₹500 trial Chat on WhatsApp ZEVA Women's fitness & wellness A women-only fitness and wellness studio in Indore — strength, yoga, Zumba and physiotherapy in one safe",
+    "₹500 trial Khatiwala Tank studio Programmes Strength training Yoga & mobility Zumba & dance Physiotherapy Personal training Visit Plot No"
+   ],
+   "500[^.]{0,120}": [
+    "500 trial Home / Guides Guides Straight answers, before you join",
+    "500 trial and see the studio for yourself — no pressure, no commitment",
+    "500 trial Chat on WhatsApp ZEVA Women's fitness & wellness A women-only fitness and wellness studio in Indore — strength, y",
+    "500 trial Khatiwala Tank studio Programmes Strength training Yoga & mobility Zumba & dance Physiotherapy Personal training "
+   ]
+  },
+  "visible_text_len": 1779
+ },
+ "guide-first-gym": {
+  "url": "https://zevawellness.github.io/zeva/guide-first-gym.html",
+  "local_file": "guide-first-gym.html",
+  "live_eq_local": true,
+  "firstdiff": null,
+  "live_len": 16231,
+  "local_len": 16231,
+  "block_count": 2,
+  "blocks": [
+   {
+    "index": 0,
+    "chars": 946,
+    "parse_ok": true,
+    "error": null,
+    "context": "https://schema.org",
+    "nodes": [
+     {
+      "@type": "Article",
+      "@id": "https://zevawellness.github.io/zeva/guide-first-gym.html#article",
+      "url": null,
+      "name": null
+     }
+    ],
+    "raw_head": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"Article\",\n  \"@id\": \"https://zevawellness.github.io/zeva/guide-first-gym.html#article\",\n  \"headline\": \"Your first month at the gym, demystified.\",\n  \"d"
+   },
+   {
+    "index": 1,
+    "chars": 553,
+    "parse_ok": true,
+    "error": null,
+    "context": "https://schema.org",
+    "nodes": [
+     {
+      "@type": "BreadcrumbList",
+      "@id": null,
+      "url": null,
+      "name": null
+     }
+    ],
+    "raw_head": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"BreadcrumbList\",\n  \"itemListElement\": [\n    {\n      \"@type\": \"ListItem\",\n      \"position\": 1,\n      \"name\": \"Home\",\n      \"item\": \"https://zevawellnes"
+   }
+  ],
+  "parsed_blocks": [
+   {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "@id": "https://zevawellness.github.io/zeva/guide-first-gym.html#article",
+    "headline": "Your first month at the gym, demystified.",
+    "description": "What to expect in your first month at a women-only gym in Indore — week-by-week plan, how to choose weights, soreness, and how to stay consistent.",
+    "image": "https://zevawellness.github.io/zeva/assets/img/hero.jpg",
+    "inLanguage": "en-IN",
+    "author": {
+     "@id": "https://zevawellness.github.io/zeva/#gym"
+    },
+    "publisher": {
+     "@id": "https://zevawellness.github.io/zeva/#gym"
+    },
+    "datePublished": "2026-12-03",
+    "dateModified": "2026-12-05",
+    "mainEntityOfPage": {
+     "@type": "WebPage",
+     "@id": "https://zevawellness.github.io/zeva/guide-first-gym.html"
+    },
+    "about": {
+     "@id": "https://zevawellness.github.io/zeva/#gym"
+    },
+    "isPartOf": {
+     "@id": "https://zevawellness.github.io/zeva/#website"
+    }
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://zevawellness.github.io/zeva/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Guides",
+      "item": "https://zevawellness.github.io/zeva/guides.html"
+     },
+     {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "First month at the gym",
+      "item": "https://zevawellness.github.io/zeva/guide-first-gym.html"
+     }
+    ]
+   }
+  ],
+  "crumbs_found": true,
+  "crumbs_attrs": "{'class': 'crumbs', 'aria-label': 'Breadcrumb'}",
+  "crumbs": [
+   {
+    "href": "./",
+    "text": "Home"
+   },
+   {
+    "href": null,
+    "text": "/",
+    "span_attrs": {
+     "aria-hidden": "true"
+    }
+   },
+   {
+    "href": "guides.html",
+    "text": "Guides"
+   },
+   {
+    "href": null,
+    "text": "/",
+    "span_attrs": {
+     "aria-hidden": "true"
+    }
+   },
+   {
+    "href": null,
+    "text": "First month at the gym",
+    "span_attrs": {
+     "aria-current": "page"
+    }
+   }
+  ],
+  "details": [],
+  "visible_snippets": {
+   "Mon[^.]{0,120}": [
+    "Month at the Gym for Women | ZEVA Indore Skip to content ZEVA Women's fitness & wellness Home About Programmes Guides Membe",
+    "month at the gym Beginners · 4 min read Your first month at the gym, demystified",
+    "month actually looks like at ZEVA"
+   ],
+   "₹500[^.]{0,160}": [
+    "₹500 trial Home / Guides / First month at the gym Beginners · 4 min read Your first month at the gym, demystified",
+    "₹500 trial Chat on WhatsApp ZEVA Women's fitness & wellness A women-only fitness and wellness studio in Indore — strength, yoga, Zumba and physiotherapy in one safe",
+    "₹500 trial Khatiwala Tank studio Programmes Strength training Yoga & mobility Zumba & dance Physiotherapy Personal training Visit Plot No"
+   ],
+   "500[^.]{0,120}": [
+    "500 trial Home / Guides / First month at the gym Beginners · 4 min read Your first month at the gym, demystified",
+    "500 trial Chat on WhatsApp ZEVA Women's fitness & wellness A women-only fitness and wellness studio in Indore — strength, y",
+    "500 trial Khatiwala Tank studio Programmes Strength training Yoga & mobility Zumba & dance Physiotherapy Personal training "
+   ]
+  },
+  "visible_text_len": 3668
+ },
+ "guide-pcos-training": {
+  "url": "https://zevawellness.github.io/zeva/guide-pcos-training.html",
+  "local_file": "guide-pcos-training.html",
+  "live_eq_local": true,
+  "firstdiff": null,
+  "live_len": 16134,
+  "local_len": 16134,
+  "block_count": 2,
+  "blocks": [
+   {
+    "index": 0,
+    "chars": 967,
+    "parse_ok": true,
+    "error": null,
+    "context": "https://schema.org",
+    "nodes": [
+     {
+      "@type": "Article",
+      "@id": "https://zevawellness.github.io/zeva/guide-pcos-training.html#article",
+      "url": null,
+      "name": null
+     }
+    ],
+    "raw_head": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"Article\",\n  \"@id\": \"https://zevawellness.github.io/zeva/guide-pcos-training.html#article\",\n  \"headline\": \"Strength training with PCOS, without the gue"
+   },
+   {
+    "index": 1,
+    "chars": 562,
+    "parse_ok": true,
+    "error": null,
+    "context": "https://schema.org",
+    "nodes": [
+     {
+      "@type": "BreadcrumbList",
+      "@id": null,
+      "url": null,
+      "name": null
+     }
+    ],
+    "raw_head": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"BreadcrumbList\",\n  \"itemListElement\": [\n    {\n      \"@type\": \"ListItem\",\n      \"position\": 1,\n      \"name\": \"Home\",\n      \"item\": \"https://zevawellnes"
+   }
+  ],
+  "parsed_blocks": [
+   {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "@id": "https://zevawellness.github.io/zeva/guide-pcos-training.html#article",
+    "headline": "Strength training with PCOS, without the guesswork.",
+    "description": "How women with PCOS can train with strength and cardio safely — managing energy, cycles and insulin resistance. Practical guidance from ZEVA, Indore.",
+    "image": "https://zevawellness.github.io/zeva/assets/img/hero.jpg",
+    "inLanguage": "en-IN",
+    "author": {
+     "@id": "https://zevawellness.github.io/zeva/#gym"
+    },
+    "publisher": {
+     "@id": "https://zevawellness.github.io/zeva/#gym"
+    },
+    "datePublished": "2026-12-03",
+    "dateModified": "2026-12-05",
+    "mainEntityOfPage": {
+     "@type": "WebPage",
+     "@id": "https://zevawellness.github.io/zeva/guide-pcos-training.html"
+    },
+    "about": {
+     "@id": "https://zevawellness.github.io/zeva/#gym"
+    },
+    "isPartOf": {
+     "@id": "https://zevawellness.github.io/zeva/#website"
+    }
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://zevawellness.github.io/zeva/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Guides",
+      "item": "https://zevawellness.github.io/zeva/guides.html"
+     },
+     {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Strength training with PCOS",
+      "item": "https://zevawellness.github.io/zeva/guide-pcos-training.html"
+     }
+    ]
+   }
+  ],
+  "crumbs_found": true,
+  "crumbs_attrs": "{'class': 'crumbs', 'aria-label': 'Breadcrumb'}",
+  "crumbs": [
+   {
+    "href": "./",
+    "text": "Home"
+   },
+   {
+    "href": null,
+    "text": "/",
+    "span_attrs": {
+     "aria-hidden": "true"
+    }
+   },
+   {
+    "href": "guides.html",
+    "text": "Guides"
+   },
+   {
+    "href": null,
+    "text": "/",
+    "span_attrs": {
+     "aria-hidden": "true"
+    }
+   },
+   {
+    "href": null,
+    "text": "Strength training with PCOS",
+    "span_attrs": {
+     "aria-current": "page"
+    }
+   }
+  ],
+  "details": [],
+  "visible_snippets": {
+   "₹500[^.]{0,160}": [
+    "₹500 trial Home / Guides / Strength training with PCOS Women's health · 3 min read Strength training with PCOS, without the guesswork",
+    "₹500 trial and we will talk through your goals, your cycle and your energy before you train",
+    "₹500 trial Chat on WhatsApp ZEVA Women's fitness & wellness A women-only fitness and wellness studio in Indore — strength, yoga, Zumba and physiotherapy in one safe",
+    "₹500 trial Khatiwala Tank studio Programmes Strength training Yoga & mobility Zumba & dance Physiotherapy Personal training Visit Plot No"
+   ],
+   "500[^.]{0,120}": [
+    "500 trial Home / Guides / Strength training with PCOS Women's health · 3 min read Strength training with PCOS, without the ",
+    "500 trial and we will talk through your goals, your cycle and your energy before you train",
+    "500 trial Chat on WhatsApp ZEVA Women's fitness & wellness A women-only fitness and wellness studio in Indore — strength, y",
+    "500 trial Khatiwala Tank studio Programmes Strength training Yoga & mobility Zumba & dance Physiotherapy Personal training "
+   ]
+  },
+  "visible_text_len": 3518
+ },
+ "guide-postnatal": {
+  "url": "https://zevawellness.github.io/zeva/guide-postnatal.html",
+  "local_file": "guide-postnatal.html",
+  "live_eq_local": true,
+  "firstdiff": null,
+  "live_len": 15760,
+  "local_len": 15760,
+  "block_count": 2,
+  "blocks": [
+   {
+    "index": 0,
+    "chars": 948,
+    "parse_ok": true,
+    "error": null,
+    "context": "https://schema.org",
+    "nodes": [
+     {
+      "@type": "Article",
+      "@id": "https://zevawellness.github.io/zeva/guide-postnatal.html#article",
+      "url": null,
+      "name": null
+     }
+    ],
+    "raw_head": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"Article\",\n  \"@id\": \"https://zevawellness.github.io/zeva/guide-postnatal.html#article\",\n  \"headline\": \"Coming back after pregnancy, safely.\",\n  \"descri"
+   },
+   {
+    "index": 1,
+    "chars": 560,
+    "parse_ok": true,
+    "error": null,
+    "context": "https://schema.org",
+    "nodes": [
+     {
+      "@type": "BreadcrumbList",
+      "@id": null,
+      "url": null,
+      "name": null
+     }
+    ],
+    "raw_head": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"BreadcrumbList\",\n  \"itemListElement\": [\n    {\n      \"@type\": \"ListItem\",\n      \"position\": 1,\n      \"name\": \"Home\",\n      \"item\": \"https://zevawellnes"
+   }
+  ],
+  "parsed_blocks": [
+   {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "@id": "https://zevawellness.github.io/zeva/guide-postnatal.html#article",
+    "headline": "Coming back after pregnancy, safely.",
+    "description": "When and how to return to exercise after pregnancy — core and pelvic floor checks, physio-led progression, and what to avoid. Guidance from ZEVA, Indore.",
+    "image": "https://zevawellness.github.io/zeva/assets/img/hero.jpg",
+    "inLanguage": "en-IN",
+    "author": {
+     "@id": "https://zevawellness.github.io/zeva/#gym"
+    },
+    "publisher": {
+     "@id": "https://zevawellness.github.io/zeva/#gym"
+    },
+    "datePublished": "2026-12-03",
+    "dateModified": "2026-12-05",
+    "mainEntityOfPage": {
+     "@type": "WebPage",
+     "@id": "https://zevawellness.github.io/zeva/guide-postnatal.html"
+    },
+    "about": {
+     "@id": "https://zevawellness.github.io/zeva/#gym"
+    },
+    "isPartOf": {
+     "@id": "https://zevawellness.github.io/zeva/#website"
+    }
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://zevawellness.github.io/zeva/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Guides",
+      "item": "https://zevawellness.github.io/zeva/guides.html"
+     },
+     {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Post-natal return to training",
+      "item": "https://zevawellness.github.io/zeva/guide-postnatal.html"
+     }
+    ]
+   }
+  ],
+  "crumbs_found": true,
+  "crumbs_attrs": "{'class': 'crumbs', 'aria-label': 'Breadcrumb'}",
+  "crumbs": [
+   {
+    "href": "./",
+    "text": "Home"
+   },
+   {
+    "href": null,
+    "text": "/",
+    "span_attrs": {
+     "aria-hidden": "true"
+    }
+   },
+   {
+    "href": "guides.html",
+    "text": "Guides"
+   },
+   {
+    "href": null,
+    "text": "/",
+    "span_attrs": {
+     "aria-hidden": "true"
+    }
+   },
+   {
+    "href": null,
+    "text": "Post-natal return to training",
+    "span_attrs": {
+     "aria-current": "page"
+    }
+   }
+  ],
+  "details": [],
+  "visible_snippets": {
+   "₹500[^.]{0,160}": [
+    "₹500 trial Home / Guides / Post-natal return to training Post-natal · 3 min read Coming back after pregnancy, safely",
+    "₹500 trial Chat on WhatsApp ZEVA Women's fitness & wellness A women-only fitness and wellness studio in Indore — strength, yoga, Zumba and physiotherapy in one safe",
+    "₹500 trial Khatiwala Tank studio Programmes Strength training Yoga & mobility Zumba & dance Physiotherapy Personal training Visit Plot No"
+   ],
+   "500[^.]{0,120}": [
+    "500 trial Home / Guides / Post-natal return to training Post-natal · 3 min read Coming back after pregnancy, safely",
+    "500 trial Chat on WhatsApp ZEVA Women's fitness & wellness A women-only fitness and wellness studio in Indore — strength, y",
+    "500 trial Khatiwala Tank studio Programmes Strength training Yoga & mobility Zumba & dance Physiotherapy Personal training "
+   ]
+  },
+  "visible_text_len": 3307
+ },
+ "guide-women-only-gym": {
+  "url": "https://zevawellness.github.io/zeva/guide-women-only-gym.html",
+  "local_file": "guide-women-only-gym.html",
+  "live_eq_local": true,
+  "firstdiff": null,
+  "live_len": 15713,
+  "local_len": 15713,
+  "block_count": 2,
+  "blocks": [
+   {
+    "index": 0,
+    "chars": 951,
+    "parse_ok": true,
+    "error": null,
+    "context": "https://schema.org",
+    "nodes": [
+     {
+      "@type": "Article",
+      "@id": "https://zevawellness.github.io/zeva/guide-women-only-gym.html#article",
+      "url": null,
+      "name": null
+     }
+    ],
+    "raw_head": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"Article\",\n  \"@id\": \"https://zevawellness.github.io/zeva/guide-women-only-gym.html#article\",\n  \"headline\": \"Seven things to check before you join.\",\n  "
+   },
+   {
+    "index": 1,
+    "chars": 561,
+    "parse_ok": true,
+    "error": null,
+    "context": "https://schema.org",
+    "nodes": [
+     {
+      "@type": "BreadcrumbList",
+      "@id": null,
+      "url": null,
+      "name": null
+     }
+    ],
+    "raw_head": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"BreadcrumbList\",\n  \"itemListElement\": [\n    {\n      \"@type\": \"ListItem\",\n      \"position\": 1,\n      \"name\": \"Home\",\n      \"item\": \"https://zevawellnes"
+   }
+  ],
+  "parsed_blocks": [
+   {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "@id": "https://zevawellness.github.io/zeva/guide-women-only-gym.html#article",
+    "headline": "Seven things to check before you join.",
+    "description": "A practical checklist for choosing a women-only gym in Indore — coaches, hygiene, batch timing, safety, pricing transparency and trial sessions.",
+    "image": "https://zevawellness.github.io/zeva/assets/img/hero.jpg",
+    "inLanguage": "en-IN",
+    "author": {
+     "@id": "https://zevawellness.github.io/zeva/#gym"
+    },
+    "publisher": {
+     "@id": "https://zevawellness.github.io/zeva/#gym"
+    },
+    "datePublished": "2026-12-03",
+    "dateModified": "2026-12-05",
+    "mainEntityOfPage": {
+     "@type": "WebPage",
+     "@id": "https://zevawellness.github.io/zeva/guide-women-only-gym.html"
+    },
+    "about": {
+     "@id": "https://zevawellness.github.io/zeva/#gym"
+    },
+    "isPartOf": {
+     "@id": "https://zevawellness.github.io/zeva/#website"
+    }
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://zevawellness.github.io/zeva/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Guides",
+      "item": "https://zevawellness.github.io/zeva/guides.html"
+     },
+     {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Choosing a women-only gym",
+      "item": "https://zevawellness.github.io/zeva/guide-women-only-gym.html"
+     }
+    ]
+   }
+  ],
+  "crumbs_found": true,
+  "crumbs_attrs": "{'class': 'crumbs', 'aria-label': 'Breadcrumb'}",
+  "crumbs": [
+   {
+    "href": "./",
+    "text": "Home"
+   },
+   {
+    "href": null,
+    "text": "/",
+    "span_attrs": {
+     "aria-hidden": "true"
+    }
+   },
+   {
+    "href": "guides.html",
+    "text": "Guides"
+   },
+   {
+    "href": null,
+    "text": "/",
+    "span_attrs": {
+     "aria-hidden": "true"
+    }
+   },
+   {
+    "href": null,
+    "text": "Choosing a women-only gym",
+    "span_attrs": {
+     "aria-current": "page"
+    }
+   }
+  ],
+  "details": [],
+  "visible_snippets": {
+   "₹500[^.]{0,160}": [
+    "₹500 trial Home / Guides / Choosing a women-only gym Choosing a studio · 3 min read Seven things to check before you join",
+    "₹500 trial or assessment",
+    "₹500 trial is always available",
+    "₹500 trial Your first step Come see it for yourself",
+    "₹500 trial tells you more than any website can",
+    "₹500 trial Chat on WhatsApp ZEVA Women's fitness & wellness A women-only fitness and wellness studio in Indore — strength, yoga, Zumba and physiotherapy in one safe"
+   ],
+   "500[^.]{0,120}": [
+    "500 trial Home / Guides / Choosing a women-only gym Choosing a studio · 3 min read Seven things to check before you join",
+    "500 trial or assessment",
+    "500 trial is always available",
+    "500 trial Your first step Come see it for yourself",
+    "500 trial tells you more than any website can",
+    "500 trial Chat on WhatsApp ZEVA Women's fitness & wellness A women-only fitness and wellness studio in Indore — strength, y"
+   ]
+  },
+  "visible_text_len": 3209
+ },
+ "about": {
+  "url": "https://zevawellness.github.io/zeva/about.html",
+  "local_file": "about.html",
+  "live_eq_local": false,
+  "firstdiff": {
+   "idx": 0,
+   "live": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <!-- Google tag (gtag.js) -->\n  <script async src=\"ht",
+   "local": "﻿<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <!-- Google tag (gtag.js) -->\n  <script async src=\"h"
+  },
+  "live_len": 16557,
+  "local_len": 16558,
+  "block_count": 1,
+  "blocks": [
+   {
+    "index": 0,
+    "chars": 1345,
+    "parse_ok": true,
+    "error": null,
+    "context": "https://schema.org",
+    "nodes": [
+     {
+      "@type": "AboutPage",
+      "@id": "https://zevawellness.github.io/zeva/about.html#webpage",
+      "url": "https://zevawellness.github.io/zeva/about.html",
+      "name": "About ZEVA — Women-Only Gym in Indore"
+     },
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://zevawellness.github.io/zeva/about.html#breadcrumb",
+      "url": null,
+      "name": null
+     }
+    ],
+    "raw_head": "{\n  \"@context\": \"https://schema.org\",\n  \"@graph\": [\n    {\n      \"@type\": \"AboutPage\",\n      \"@id\": \"https://zevawellness.github.io/zeva/about.html#webpage\",\n      \"url\": \"https://zevawellness.github.i"
+   }
+  ],
+  "parsed_blocks": [
+   {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "AboutPage",
+      "@id": "https://zevawellness.github.io/zeva/about.html#webpage",
+      "url": "https://zevawellness.github.io/zeva/about.html",
+      "name": "About ZEVA — Women-Only Gym in Indore",
+      "description": "ZEVA is a women-only fitness and wellness studio in Khatiwala Tank, Indore. Learn about our approach: safe space, form-first coaching, physio-led recovery and community.",
+      "inLanguage": "en-IN",
+      "isPartOf": {
+       "@id": "https://zevawellness.github.io/zeva/#website"
+      },
+      "about": {
+       "@id": "https://zevawellness.github.io/zeva/#gym"
+      },
+      "publisher": {
+       "@id": "https://zevawellness.github.io/zeva/#gym"
+      },
+      "mainEntity": {
+       "@id": "https://zevawellness.github.io/zeva/#gym"
+      }
+     },
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://zevawellness.github.io/zeva/about.html#breadcrumb",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://zevawellness.github.io/zeva/"
+       },
+       {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "About",
+        "item": "https://zevawellness.github.io/zeva/about.html"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "crumbs_found": true,
+  "crumbs_attrs": "{'class': 'crumbs', 'aria-label': 'Breadcrumb'}",
+  "crumbs": [
+   {
+    "href": "./",
+    "text": "Home"
+   },
+   {
+    "href": null,
+    "text": "/",
+    "span_attrs": {
+     "aria-hidden": "true"
+    }
+   },
+   {
+    "href": null,
+    "text": "About",
+    "span_attrs": {
+     "aria-current": "page"
+    }
+   }
+  ],
+  "details": [],
+  "visible_snippets": {
+   "Mon[^.]{0,120}": [
+    "month — because that's what actually lasts"
+   ],
+   "₹500[^.]{0,160}": [
+    "₹500 trial Home / About About the studio A room built for women to take up space",
+    "₹500 trial Call the studio ZEVA Women's fitness & wellness A women-only fitness and wellness studio in Indore — strength, yoga, Zumba and physiotherapy in one safe,",
+    "₹500 trial Khatiwala Tank studio Programmes Strength training Yoga & mobility Zumba & dance Physiotherapy Personal training Visit Plot No"
+   ],
+   "500[^.]{0,120}": [
+    "500 trial Home / About About the studio A room built for women to take up space",
+    "500 trial Call the studio ZEVA Women's fitness & wellness A women-only fitness and wellness studio in Indore — strength, yo",
+    "500 trial Khatiwala Tank studio Programmes Strength training Yoga & mobility Zumba & dance Physiotherapy Personal training "
+   ]
+  },
+  "visible_text_len": 3215
+ },
+ "privacy": {
+  "url": "https://zevawellness.github.io/zeva/privacy.html",
+  "local_file": "privacy.html",
+  "live_eq_local": false,
+  "firstdiff": {
+   "idx": 0,
+   "live": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <!-- Google tag (gtag.js) -->\n  <script async src=\"ht",
+   "local": "﻿<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <!-- Google tag (gtag.js) -->\n  <script async src=\"h"
+  },
+  "live_len": 14589,
+  "local_len": 14590,
+  "block_count": 1,
+  "blocks": [
+   {
+    "index": 0,
+    "chars": 1214,
+    "parse_ok": true,
+    "error": null,
+    "context": "https://schema.org",
+    "nodes": [
+     {
+      "@type": "WebPage",
+      "@id": "https://zevawellness.github.io/zeva/privacy.html#webpage",
+      "url": "https://zevawellness.github.io/zeva/privacy.html",
+      "name": "Privacy Policy — ZEVA Women's Fitness & Wellness Studio, Indore"
+     },
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://zevawellness.github.io/zeva/privacy.html#breadcrumb",
+      "url": null,
+      "name": null
+     }
+    ],
+    "raw_head": "{\n  \"@context\": \"https://schema.org\",\n  \"@graph\": [\n    {\n      \"@type\": \"WebPage\",\n      \"@id\": \"https://zevawellness.github.io/zeva/privacy.html#webpage\",\n      \"url\": \"https://zevawellness.github.i"
+   }
+  ],
+  "parsed_blocks": [
+   {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "WebPage",
+      "@id": "https://zevawellness.github.io/zeva/privacy.html#webpage",
+      "url": "https://zevawellness.github.io/zeva/privacy.html",
+      "name": "Privacy Policy — ZEVA Women's Fitness & Wellness Studio, Indore",
+      "description": "How ZEVA Women's Fitness & Wellness Studio, Khatiwala Tank, Indore collects, uses and protects the information you share when you call, message or submit an enquiry form.",
+      "inLanguage": "en-IN",
+      "isPartOf": {
+       "@id": "https://zevawellness.github.io/zeva/#website"
+      },
+      "publisher": {
+       "@id": "https://zevawellness.github.io/zeva/#gym"
+      }
+     },
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://zevawellness.github.io/zeva/privacy.html#breadcrumb",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://zevawellness.github.io/zeva/"
+       },
+       {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Privacy policy",
+        "item": "https://zevawellness.github.io/zeva/privacy.html"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "crumbs_found": true,
+  "crumbs_attrs": "{'class': 'crumbs', 'aria-label': 'Breadcrumb'}",
+  "crumbs": [
+   {
+    "href": "./",
+    "text": "Home"
+   },
+   {
+    "href": null,
+    "text": "/",
+    "span_attrs": {
+     "aria-hidden": "true"
+    }
+   },
+   {
+    "href": null,
+    "text": "Privacy policy",
+    "span_attrs": {
+     "aria-current": "page"
+    }
+   }
+  ],
+  "details": [],
+  "visible_snippets": {
+   "Mon[^.]{0,120}": [
+    "months so that we can follow up if you ask us to"
+   ],
+   "₹500[^.]{0,160}": [
+    "₹500 trial Home / Privacy policy Legal Privacy policy Last updated: 6 November 2026 ZEVA Women's Fitness & Wellness Studio (\"ZEVA\", \"we\", \"us\") runs a women-only fi"
+   ],
+   "500[^.]{0,120}": [
+    "500 trial Home / Privacy policy Legal Privacy policy Last updated: 6 November 2026 ZEVA Women's Fitness & Wellness Studio ("
+   ]
+  },
+  "visible_text_len": 4950
+ },
+ "terms": {
+  "url": "https://zevawellness.github.io/zeva/terms.html",
+  "local_file": "terms.html",
+  "live_eq_local": true,
+  "firstdiff": null,
+  "live_len": 12458,
+  "local_len": 12458,
+  "block_count": 1,
+  "blocks": [
+   {
+    "index": 0,
+    "chars": 1226,
+    "parse_ok": true,
+    "error": null,
+    "context": "https://schema.org",
+    "nodes": [
+     {
+      "@type": "WebPage",
+      "@id": "https://zevawellness.github.io/zeva/terms.html#webpage",
+      "url": "https://zevawellness.github.io/zeva/terms.html",
+      "name": "Terms & Conditions — ZEVA Women's Fitness & Wellness Studio, Indore"
+     },
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://zevawellness.github.io/zeva/terms.html#breadcrumb",
+      "url": null,
+      "name": null
+     }
+    ],
+    "raw_head": "{\n  \"@context\": \"https://schema.org\",\n  \"@graph\": [\n    {\n      \"@type\": \"WebPage\",\n      \"@id\": \"https://zevawellness.github.io/zeva/terms.html#webpage\",\n      \"url\": \"https://zevawellness.github.io/"
+   }
+  ],
+  "parsed_blocks": [
+   {
+    "@context": "https://schema.org",
+    "@graph": [
+     {
+      "@type": "WebPage",
+      "@id": "https://zevawellness.github.io/zeva/terms.html#webpage",
+      "url": "https://zevawellness.github.io/zeva/terms.html",
+      "name": "Terms & Conditions — ZEVA Women's Fitness & Wellness Studio, Indore",
+      "description": "Terms and conditions for ZEVA Women's Fitness & Wellness Studio, Indore. The services we provide, fees and pricing, and our no-refund, no-cancellation, no-freeze, no-transfer policy.",
+      "inLanguage": "en-IN",
+      "isPartOf": {
+       "@id": "https://zevawellness.github.io/zeva/#website"
+      },
+      "publisher": {
+       "@id": "https://zevawellness.github.io/zeva/#gym"
+      }
+     },
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://zevawellness.github.io/zeva/terms.html#breadcrumb",
+      "itemListElement": [
+       {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://zevawellness.github.io/zeva/"
+       },
+       {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Terms & conditions",
+        "item": "https://zevawellness.github.io/zeva/terms.html"
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "crumbs_found": true,
+  "crumbs_attrs": "{'class': 'crumbs', 'aria-label': 'Breadcrumb'}",
+  "crumbs": [
+   {
+    "href": "./",
+    "text": "Home"
+   },
+   {
+    "href": null,
+    "text": "/",
+    "span_attrs": {
+     "aria-hidden": "true"
+    }
+   },
+   {
+    "href": null,
+    "text": "Terms & conditions",
+    "span_attrs": {
+     "aria-current": "page"
+    }
+   }
+  ],
+  "details": [],
+  "visible_snippets": {
+   "Mon[^.]{0,120}": [
+    "month, and prices may change with the programme, season or demand"
+   ],
+   "₹500[^.]{0,160}": [
+    "₹500 trial Home / Terms & conditions Legal Terms & conditions Last updated: 1 December 2026 ZEVA Women's Fitness & Wellness Studio (\"ZEVA\", \"we\", \"us\") runs a women",
+    "₹500 trial session, and any membership or coaching services we provide",
+    "₹500 trial session Our advertised ₹500 trial is one session plus a movement assessment"
+   ],
+   "500[^.]{0,120}": [
+    "500 trial Home / Terms & conditions Legal Terms & conditions Last updated: 1 December 2026 ZEVA Women's Fitness & Wellness ",
+    "500 trial session, and any membership or coaching services we provide",
+    "500 trial session Our advertised ₹500 trial is one session plus a movement assessment"
+   ]
+  },
+  "visible_text_len": 3750
+ },
+ "free-trial": {
+  "url": "https://zevawellness.github.io/zeva/free-trial.html",
+  "local_file": "free-trial.html",
+  "live_eq_local": false,
+  "firstdiff": {
+   "idx": 5152,
+   "live": "al.html#faq\",\n  \"mainEntity\": [\n    {\n      \"@type\": \"Question\",\n      \"name\": \"Is the trial really free?\",\n      \"acceptedAnswer\": {\n        \"@type\": \"Answer\",\n        \"text\": \"Yes. Your first sessio",
+   "local": "al.html#faq\",\n  \"mainEntity\": [\n    {\n      \"@type\": \"Question\",\n      \"name\": \"How much is the trial, and how does the ₹500 adjustment work?\",\n      \"acceptedAnswer\": {\n        \"@type\": \"Answer\",\n   "
+  },
+  "live_len": 20881,
+  "local_len": 20926,
+  "block_count": 3,
+  "blocks": [
+   {
+    "index": 0,
+    "chars": 635,
+    "parse_ok": true,
+    "error": null,
+    "context": "https://schema.org",
+    "nodes": [
+     {
+      "@type": "WebPage",
+      "@id": "https://zevawellness.github.io/zeva/free-trial.html#webpage",
+      "url": "https://zevawellness.github.io/zeva/free-trial.html",
+      "name": "Book a ₹500 Trial — Women-Only Gym in Indore | ZEVA"
+     }
+    ],
+    "raw_head": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"WebPage\",\n  \"@id\": \"https://zevawellness.github.io/zeva/free-trial.html#webpage\",\n  \"url\": \"https://zevawellness.github.io/zeva/free-trial.html\",\n  \"n"
+   },
+   {
+    "index": 1,
+    "chars": 462,
+    "parse_ok": true,
+    "error": null,
+    "context": "https://schema.org",
+    "nodes": [
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://zevawellness.github.io/zeva/free-trial.html#breadcrumb",
+      "url": null,
+      "name": null
+     }
+    ],
+    "raw_head": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"BreadcrumbList\",\n  \"@id\": \"https://zevawellness.github.io/zeva/free-trial.html#breadcrumb\",\n  \"itemListElement\": [\n    {\n      \"@type\": \"ListItem\",\n  "
+   },
+   {
+    "index": 2,
+    "chars": 1846,
+    "parse_ok": true,
+    "error": null,
+    "context": "https://schema.org",
+    "nodes": [
+     {
+      "@type": "FAQPage",
+      "@id": "https://zevawellness.github.io/zeva/free-trial.html#faq",
+      "url": null,
+      "name": null
+     }
+    ],
+    "raw_head": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"FAQPage\",\n  \"@id\": \"https://zevawellness.github.io/zeva/free-trial.html#faq\",\n  \"mainEntity\": [\n    {\n      \"@type\": \"Question\",\n      \"name\": \"Is the"
+   }
+  ],
+  "parsed_blocks": [
+   {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": "https://zevawellness.github.io/zeva/free-trial.html#webpage",
+    "url": "https://zevawellness.github.io/zeva/free-trial.html",
+    "name": "Book a ₹500 Trial — Women-Only Gym in Indore | ZEVA",
+    "description": "Book your ₹500 trial at ZEVA women-only gym, Khatiwala Tank Indore. Pick a date and slot on WhatsApp.",
+    "inLanguage": "en-IN",
+    "isPartOf": {
+     "@id": "https://zevawellness.github.io/zeva/#website"
+    },
+    "about": {
+     "@id": "https://zevawellness.github.io/zeva/#gym"
+    },
+    "publisher": {
+     "@id": "https://zevawellness.github.io/zeva/#gym"
+    }
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "@id": "https://zevawellness.github.io/zeva/free-trial.html#breadcrumb",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://zevawellness.github.io/zeva/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "₹500 trial",
+      "item": "https://zevawellness.github.io/zeva/free-trial.html"
+     }
+    ]
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "@id": "https://zevawellness.github.io/zeva/free-trial.html#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "Is the trial really free?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Yes. Your first session is a ₹500 trial (adjusted against your membership if you join) and includes a short movement assessment plus a coached workout. There is no commitment to join afterwards."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Do I need to book, or can I just walk in?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Please book ahead on WhatsApp or by phone so a coach is free to show you around and run your trial. Walk-ins are welcome but may have to wait."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "What should I bring to my trial?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Comfortable workout clothes, sports shoes and a water bottle. Mats and equipment are provided. Arrive a few minutes early so we can show you around."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "What happens during the ₹500 trial?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "A coach will talk through your goals and any injuries, then take you through a light coached session scaled to your level. You will leave knowing exactly what joining would involve."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "What if I want to join after the trial?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Memberships run in 1, 3, 6 and 12-month terms, and longer terms cost less per month. Message us on WhatsApp for current details and we will help you pick the right term."
+      }
+     }
+    ]
+   }
+  ],
+  "crumbs_found": true,
+  "crumbs_attrs": "{'class': 'crumbs', 'aria-label': 'Breadcrumb'}",
+  "crumbs": [
+   {
+    "href": "./",
+    "text": "Home"
+   },
+   {
+    "href": null,
+    "text": "/",
+    "span_attrs": {
+     "aria-hidden": "true"
+    }
+   },
+   {
+    "href": null,
+    "text": "₹500 trial",
+    "span_attrs": {
+     "aria-current": "page"
+    }
+   }
+  ],
+  "details": [
+   {
+    "q": "Is the trial really free?",
+    "a": "Yes. Your first session is a ₹500 trial (adjusted against your membership if you join) and includes a short movement assessment plus a coached workout. There is no commitment to join afterwards."
+   },
+   {
+    "q": "Do I need to book, or can I just walk in?",
+    "a": "Please book ahead on WhatsApp or by phone so a coach is free to show you around and run your trial. Walk-ins are welcome but may have to wait."
+   },
+   {
+    "q": "What should I bring to my trial?",
+    "a": "Comfortable workout clothes, sports shoes and a water bottle. Mats and equipment are provided. Arrive a few minutes early so we can show you around."
+   },
+   {
+    "q": "What happens during the ₹500 trial?",
+    "a": "A coach will talk through your goals and any injuries, then take you through a light coached session scaled to your level. You will leave knowing exactly what joining would involve."
+   },
+   {
+    "q": "What if I want to join after the trial?",
+    "a": "Memberships run in 1, 3, 6 and 12-month terms, and longer terms cost less per month. Message us on WhatsApp for current details and we will help you pick the right term."
+   }
+  ],
+  "visible_snippets": {
+   "Sunday[^.]{0,120}": [
+    "Sunday closed"
+   ],
+   "Mon[^.]{0,120}": [
+    "mons How it works Three steps to your first workout 1",
+    "Monday–Saturday; Sunday closed",
+    "month terms, and longer terms cost less per month"
+   ],
+   "Monday[^.]{0,120}": [
+    "Monday–Saturday; Sunday closed"
+   ],
+   "₹500[^.]{0,160}": [
+    "₹500 Trial — Women-Only Gym in Indore | ZEVA Skip to content ZEVA Women's fitness & wellness Home About Programmes Guides Membership Contact +91 99818 45253 Book a ",
+    "₹500 trial Home / ₹500 trial ₹500 trial · No commitment Your first session is a ₹500 trial, adjusted against your membership if you join",
+    "₹500 trial Takes 30 seconds",
+    "₹500 trial session Strength training Yoga & mobility Zumba & dance fitness Physiotherapy Personal training Weight loss & transformation Not sure yet — help me choos",
+    "₹500 trial on WhatsApp By sending, you’ll be messaging ZEVA on WhatsApp",
+    "₹500 trial questions, answered Is the trial really free? Yes"
+   ],
+   "500[^.]{0,120}": [
+    "500 Trial — Women-Only Gym in Indore | ZEVA Skip to content ZEVA Women's fitness & wellness Home About Programmes Guides Me",
+    "500 trial Home / ₹500 trial ₹500 trial · No commitment Your first session is a ₹500 trial, adjusted against your membership",
+    "500 trial Takes 30 seconds",
+    "500 trial session Strength training Yoga & mobility Zumba & dance fitness Physiotherapy Personal training Weight loss & tra",
+    "500 trial on WhatsApp By sending, you’ll be messaging ZEVA on WhatsApp",
+    "500 trial questions, answered Is the trial really free? Yes"
+   ]
+  },
+  "visible_text_len": 3535
+ },
+ "khatiwala-tank": {
+  "url": "https://zevawellness.github.io/zeva/khatiwala-tank.html",
+  "local_file": "khatiwala-tank.html",
+  "live_eq_local": false,
+  "firstdiff": {
+   "idx": 10183,
+   "live": "an><span>6:00 am – 9:00 pm</span></li>\n            <li><span>Sunday</span><span>7:00 am – 12:00 pm</span></li>\n          </ul>\n          <p><strong>Parking:</strong> street parking is available on the",
+   "local": "an><span>6:00 am – 9:00 pm</span></li>\n            <li><span>Sunday</span><span>Closed</span></li>\n          </ul>\n          <p><strong>Parking:</strong> street parking is available on the lane by the"
+  },
+  "live_len": 19937,
+  "local_len": 19925,
+  "block_count": 3,
+  "blocks": [
+   {
+    "index": 0,
+    "chars": 654,
+    "parse_ok": true,
+    "error": null,
+    "context": "https://schema.org",
+    "nodes": [
+     {
+      "@type": "WebPage",
+      "@id": "https://zevawellness.github.io/zeva/khatiwala-tank.html#webpage",
+      "url": "https://zevawellness.github.io/zeva/khatiwala-tank.html",
+      "name": "Women-Only Gym in Khatiwala Tank — ZEVA, Scheme No. 44 Indore"
+     }
+    ],
+    "raw_head": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"WebPage\",\n  \"@id\": \"https://zevawellness.github.io/zeva/khatiwala-tank.html#webpage\",\n  \"url\": \"https://zevawellness.github.io/zeva/khatiwala-tank.htm"
+   },
+   {
+    "index": 1,
+    "chars": 474,
+    "parse_ok": true,
+    "error": null,
+    "context": "https://schema.org",
+    "nodes": [
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://zevawellness.github.io/zeva/khatiwala-tank.html#breadcrumb",
+      "url": null,
+      "name": null
+     }
+    ],
+    "raw_head": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"BreadcrumbList\",\n  \"@id\": \"https://zevawellness.github.io/zeva/khatiwala-tank.html#breadcrumb\",\n  \"itemListElement\": [\n    {\n      \"@type\": \"ListItem\""
+   },
+   {
+    "index": 2,
+    "chars": 1736,
+    "parse_ok": true,
+    "error": null,
+    "context": "https://schema.org",
+    "nodes": [
+     {
+      "@type": "FAQPage",
+      "@id": "https://zevawellness.github.io/zeva/khatiwala-tank.html#faq",
+      "url": null,
+      "name": null
+     }
+    ],
+    "raw_head": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"FAQPage\",\n  \"@id\": \"https://zevawellness.github.io/zeva/khatiwala-tank.html#faq\",\n  \"mainEntity\": [\n    {\n      \"@type\": \"Question\",\n      \"name\": \"Wh"
+   }
+  ],
+  "parsed_blocks": [
+   {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": "https://zevawellness.github.io/zeva/khatiwala-tank.html#webpage",
+    "url": "https://zevawellness.github.io/zeva/khatiwala-tank.html",
+    "name": "Women-Only Gym in Khatiwala Tank — ZEVA, Scheme No. 44 Indore",
+    "description": "ZEVA women-only gym in Khatiwala Tank, Scheme No. 44, Indore. Above Zepto, ₹500 trial, street parking.",
+    "inLanguage": "en-IN",
+    "isPartOf": {
+     "@id": "https://zevawellness.github.io/zeva/#website"
+    },
+    "about": {
+     "@id": "https://zevawellness.github.io/zeva/#gym"
+    },
+    "publisher": {
+     "@id": "https://zevawellness.github.io/zeva/#gym"
+    }
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "@id": "https://zevawellness.github.io/zeva/khatiwala-tank.html#breadcrumb",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://zevawellness.github.io/zeva/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Khatiwala Tank",
+      "item": "https://zevawellness.github.io/zeva/khatiwala-tank.html"
+     }
+    ]
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "@id": "https://zevawellness.github.io/zeva/khatiwala-tank.html#faq",
+    "mainEntity": [
+     {
+      "@type": "Question",
+      "name": "Where exactly is ZEVA in Khatiwala Tank?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Plot No. 796, Khatiwala Tank, Scheme No. 44, Indore 452014 — on the first floor above the Zepto store. Look for the ZEVA signage on the building."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Is there parking near the studio?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Yes, street parking is available on the lane by the studio. If you’re arriving by two-wheeler or auto, the lane is easy to reach from Khatiwala Tank main road."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "How far is ZEVA from MG Road?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "About five minutes by road. ZEVA also serves Nipania, Tilak Nagar, Bhanwarkua and East Indore, with Vijay Nagar and Palasia around 10–12 minutes away."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "What are the studio hours?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Monday to Saturday 6:00 am – 9:00 pm. Sunday closed. Morning and evening batches run through the week."
+      }
+     },
+     {
+      "@type": "Question",
+      "name": "Can I try before I join?",
+      "acceptedAnswer": {
+       "@type": "Answer",
+       "text": "Yes. Your first session is a ₹500 trial (adjusted against your membership if you join) and includes a short assessment plus a coached workout. Book on WhatsApp or call +91 99818 45253."
+      }
+     }
+    ]
+   }
+  ],
+  "crumbs_found": true,
+  "crumbs_attrs": "{'class': 'crumbs', 'aria-label': 'Breadcrumb'}",
+  "crumbs": [
+   {
+    "href": "./",
+    "text": "Home"
+   },
+   {
+    "href": null,
+    "text": "/",
+    "span_attrs": {
+     "aria-hidden": "true"
+    }
+   },
+   {
+    "href": null,
+    "text": "Khatiwala Tank",
+    "span_attrs": {
+     "aria-current": "page"
+    }
+   }
+  ],
+  "details": [
+   {
+    "q": "Where exactly is ZEVA in Khatiwala Tank?",
+    "a": "Plot No. 796, Khatiwala Tank, Scheme No. 44, Indore 452014 — on the first floor above the Zepto store. Look for the ZEVA signage on the building."
+   },
+   {
+    "q": "Is there parking near the studio?",
+    "a": "Yes, street parking is available on the lane by the studio. If you’re arriving by two-wheeler or auto, the lane is easy to reach from Khatiwala Tank main road."
+   },
+   {
+    "q": "How far is ZEVA from MG Road?",
+    "a": "About five minutes by road. ZEVA also serves Nipania, Tilak Nagar, Bhanwarkua and East Indore, with Vijay Nagar and Palasia around 10–12 minutes away."
+   },
+   {
+    "q": "What are the studio hours?",
+    "a": "Monday to Saturday 6:00 am – 9:00 pm. Sunday closed. Morning and evening batches run through the week."
+   },
+   {
+    "q": "Can I try before I join?",
+    "a": "Yes. Your first session is a ₹500 trial (adjusted against your membership if you join) and includes a short assessment plus a coached workout. Book on WhatsApp or call +91 99818 45253."
+   }
+  ],
+  "visible_snippets": {
+   "Sunday[^.]{0,120}": [
+    "Sunday 7:00 am – 12:00 pm Parking: street parking is available on the lane by the studio",
+    "Sunday mornings, plus one-to-one slots",
+    "Sunday closed"
+   ],
+   "Mon[^.]{0,120}": [
+    "Monday – Saturday 6:00 am – 9:00 pm Sunday 7:00 am – 12:00 pm Parking: street parking is available on the lane by the studi",
+    "mons Training here Everything under one women-only roof One floor, every coach a woman",
+    "Monday–Saturday, Sunday mornings, plus one-to-one slots",
+    "Monday to Saturday 6:00 am – 9:00 pm"
+   ],
+   "Monday[^.]{0,120}": [
+    "Monday – Saturday 6:00 am – 9:00 pm Sunday 7:00 am – 12:00 pm Parking: street parking is available on the lane by the studio",
+    "Monday–Saturday, Sunday mornings, plus one-to-one slots",
+    "Monday to Saturday 6:00 am – 9:00 pm"
+   ],
+   "₹500[^.]{0,160}": [
+    "₹500 trial Home / Khatiwala Tank Khatiwala Tank · Scheme No",
+    "₹500 trial Get directions Find us Above Zepto, on Tank main road side ZEVA Women's Fitness & Wellness Studio Plot No",
+    "₹500 trial (adjusted against your membership if you join) and includes a short assessment plus a coached workout",
+    "₹500 trial slot on WhatsApp and a coach will be free to show you around",
+    "₹500 trial Khatiwala Tank studio Programmes Strength training Yoga & mobility Zumba & dance Physiotherapy Personal training Visit Plot No"
+   ],
+   "500[^.]{0,120}": [
+    "500 trial Home / Khatiwala Tank Khatiwala Tank · Scheme No",
+    "500 trial Get directions Find us Above Zepto, on Tank main road side ZEVA Women's Fitness & Wellness Studio Plot No",
+    "500 trial (adjusted against your membership if you join) and includes a short assessment plus a coached workout",
+    "500 trial slot on WhatsApp and a coach will be free to show you around",
+    "500 trial Khatiwala Tank studio Programmes Strength training Yoga & mobility Zumba & dance Physiotherapy Personal training "
+   ]
+  },
+  "visible_text_len": 3491
+ },
+ "pcos-programme": {
+  "url": "https://zevawellness.github.io/zeva/pcos-programme.html",
+  "local_file": "pcos-programme.html",
+  "live_eq_local": false,
+  "firstdiff": {
+   "idx": 11538,
+   "live": "ify-content: center;\">Your first step</p>\n          <h2>Talk it through first — free.</h2>\n          <p>Book a ₹500 trial and a coach will map the approach to your situation before you commit to anyth",
+   "local": "ify-content: center;\">Your first step</p>\n          <h2>Talk it through first — ₹500 trial, adjusted on joining.</h2>\n          <p>Book a ₹500 trial and a coach will map the approach to your situation"
+  },
+  "live_len": 15702,
+  "local_len": 15729,
+  "block_count": 2,
+  "blocks": [
+   {
+    "index": 0,
+    "chars": 628,
+    "parse_ok": true,
+    "error": null,
+    "context": "https://schema.org",
+    "nodes": [
+     {
+      "@type": "WebPage",
+      "@id": "https://zevawellness.github.io/zeva/pcos-programme.html#webpage",
+      "url": "https://zevawellness.github.io/zeva/pcos-programme.html",
+      "name": "PCOS-Friendly Training in Indore — ZEVA Women’s Gym"
+     }
+    ],
+    "raw_head": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"WebPage\",\n  \"@id\": \"https://zevawellness.github.io/zeva/pcos-programme.html#webpage\",\n  \"url\": \"https://zevawellness.github.io/zeva/pcos-programme.htm"
+   },
+   {
+    "index": 1,
+    "chars": 637,
+    "parse_ok": true,
+    "error": null,
+    "context": "https://schema.org",
+    "nodes": [
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://zevawellness.github.io/zeva/pcos-programme.html#breadcrumb",
+      "url": null,
+      "name": null
+     }
+    ],
+    "raw_head": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"BreadcrumbList\",\n  \"@id\": \"https://zevawellness.github.io/zeva/pcos-programme.html#breadcrumb\",\n  \"itemListElement\": [\n    {\n      \"@type\": \"ListItem\""
+   }
+  ],
+  "parsed_blocks": [
+   {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": "https://zevawellness.github.io/zeva/pcos-programme.html#webpage",
+    "url": "https://zevawellness.github.io/zeva/pcos-programme.html",
+    "name": "PCOS-Friendly Training in Indore — ZEVA Women’s Gym",
+    "description": "Physio-supported strength training for women with PCOS at ZEVA, Khatiwala Tank Indore.",
+    "inLanguage": "en-IN",
+    "isPartOf": {
+     "@id": "https://zevawellness.github.io/zeva/#website"
+    },
+    "about": {
+     "@id": "https://zevawellness.github.io/zeva/#gym"
+    },
+    "publisher": {
+     "@id": "https://zevawellness.github.io/zeva/#gym"
+    }
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "@id": "https://zevawellness.github.io/zeva/pcos-programme.html#breadcrumb",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://zevawellness.github.io/zeva/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Programmes",
+      "item": "https://zevawellness.github.io/zeva/services.html"
+     },
+     {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "PCOS-friendly training",
+      "item": "https://zevawellness.github.io/zeva/pcos-programme.html"
+     }
+    ]
+   }
+  ],
+  "crumbs_found": true,
+  "crumbs_attrs": "{'class': 'crumbs', 'aria-label': 'Breadcrumb'}",
+  "crumbs": [
+   {
+    "href": "./",
+    "text": "Home"
+   },
+   {
+    "href": null,
+    "text": "/",
+    "span_attrs": {
+     "aria-hidden": "true"
+    }
+   },
+   {
+    "href": "services.html",
+    "text": "Programmes"
+   },
+   {
+    "href": null,
+    "text": "/",
+    "span_attrs": {
+     "aria-hidden": "true"
+    }
+   },
+   {
+    "href": null,
+    "text": "PCOS-friendly training",
+    "span_attrs": {
+     "aria-current": "page"
+    }
+   }
+  ],
+  "details": [],
+  "visible_snippets": {
+   "Mon[^.]{0,120}": [
+    "month What to expect Weeks 1–2: learn the movements Form-first coaching in small women-only batches"
+   ],
+   "₹500[^.]{0,160}": [
+    "₹500 trial Home / Programmes / PCOS-friendly training PCOS-friendly training · Indore Training that works with your PCOS, not against it",
+    "₹500 trial begins with a conversation and movement assessment: symptoms, energy patterns, injuries, medicines and goals — before any workout is prescribed",
+    "₹500 trial and a coach will map the approach to your situation before you commit to anything",
+    "₹500 trial Khatiwala Tank studio Programmes Strength training Yoga & mobility Zumba & dance Physiotherapy Personal training Visit Plot No"
+   ],
+   "500[^.]{0,120}": [
+    "500 trial Home / Programmes / PCOS-friendly training PCOS-friendly training · Indore Training that works with your PCOS, no",
+    "500 trial begins with a conversation and movement assessment: symptoms, energy patterns, injuries, medicines and goals — be",
+    "500 trial and a coach will map the approach to your situation before you commit to anything",
+    "500 trial Khatiwala Tank studio Programmes Strength training Yoga & mobility Zumba & dance Physiotherapy Personal training "
+   ]
+  },
+  "visible_text_len": 2656
+ },
+ "post-natal-programme": {
+  "url": "https://zevawellness.github.io/zeva/post-natal-programme.html",
+  "local_file": "post-natal-programme.html",
+  "live_eq_local": true,
+  "firstdiff": null,
+  "live_len": 15628,
+  "local_len": 15628,
+  "block_count": 2,
+  "blocks": [
+   {
+    "index": 0,
+    "chars": 646,
+    "parse_ok": true,
+    "error": null,
+    "context": "https://schema.org",
+    "nodes": [
+     {
+      "@type": "WebPage",
+      "@id": "https://zevawellness.github.io/zeva/post-natal-programme.html#webpage",
+      "url": "https://zevawellness.github.io/zeva/post-natal-programme.html",
+      "name": "Post-Natal Fitness & Physio in Indore — ZEVA Women’s Gym"
+     }
+    ],
+    "raw_head": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"WebPage\",\n  \"@id\": \"https://zevawellness.github.io/zeva/post-natal-programme.html#webpage\",\n  \"url\": \"https://zevawellness.github.io/zeva/post-natal-p"
+   },
+   {
+    "index": 1,
+    "chars": 647,
+    "parse_ok": true,
+    "error": null,
+    "context": "https://schema.org",
+    "nodes": [
+     {
+      "@type": "BreadcrumbList",
+      "@id": "https://zevawellness.github.io/zeva/post-natal-programme.html#breadcrumb",
+      "url": null,
+      "name": null
+     }
+    ],
+    "raw_head": "{\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"BreadcrumbList\",\n  \"@id\": \"https://zevawellness.github.io/zeva/post-natal-programme.html#breadcrumb\",\n  \"itemListElement\": [\n    {\n      \"@type\": \"Lis"
+   }
+  ],
+  "parsed_blocks": [
+   {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "@id": "https://zevawellness.github.io/zeva/post-natal-programme.html#webpage",
+    "url": "https://zevawellness.github.io/zeva/post-natal-programme.html",
+    "name": "Post-Natal Fitness & Physio in Indore — ZEVA Women’s Gym",
+    "description": "Physio-led post-natal return to training at ZEVA women-only gym, Khatiwala Tank Indore.",
+    "inLanguage": "en-IN",
+    "isPartOf": {
+     "@id": "https://zevawellness.github.io/zeva/#website"
+    },
+    "about": {
+     "@id": "https://zevawellness.github.io/zeva/#gym"
+    },
+    "publisher": {
+     "@id": "https://zevawellness.github.io/zeva/#gym"
+    }
+   },
+   {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "@id": "https://zevawellness.github.io/zeva/post-natal-programme.html#breadcrumb",
+    "itemListElement": [
+     {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://zevawellness.github.io/zeva/"
+     },
+     {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Programmes",
+      "item": "https://zevawellness.github.io/zeva/services.html"
+     },
+     {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Post-natal programme",
+      "item": "https://zevawellness.github.io/zeva/post-natal-programme.html"
+     }
+    ]
+   }
+  ],
+  "crumbs_found": true,
+  "crumbs_attrs": "{'class': 'crumbs', 'aria-label': 'Breadcrumb'}",
+  "crumbs": [
+   {
+    "href": "./",
+    "text": "Home"
+   },
+   {
+    "href": null,
+    "text": "/",
+    "span_attrs": {
+     "aria-hidden": "true"
+    }
+   },
+   {
+    "href": "services.html",
+    "text": "Programmes"
+   },
+   {
+    "href": null,
+    "text": "/",
+    "span_attrs": {
+     "aria-hidden": "true"
+    }
+   },
+   {
+    "href": null,
+    "text": "Post-natal programme",
+    "span_attrs": {
+     "aria-current": "page"
+    }
+   }
+  ],
+  "details": [],
+  "visible_snippets": {
+   "Mon[^.]{0,120}": [
+    "mons Educational information, not medical advice"
+   ],
+   "₹500[^.]{0,160}": [
+    "₹500 trial Home / Programmes / Post-natal programme Post-natal programme · Indore Return to training at your pace, physio-guided",
+    "₹500 trial Meet a coach, see the women-only floor and talk through where you are now",
+    "₹500 trial → Read first Our guide covers returning to exercise after pregnancy: clearance, early weeks, core and pelvic floor, and red flags to check with your doct",
+    "₹500 trial Khatiwala Tank studio Programmes Strength training Yoga & mobility Zumba & dance Physiotherapy Personal training Visit Plot No"
+   ],
+   "500[^.]{0,120}": [
+    "500 trial Home / Programmes / Post-natal programme Post-natal programme · Indore Return to training at your pace, physio-gu",
+    "500 trial Meet a coach, see the women-only floor and talk through where you are now",
+    "500 trial → Read first Our guide covers returning to exercise after pregnancy: clearance, early weeks, core and pelvic floo",
+    "500 trial Khatiwala Tank studio Programmes Strength training Yoga & mobility Zumba & dance Physiotherapy Personal training "
+   ]
+  },
+  "visible_text_len": 2668
+ }
+}

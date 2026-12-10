@@ -1,0 +1,96 @@
+{
+  "site": "https://zevawellness.github.io/zeva/",
+  "business": "ZEVA Women's Fitness & Wellness Studio, Indore",
+  "audit_date": "2026-12-10",
+  "round": 2,
+  "category": "SEO Drift",
+  "url": "https://zevawellness.github.io/zeva/",
+  "baseline": {
+    "id": 1,
+    "timestamp": "2026-12-09T16:50:55.997297+00:00",
+    "title": "ZEVA — Women-Only Gym in Indore | Free Trial · Khatiwala Tank",
+    "meta_description": "Women-only gym in Indore — strength, yoga, Zumba & physio above Zepto, Khatiwala Tank. Rated 5.0★ by 89+ women. Book a free trial: call or WhatsApp +91 99818 45253.",
+    "canonical": "https://zevawellness.github.io/zeva/",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "h1": "Strong is a feeling. Let's build it.",
+    "h2_count": 8,
+    "schema_blocks": 5,
+    "schema_types": ["ExerciseGym", "FAQPage", "QAPage", "WebSite", "BreadcrumbList"],
+    "og_tag_count": 10,
+    "status_code": 200,
+    "html_hash_prefix": "e4c3720b3a23",
+    "cwv_captured": false
+  },
+  "comparison": {
+    "id": 1,
+    "timestamp": "2026-12-10T14:43:16.232716+00:00",
+    "tool": "drift_compare.py (17 rules)",
+    "summary": {"total_rules": 17, "triggered": 5, "critical": 0, "warning": 3, "info": 2},
+    "current_status_code": 200,
+    "cwv_compared": false
+  },
+  "verdict": "PASS_WITH_WARNINGS — no CRITICAL regression; all tool-triggered drift is intentional ₹500/schema deployment; 3 WARNING incomplete-rollout defects (M1-M3) to fix before re-baselining homepage",
+  "triggered_findings": [
+    {"rule": "title_changed", "severity": "WARNING", "verdict": "intentional_improvement", "old": "ZEVA — Women-Only Gym in Indore | Free Trial · Khatiwala Tank", "new": "ZEVA — Women-Only Gym in Indore | ₹500 Trial · Khatiwala Tank", "action": "Monitor GSC CTR ~2 weeks (/seo google)"},
+    {"rule": "meta_description_changed", "severity": "WARNING", "verdict": "intentional_improvement", "old": "Rated 5.0★ by 89+ women. Book a free trial: call or WhatsApp +91 99818 45253.", "new": "Rated 5.0★ · 89 Google reviews. Book a ₹500 trial: call or WhatsApp +91 99818 45253.", "action": "Keywords/phone retained; monitor CTR"},
+    {"rule": "schema_modified", "severity": "WARNING", "verdict": "intentional_improvement_overall", "old_hash_prefix": "439fc8e7158f", "new_hash_prefix": "85e3a81ad081", "detail": "see schema_changes", "action": "Validate /seo schema"},
+    {"rule": "h2_structure_changed", "severity": "INFO", "verdict": "intentional_improvement", "old": "8 H2s", "new": "9 H2s", "evidence": "Inserted H2 'Strong looks good on you.' as 3rd H2; none removed"},
+    {"rule": "content_hash_changed", "severity": "INFO", "verdict": "expected", "old_hash_prefix": "e4c3720b3a23", "new_hash_prefix": "cfd8ba21c334"}
+  ],
+  "schema_changes": [
+    {"id": "3a", "change": "ExerciseGym Sunday openingHoursSpecification removed (Mon-Sat 06:00-21:00 only remains)", "verdict": "intentional_improvement", "severity": "WARNING (tool umbrella); visible-copy residue = M1 WARNING regression"},
+    {"id": "3b", "change": "Offer renamed 'Free trial session' -> '₹500 trial session'", "verdict": "intentional_improvement", "severity": "INFO"},
+    {"id": "3c", "change": "3 Offers added: Weight loss and transformation (services.html#weightloss), Functional training (#functional), Cardio (#cardio); catalog 6->9", "verdict": "intentional_improvement", "severity": "INFO"},
+    {"id": "3d", "change": "ExerciseGym speakable removed, moved to new WebPage block (selectors unchanged)", "verdict": "neutral_restructure", "severity": "INFO"},
+    {"id": "3e", "change": "QAPage removed (stale text: Sun 7am-12pm + free trial)", "verdict": "intentional_cleanup", "severity": "INFO", "note": "Not in task list — confirm intentional; schema_removed rule not triggered (blocks remain)"},
+    {"id": "3f", "change": "BreadcrumbList removed from homepage (baseline listed sibling pages as positions 2-4)", "verdict": "intentional_improvement", "severity": "INFO", "note": "Correct BreadcrumbList retained on free-trial.html"},
+    {"id": "3g", "change": "WebSite SearchAction removed (target ?q={search_term_string}, no search endpoint); WebSite gains @id #website", "verdict": "intentional_improvement", "severity": "INFO"},
+    {"id": "3h", "change": "WebPage block added (#webpage, isPartOf #website, about #gym, primaryImageOfPage, speakable)", "verdict": "intentional_improvement", "severity": "INFO"},
+    {"id": "3i", "change": "FAQPage NOT removed — identical 6 Q&A baseline vs live (block diff verified)", "verdict": "no_drift", "severity": "INFO", "note": "Resolves task query: FAQ present 9 Dec and 10 Dec on homepage; Breadcrumb/SearchAction/QAPage removals are post-baseline"}
+  ],
+  "non_rule_intentional_deployments": [
+    {"change": "GTM container removed", "evidence": "0 GTM- ids / 0 gtm.js; single async gtag/js AW-18230801801 + configs AW-18230801801 & G-DRYV3XCVF6; ZEVA_TRACK + gtag_report_conversion intact", "verdict": "intentional_improvement", "severity": "INFO", "action": "Verify GA4/Ads conversions (/seo google)"},
+    {"change": "Fonts async", "evidence": "<link rel=preload as=style onload rel=stylesheet> + preconnects + noscript fallback", "verdict": "intentional_improvement", "severity": "INFO", "note": "CWV absent from baseline (has_cwv false) — drift CWV rules skipped"},
+    {"change": "Hero reveal removed", "evidence": ".hero-copy/.hero-art no .reveal; residual .hero-proof still .reveal inside hero", "verdict": "intentional_improvement_partial", "severity": "INFO"},
+    {"change": "Hero image cropped 560x900 coach", "evidence": "img width=560 height=900 fetchpriority=high alt='Female coach guiding a training session at ZEVA…'; OG width 1400->560, OG alt updated", "verdict": "inline_improvement_but_og_regression_risk", "severity": "INFO inline / WARNING og (see M3)"}
+  ],
+  "manual_regressions": [
+    {"id": "M1", "severity": "WARNING", "verdict": "regression_incomplete_rollout", "title": "Sunday hours contradiction (homepage visit-hours list)", "evidence": "Schema/hero-answer/AEO/About/footer say Sunday closed, but list still '<li><span>Sunday</span><span>7:00 am – 12:00 pm</span></li>'", "fix": "Set that item to Closed or remove it"},
+    {"id": "M2", "severity": "WARNING", "verdict": "regression_incomplete_rollout", "title": "'Free/on us' copy contradicts ₹500 rename", "evidence": "Homepage H2 'Your first session is on us.'; facts 'Trial: Free first session'; free-trial FAQ 'Is the trial really free?' -> 'Yes. … ₹500 trial (adjusted against your membership if you join)'; free-trial step 3 'Come train, free'; slug free-trial.html retained", "fix": "Rewrite to ₹500/adjusted wording; keep slug"},
+    {"id": "M3", "severity": "WARNING", "verdict": "regression_risk", "title": "OG image dimensions conflict", "evidence": "Same assets/img/hero.jpg declared 560x900 (homepage) vs stale 1400x900 (free-trial.html); portrait 560w unsuitable as 1200x630 share image", "fix": "Dedicated 1200x630 OG image, sync dims/alt sitewide"}
+  ],
+  "untriggered_critical_checks": {
+    "canonical_changed": "pass unchanged https://zevawellness.github.io/zeva/",
+    "canonical_removed": "pass present",
+    "noindex_added": "pass robots unchanged index,follow",
+    "h1_removed": "pass present",
+    "h1_changed": "pass 100% similarity",
+    "title_removed": "pass present",
+    "status_code_error": "pass 200->200",
+    "og_tags_removed": "pass 10 tags present (values updated)",
+    "schema_removed": "pass 4 blocks remain"
+  },
+  "new_page_spotcheck": {
+    "url": "https://zevawellness.github.io/zeva/free-trial.html",
+    "baseline_existed_before": false,
+    "baseline_captured": {"id": 2, "timestamp": "2026-12-10T14:46:00.716090+00:00", "tool": "drift_baseline.py --skip-cwv"},
+    "status_code": 200,
+    "canonical": "https://zevawellness.github.io/zeva/free-trial.html (self)",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "title": "Book a ₹500 Trial — Women-Only Gym in Indore | ZEVA",
+    "h1": "Your first session is a ₹500 trial, adjusted against your membership if you join. Book your slot.",
+    "h2_count": 4,
+    "og_tag_count": 8,
+    "schema_blocks": 3,
+    "schema_types": ["WebPage", "BreadcrumbList", "FAQPage"],
+    "passes": ["GTM removed + fonts async consistent with homepage", "Correct BreadcrumbList Home > ₹500 trial", "Sunday closed copy correct"],
+    "issues": ["M2: FAQ 'Is the trial really free?' -> 'Yes…' contradiction; step 3 'Come train, free'", "M3: OG hero.jpg dims stale 1400x900; missing og:image:alt and og:locale vs homepage", "INFO opportunity: no Offer/price node for ₹500 trial on landing page (relies on homepage #gym @id)"]
+  },
+  "recommendations": [
+    {"action": "Fix M1 Sunday list, M2 free/on-us strings, M3 OG image", "skill": "/seo content or /seo page <url>"},
+    {"action": "Validate restructured schema graph", "skill": "/seo schema <url>"},
+    {"action": "Monitor title/meta CTR in GSC ~2 weeks; verify GA4/Ads post-GTM", "skill": "/seo google"},
+    {"action": "Re-baseline homepage with drift_baseline.py after M1-M3 fixed (Dec-9 baseline id 1 preserved until then); free-trial baseline id 2 already captured", "skill": "drift_baseline.py"}
+  ],
+  "counts": {"tool_critical": 0, "tool_warning": 3, "tool_info": 2, "manual_warning": 3, "manual_critical": 0}
+}

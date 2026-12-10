@@ -136,6 +136,11 @@
      (homepage quick form + contact page) share this one handler. */
   var STUDIO_WHATSAPP = "919981845253";
   var leadForms = document.querySelectorAll("form[data-whatsapp-form]");
+  document.querySelectorAll('input[name="slot-date"]').forEach(function (elem) {
+    var now = new Date();
+    var iso = now.getFullYear() + "-" + String(now.getMonth() + 1).padStart(2, "0") + "-" + String(now.getDate()).padStart(2, "0");
+    elem.min = iso;
+  });
 
   leadForms.forEach(function (leadForm) {
     leadForm.addEventListener("submit", function (e) {
@@ -177,6 +182,19 @@
       if (message) lines.push("Message: " + message);
       var slot = String(data.get("slot") || "").trim();
       var slotDate = String(data.get("slot-date") || "").trim();
+      if (slotDate) {
+        var sd = new Date(slotDate + "T12:00:00");
+        if (!isNaN(sd.getTime()) && sd.getDay() === 0) {
+          var dateInput = leadForm.querySelector('input[name="slot-date"]');
+          if (dateInput) {
+            dateInput.setCustomValidity("We are closed on Sundays \u2014 please pick Monday to Saturday.");
+            dateInput.reportValidity();
+            dateInput.setCustomValidity("");
+            dateInput.focus();
+          }
+          return;
+        }
+      }
       if (slotDate) lines.push("Preferred date: " + slotDate);
       if (slot) lines.push("Preferred slot: " + slot);
 

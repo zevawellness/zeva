@@ -18,7 +18,7 @@ Post 2–3× per week. Always attach a real photo. Always use the WhatsApp CTA b
 ### Offer 1 — ₹500 trial (main conversion post)
 **Title:** Trial session ₹500 this week (adjusted on joining)
 **Body:**
-Thinking about starting? Your first session at ZEVA is free — a short movement assessment plus a coached workout, no commitment.
+Thinking about starting? Your first session at ZEVA is a ₹500 trial (adjusted against membership) — a short movement assessment plus a coached workout, no commitment.
 
 Women-only studio above Zepto, Khatiwala Tank, Indore. Strength, yoga, Zumba and physio under one roof, with all-female coaches.
 
@@ -40,7 +40,7 @@ Message us for current membership details.
 **Body:**
 Back pain, knee issues, post-natal recovery, PCOS — our physio and strength coaches work together so your training adapts to your body.
 
-Book a free assessment this week at ZEVA, Khatiwala Tank, Indore.
+Book a trial assessment (₹500, adjusted against membership) this week at ZEVA, Khatiwala Tank, Indore.
 **CTA:** WhatsApp
 
 ### Offer 4 — First-month friendly (value, no fake price)

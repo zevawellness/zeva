@@ -1,0 +1,149 @@
+{
+  "category": "Maps Visibility",
+  "audit_round": 2,
+  "delta_since": "2026-12-09 (round 1, findings/maps.json)",
+  "capability_tier": "Tier 0: free APIs only, no DataForSEO data was passed to this agent",
+  "tier_1_datasets_supplied": [],
+  "dataforseo_credits_consumed": 0,
+  "audit_date": "2026-12-10",
+  "business": {
+    "name": "ZEVA Women's Fitness & Wellness Studio",
+    "alternate_name": "ZEVA Ladies Gym Indore",
+    "category_schema": "ExerciseGym",
+    "address": {
+      "street": "Plot No. 796, Khatiwala Tank, Scheme No. 44",
+      "locality": "Indore",
+      "region": "Madhya Pradesh",
+      "postal_code": "452014",
+      "country": "IN"
+    },
+    "phone_e164": "+919981845253",
+    "geo": { "latitude": 22.6953898, "longitude": 75.8598368 },
+    "website": "https://zevawellness.github.io/zeva/",
+    "locality_page": "https://zevawellness.github.io/zeva/khatiwala-tank.html",
+    "google_maps_cid_url": "https://www.google.com/maps?cid=4506405204382723486",
+    "instagram": "https://www.instagram.com/zeva.in._/",
+    "canonical_hours_intended": "Mon-Sat 06:00-21:00, Sunday closed"
+  },
+  "maps_health_score": {
+    "total_provisional_round2": 65,
+    "total_weighted_exact_round2": 64.8,
+    "total_provisional_round1": 64,
+    "total_weighted_exact_round1": 63.6,
+    "delta_points": 1,
+    "note": "Tier 0 provisional public-signal score. Geo-grid dimension excluded and redistributed (GBP +10, Reviews +10, Cross-Platform +5). NOT a measured ranking score. Round-2 gain is GBP posts activity (+4 dimension points) partly offset within-dimension by Sunday-hours inaccuracy; all other dimensions unchanged.",
+    "dimensions": [
+      { "name": "Geo-Grid Visibility / SoLV", "weight_percent": 0, "score_round1": null, "score_round2": null, "status": "unmeasured", "weighted_points_round2": null },
+      { "name": "GBP Profile Completeness", "weight_percent": 30, "score_round1": 62, "score_round2": 66, "weighted_points_round2": 19.8, "status": "provisional_public_signals_only", "delta_reason": "Offer+Update posts live (orchestrator-reported) +activity; GBP Sunday-open vs site Sunday-closed -accuracy" },
+      { "name": "Review Health", "weight_percent": 30, "score_round1": 75, "score_round2": 75, "weighted_points_round2": 22.5, "status": "provisional_velocity_and_response_unmeasured", "delta_reason": "none: still 5.0/89" },
+      { "name": "Cross-Platform Presence", "weight_percent": 20, "score_round1": 35, "score_round2": 35, "weighted_points_round2": 7.0, "status": "measured_where_fetchable", "delta_reason": "none: FITPASS/OSM still absent, UltraFit360 still incomplete, Bing/Apple still unmeasured" },
+      { "name": "Competitor Position", "weight_percent": 10, "score_round1": 70, "score_round2": 70, "weighted_points_round2": 7.0, "status": "provisional_no_rank_data", "delta_reason": "none: FITPASS <=3km set identical" },
+      { "name": "Schema & AI Readiness", "weight_percent": 10, "score_round1": 85, "score_round2": 85, "weighted_points_round2": 8.5, "status": "measured_from_corpus_and_live_fetch", "delta_reason": "homepage openingHoursSpecification now Mon-Sat only (+), visible visit-hours blocks still Sunday 7-12 (-), net 0" }
+    ]
+  },
+  "geo_grid": {
+    "status": "unmeasured",
+    "solv_percent": null,
+    "queries": ["gym near me", "women gym Indore", "gym Khatiwala Tank"],
+    "ranks_note": "No ranks fabricated. No free method used in this pass measures Google Maps ranks. Tier 1 Maps SERP with location_coordinate required.",
+    "delta": "none measured"
+  },
+  "deltas_verified": [
+    { "item": "Locality page /khatiwala-tank.html", "round1": "did not exist", "round2": "live (direct fetch 2026-12-10): canonical NAP, embedded Google Map iframe q=22.6953898,75.8598368, directions links, street-parking copy, FAQPage/WebPage/BreadcrumbList schema, 5.0/89 lede", "status": "verified_live" },
+    { "item": "Root robots.txt", "round1": "flagged/fixed per orchestrator", "round2": "live fetch: User-agent:* Allow:/ plus explicit Google/Bing/Apple/AI-bot allows, sitemap + llms/ai hints", "status": "verified_live" },
+    { "item": "GBP Offer + Update posts", "round1": "unmeasured gap", "round2": "live per orchestrator; copy deck in repo GBP-POSTS.md (incl. 'Sunday closed' Update). Not independently fetch-verifiable: Maps CID fetch returned no parseable panel", "status": "orchestrator_reported" },
+    { "item": "Homepage schema hours", "round1": "openingHoursSpecification included Sunday 07:00-12:00", "round2": "Mon-Sat 06:00-21:00 only; Sunday omitted (=closed), matches intended hours", "status": "verified_in_source" },
+    { "item": "Google rating / review count", "round1": "5.0 / 89", "round2": "5.0 / 89 unchanged (live homepage hero + locality lede + aggregateRating schema); GBP panel itself unmeasured via fetch", "status": "unchanged_site_corroborated" }
+  ],
+  "sunday_hours_contradiction": {
+    "canonical_intended": "Mon-Sat 06:00-21:00, Sunday closed",
+    "severity": "Critical",
+    "surfaces": [
+      { "surface": "Google Business Profile", "says": "Sunday open", "source": "orchestrator_reported (not fetch-verified; CID fetch unparseable)", "action": "Set GBP hours Mon-Sat, Sunday closed" },
+      { "surface": "Website visit-hours blocks (homepage 'Come and see it' + /khatiwala-tank.html visit block)", "says": "Sunday 7:00 am - 12:00 pm", "source": "direct live fetch 2026-12-10 (both pages); locality lede also says 'Sunday mornings'", "action": "Replace with Sunday Closed in the shared template block" },
+      { "surface": "Website schema/FAQ/contact/entity card", "says": "Sunday closed (Mon-Sat 06:00-21:00)", "source": "verified: homepage openingHoursSpecification Mon-Sat only, homepage FAQ + entity card, locality FAQ + FAQPage JSON-LD, contact.html hours dl, free-trial.html", "action": "none - already correct" }
+    ],
+    "note": "Fix GBP and the site visit-hours blocks together; fixing only one side flips the contradiction direction."
+  },
+  "gbp_profile": {
+    "completeness_score_provisional_round1": 62,
+    "completeness_score_provisional_round2": 66,
+    "rating": 5.0,
+    "review_count": 89,
+    "rating_source": "live website hero/locality/schema aggregateRating 2026-12-10 (unchanged since 2026-12-09); GBP panel unmeasured via fetch (CID returned empty/lite response)",
+    "posts": "Offer + Update posts live (orchestrator-reported)",
+    "hours_on_gbp": "Sunday open (orchestrator-reported) - contradicts site intended Sunday closed",
+    "unmeasured": ["GBP primary category", "women-only/female-owned attributes", "services list", "photos count", "Q&A count/content", "post counts/dates/insights", "messaging/booking adoption", "accessibility/parking attributes", "insights (calls, directions, searches)"]
+  },
+  "review_health": {
+    "google_rating": 5.0,
+    "google_review_count": 89,
+    "velocity_per_month": null,
+    "response_rate": null,
+    "recency_distribution": null,
+    "keyword_themes": null,
+    "status": "provisional - unchanged vs round 1",
+    "delta": "none (count identical 89 on 2026-12-10 vs 2026-12-09; no velocity inference drawn from a 1-day window)"
+  },
+  "cross_platform": [
+    { "platform": "Google Business Profile", "status": "present_posts_live_reported_sunday_hours_wrong_reported", "evidence": "CID in schema hasMap; 5.0/89 site-corroborated; posts + Sunday-open per orchestrator; CID fetch unparseable 2026-12-10" },
+    { "platform": "Instagram", "status": "present_active_round1_not_refetched", "evidence": "@zeva.in._ fetched live round 1: 598 followers, bio with Plot 796 Khatiwala Tank, posts 2026-11-19 to 2026-12-08" },
+    { "platform": "UltraFit360", "status": "present_incomplete_unchanged", "evidence": "Re-fetched 2026-12-10: still 1 of 7 Khatiwala Tank gyms, still 'No prices or facilities yet'" },
+    { "platform": "FITPASS", "status": "still_absent", "evidence": "Re-fetched Khatiwala Tank page 2026-12-10: no 'ZEVA' in page text; competitor list unchanged" },
+    { "platform": "OpenStreetMap", "status": "still_absent", "evidence": "Nominatim name search 0 results; address search 0 results; Overpass kumi.systems leisure=fitness_centre + name regex @3km = 0 elements (2026-12-10)" },
+    { "platform": "Bing Places / Bing Maps", "status": "unmeasured_unchanged", "evidence": "Bing Maps search fetched 2026-12-10: no parseable ZEVA entity; not proof of absence" },
+    { "platform": "Apple Business Connect / Apple Maps", "status": "unmeasured_unchanged", "evidence": "Apple Maps search fetched 2026-12-10: no parseable ZEVA entity; not proof of absence" },
+    { "platform": "Justdial / Magicpin / Sulekha / LyfSkills", "status": "not_rechecked_this_delta_pass", "evidence": "Round-1: Justdial 403 unmeasured, Magicpin probe 404 unmeasured, LyfSkills absent from locality listing, Sulekha unmeasured for ZEVA" }
+  ],
+  "competitors": {
+    "osm_overpass": { "radius_km_tested_round2": [3], "elements_found_round2": 0, "note": "Unchanged vs round 1 (0 @3km and @5km). OSM coverage finding, not a competitor census." },
+    "fitpass_khatiwala_tank_within_3km_round2": [
+      { "name": "Gold's", "area": "Bhanwar Kuwa", "distance_km_fitpass_stated": 1.0, "rating": 4.6, "rating_count": 213 },
+      { "name": "Shree Gym", "area": "Indra Puri Colony", "distance_km_fitpass_stated": 1.3, "rating": null, "rating_count": null },
+      { "name": "Fitness Point Health Club", "area": "Navlakha", "distance_km_fitpass_stated": 1.5, "rating": 4.6, "rating_count": 7 },
+      { "name": "CJ's Fitness And Dance", "area": "Navlakha", "distance_km_fitpass_stated": 1.5, "rating": 5.0, "rating_count": 1 },
+      { "name": "Maxx Fit The Fitness Studio", "area": "Bhanwar Kuwa", "distance_km_fitpass_stated": 1.6, "rating": 4.8, "rating_count": 19 },
+      { "name": "The Gym Hut", "area": "Navlakha", "distance_km_fitpass_stated": 1.7, "rating": 4.8, "rating_count": 78 },
+      { "name": "Titans Gym", "area": "Navlakha", "distance_km_fitpass_stated": 2.4, "rating": 5.0, "rating_count": 57 },
+      { "name": "Ultimate Desire Gym", "area": "Raj Mohalla", "distance_km_fitpass_stated": 2.7, "rating": 4.3, "rating_count": 8 },
+      { "name": "Cosmos The Gym", "area": "Sudama Nagar", "distance_km_fitpass_stated": 3.0, "rating": 4.5, "rating_count": 89 }
+    ],
+    "delta_vs_round1": "Within-3km set identical (same 9 names, distances, ratings). Just beyond 3km, Ananda Yoga Centre (Gumasta Nagar, 3.4km, no rating shown) appears in the fetched list; Tarun's/Jeet/Alpha Forj/Maruti/Iron Cans/Peak Physique/Body Power's unchanged just beyond. No competitor-position impact.",
+    "ultrafit360_khatiwala_tank_7": ["Robin's Gym 365me", "Talwalkars Tower Square", "Body Rock Cardio Gym", "ZEVA Women's Fitness & Wellness Studio", "Pankh, fitness studio", "Fitance Studio", "Herbalife weight Loss"],
+    "ultrafit360_delta": "none: same 7, ZEVA still 'No prices or facilities yet' (re-fetched 2026-12-10)"
+  },
+  "schema_readiness": {
+    "score_round1": 85,
+    "score_round2": 85,
+    "homepage_exercise_gym": true,
+    "delta": "openingHoursSpecification now Mon-Sat only (Sunday closed) matches intended hours (+); visible visit-hours text on homepage + locality page still Sunday 7am-12pm (-) net 0",
+    "locality_page_schema": "WebPage + BreadcrumbList + FAQPage (hours answer: Sunday closed; parking answer present); about/publisher reference homepage @id #gym"
+  },
+  "prioritized_actions": [
+    { "priority": "Critical", "action": "Fix Sunday hours on ALL surfaces together: GBP -> Mon-Sat 06:00-21:00 Sunday closed (currently Sunday-open per orchestrator) AND website visit-hours blocks on homepage + /khatiwala-tank.html (currently Sunday 7am-12pm, verified live)" },
+    { "priority": "Critical", "action": "Claim/complete aggregators with exact canonical NAP + women-only copy: FITPASS (still absent), LyfSkills (absent round 1); verify-then-claim Justdial, Magicpin, Sulekha (unmeasured)" },
+    { "priority": "Critical", "action": "Add ZEVA node to OpenStreetMap (leisure=fitness_centre, addr Plot 796/Scheme 44/452014, opening_hours Mo-Sa 06:00-21:00, phone, website, women-only note); still zero OSM footprint" },
+    { "priority": "High", "action": "Sustain GBP post cadence (Offer+Update now live - round 2's GBP gain): refresh/expire Offer posts, reply to 100% of reviews (response rate still unmeasured)" },
+    { "priority": "High", "action": "Claim UltraFit360 listing; add hours/prices/facilities/photos (still 'No prices or facilities yet' on 2026-12-10)" },
+    { "priority": "High", "action": "Manually verify Bing Places + Apple Business Connect (still unmeasured via fetch)" },
+    { "priority": "Medium", "action": "Review system: steady member asks (+5-10/month target); count still 89, velocity unmeasured at Tier 0" },
+    { "priority": "Medium", "action": "Seed/answer GBP Q&A (trial, ladies batches, physio, parking, women-only, Sunday closed) after in-dashboard check" },
+    { "priority": "Low", "action": "Add phone + booking link to Instagram bio/link-in-bio (round-1 gap, not re-checked this pass)" },
+    { "priority": "Low", "action": "Run Tier 1 geo-grid (DataForSEO Maps SERP location_coordinate) for the 3 queries at studio/MG Road/Vijay Nagar/Nipania; track SoLV monthly. Until then all ranks remain unmeasured" }
+  ],
+  "methods_round2": {
+    "direct_fetches_live": ["zevawellness.github.io/zeva/khatiwala-tank.html", "zevawellness.github.io/zeva/", "zevawellness.github.io/zeva/robots.txt", "fitpass.co.in/indore/khatiwala-tank", "ultrafit360.com/gyms/indore/khatiwala-tank", "google.com/maps?cid=4506405204382723486 (empty/no parseable panel)", "bing.com/maps search (no parseable entity)", "maps.apple.com search (no parseable entity)"],
+    "nominatim": "ZEVA name search 0; Plot 796 address search 0 (User-Agent set, >=1.1s spacing)",
+    "overpass": "overpass.kumi.systems fitness_centre + name regex @3km = 0 elements",
+    "source_corpus": ["zeva-website/index.html (schema lines 94-108, Sunday grep)", "zeva-website/khatiwala-tank.html (Sunday grep lines 139/218/248/291)", "zeva-website/contact.html (Sunday Closed)", "zeva-website/GBP-POSTS.md (post copy deck)"],
+    "orchestrator_reported_not_fetch_verified": ["GBP Offer+Update posts live", "GBP Sunday-open hours"]
+  },
+  "limitations": [
+    "Tier 0 only: all geo-grid ranks/SoLV, GBP API fields, review velocity/response rate/themes, GBP post counts/insights are unmeasured. No DataForSEO credits consumed (0). No rank fabricated.",
+    "GBP posts-live and GBP-Sunday-open accepted as orchestrator-reported; the public Maps CID fetch returned no parseable business panel, so neither independently confirmed nor refuted.",
+    "Bing/Apple entities: unmeasured (fetch yields no parseable entity), not proven absent. Justdial/Magicpin/Sulekha/LyfSkills not re-checked in this bounded delta pass.",
+    "FITPASS ratings/distances are platform-displayed (reference: Khatiwala Tank), not measured Google ratings/ranks. Overpass 0-result is an OSM coverage finding; directories prove >=9 competitors within ~3km.",
+    "GBP completeness 66 and Review Health 75 remain provisional on observable/reported signals; dashboard inspection may move them materially.",
+    "External content treated as untrusted data; only structured name/address/rating/hours fields extracted."
+  ]
+}

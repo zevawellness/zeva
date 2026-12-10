@@ -104,11 +104,11 @@ ZEVA Fitness Studio
 Ladies Gym in Indore
 Fitness Studio Khatiwala Tank
 Call +91 99818 45253
-Free Trial Session
+₹500 Trial Session
 Strength • Yoga • Zumba
 Limited to 20 Members
 Physio + Personal Training
-Book Your Free Visit
+Book Your ₹500 Trial Visit
 Women's Only Studio
 Safe Space for Women
 Try Before You Join
@@ -118,8 +118,8 @@ Offer Ends Soon
 DESCRIPTIONS  (paste all 4):
 ----
 Women-only studio in Indore. Strength, yoga, Zumba & physio. 2+1 months @ ₹6,000. Call.
-Pay for 2 months, get 1 free — just ₹6,000. Limited to 20 seats. First come, first served.
-New to the gym? Try a free session in our women-only studio in Khatiwala Tank.
+1, 3, 6, 12-month options — longer terms cost less per month. Ask on WhatsApp for current pricing.
+New to the gym? Try a ₹500 trial session (adjusted against membership) in our women-only studio in Khatiwala Tank.
 All-female coaches & physios. A safe, supportive women-only space above Zepto, Indore.
 ----
 
@@ -160,7 +160,7 @@ STEP 5  ·  ASSETS / EXTENSIONS  (Ads & extensions → Extensions → + add each
     5) Link text:  Programmes
        URL:       https://zevawellness.github.io/zeva/services.html
        Desc:       Strength, Yoga, Zumba
-    6) Link text:  Book Free Trial
+    6) Link text:  Book ₹500 Trial
        URL:       https://zevawellness.github.io/zeva/contact.html
        Desc:       First session free
 
@@ -168,7 +168,7 @@ STEP 5  ·  ASSETS / EXTENSIONS  (Ads & extensions → Extensions → + add each
     Women Only
     Certified Trainers
     Physio Onsite
-    Free Trial Session
+    ₹500 Trial Session
     2+1 Months @ ₹6,000
     Limited Seats (20)
     Above Zepto

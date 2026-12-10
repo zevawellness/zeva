@@ -1,0 +1,122 @@
+{
+  "block_count": 3,
+  "processed_count": 3,
+  "total_bytes": 2955,
+  "truncated": false,
+  "blocks": [
+    {
+      "index": 1,
+      "size_bytes": 641,
+      "valid": true,
+      "types": [
+        "WebPage"
+      ],
+      "types_truncated": false,
+      "data": {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://zevawellness.github.io/zeva/free-trial.html#webpage",
+        "url": "https://zevawellness.github.io/zeva/free-trial.html",
+        "name": "Book a ₹500 Trial — Women-Only Gym in Indore | ZEVA",
+        "description": "Book your ₹500 trial at ZEVA women-only gym, Khatiwala Tank Indore. Pick a date and slot on WhatsApp.",
+        "inLanguage": "en-IN",
+        "isPartOf": {
+          "@id": "https://zevawellness.github.io/zeva/#website"
+        },
+        "about": {
+          "@id": "https://zevawellness.github.io/zeva/#gym"
+        },
+        "publisher": {
+          "@id": "https://zevawellness.github.io/zeva/#gym"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "size_bytes": 464,
+      "valid": true,
+      "types": [
+        "BreadcrumbList",
+        "ListItem"
+      ],
+      "types_truncated": false,
+      "data": {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "@id": "https://zevawellness.github.io/zeva/free-trial.html#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://zevawellness.github.io/zeva/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "₹500 trial",
+            "item": "https://zevawellness.github.io/zeva/free-trial.html"
+          }
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "size_bytes": 1850,
+      "valid": true,
+      "types": [
+        "Answer",
+        "FAQPage",
+        "Question"
+      ],
+      "types_truncated": false,
+      "data": {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "@id": "https://zevawellness.github.io/zeva/free-trial.html#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is the trial really free?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Your first session is a ₹500 trial (adjusted against your membership if you join) and includes a short movement assessment plus a coached workout. There is no commitment to join afterwards."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I need to book, or can I just walk in?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Please book ahead on WhatsApp or by phone so a coach is free to show you around and run your trial. Walk-ins are welcome but may have to wait."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What should I bring to my trial?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Comfortable workout clothes, sports shoes and a water bottle. Mats and equipment are provided. Arrive a few minutes early so we can show you around."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What happens during the ₹500 trial?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "A coach will talk through your goals and any injuries, then take you through a light coached session scaled to your level. You will leave knowing exactly what joining would involve."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What if I want to join after the trial?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Memberships run in 1, 3, 6 and 12-month terms, and longer terms cost less per month. Message us on WhatsApp for current details and we will help you pick the right term."
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -14,14 +14,14 @@
 - **Hours:** Mon–Sat 06:00–21:00, Sun 07:00–12:00.
 - **Phone / WhatsApp:** +91 99818 45253 (wa.me/919981845253).
 - **Services:** Strength training, yoga & mobility, Zumba & dance fitness, physiotherapy & rehab, personal training, functional training, cardio, weight-loss coaching, PCOS-friendly training, post-natal return-to-training.
-- **Offer:** Free trial session (assessment + first session, no commitment). Commitment tiers 1/3/6/12 months — ask on WhatsApp for current pricing.
+- **Offer:** Trial session ₹500 (assessment + first session; adjusted against membership if you join). Commitment tiers 1/3/6/12 months — ask on WhatsApp for current pricing.
 - **Differentiators:** All-female coaches, physio-led, small batches, safe non-judgemental space, above Zepto landmark.
 
 ## Pages
 
 - `/` — Home, programmes overview, FAQ, quick answer
 - `/services.html` — All programmes in detail
-- `/pricing.html` — Free trial + 1/3/6/12-month commitment (no fixed prices)
+- `/pricing.html` — ₹500 trial (adjusted against membership) + 1/3/6/12-month commitment (no fixed prices)
 - `/about.html` — Story, approach, coaches
 - `/contact.html` — Contact form → WhatsApp, directions, hours
 - `/privacy.html` — Privacy policy

@@ -1,0 +1,122 @@
+{
+  "block_count": 3,
+  "processed_count": 3,
+  "total_bytes": 2878,
+  "truncated": false,
+  "blocks": [
+    {
+      "index": 1,
+      "size_bytes": 658,
+      "valid": true,
+      "types": [
+        "WebPage"
+      ],
+      "types_truncated": false,
+      "data": {
+        "@context": "https://schema.org",
+        "@type": "WebPage",
+        "@id": "https://zevawellness.github.io/zeva/khatiwala-tank.html#webpage",
+        "url": "https://zevawellness.github.io/zeva/khatiwala-tank.html",
+        "name": "Women-Only Gym in Khatiwala Tank — ZEVA, Scheme No. 44 Indore",
+        "description": "ZEVA women-only gym in Khatiwala Tank, Scheme No. 44, Indore. Above Zepto, ₹500 trial, street parking.",
+        "inLanguage": "en-IN",
+        "isPartOf": {
+          "@id": "https://zevawellness.github.io/zeva/#website"
+        },
+        "about": {
+          "@id": "https://zevawellness.github.io/zeva/#gym"
+        },
+        "publisher": {
+          "@id": "https://zevawellness.github.io/zeva/#gym"
+        }
+      }
+    },
+    {
+      "index": 2,
+      "size_bytes": 474,
+      "valid": true,
+      "types": [
+        "BreadcrumbList",
+        "ListItem"
+      ],
+      "types_truncated": false,
+      "data": {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "@id": "https://zevawellness.github.io/zeva/khatiwala-tank.html#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://zevawellness.github.io/zeva/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Khatiwala Tank",
+            "item": "https://zevawellness.github.io/zeva/khatiwala-tank.html"
+          }
+        ]
+      }
+    },
+    {
+      "index": 3,
+      "size_bytes": 1746,
+      "valid": true,
+      "types": [
+        "Answer",
+        "FAQPage",
+        "Question"
+      ],
+      "types_truncated": false,
+      "data": {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "@id": "https://zevawellness.github.io/zeva/khatiwala-tank.html#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Where exactly is ZEVA in Khatiwala Tank?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Plot No. 796, Khatiwala Tank, Scheme No. 44, Indore 452014 — on the first floor above the Zepto store. Look for the ZEVA signage on the building."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is there parking near the studio?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, street parking is available on the lane by the studio. If you’re arriving by two-wheeler or auto, the lane is easy to reach from Khatiwala Tank main road."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How far is ZEVA from MG Road?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "About five minutes by road. ZEVA also serves Nipania, Tilak Nagar, Bhanwarkua and East Indore, with Vijay Nagar and Palasia around 10–12 minutes away."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What are the studio hours?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Monday to Saturday 6:00 am – 9:00 pm. Sunday closed. Morning and evening batches run through the week."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I try before I join?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Your first session is a ₹500 trial (adjusted against your membership if you join) and includes a short assessment plus a coached workout. Book on WhatsApp or call +91 99818 45253."
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "sandbox_enabled": "unknown: scripts/url_safety.py requires the 'requests' package. Install with: pip install -r requirements.txt",
+  "lighthouse_pinned": "13.5.0",
+  "url": "https://zevawellness.github.io/zeva/",
+  "runs": {
+    "mobile": {
+      "error": "scripts/url_safety.py requires the 'requests' package. Install with: pip install -r requirements.txt",
+      "trace": "Traceback (most recent call last):\n  File \"C:\\Users\\PLATINUM Malakpet\\.config\\opencode\\skills\\seo\\scripts\\url_safety.py\", line 132, in <module>\n    import requests\nModuleNotFoundError: No module named 'requests'\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"C:\\Users\\PLATINUM Malakpet\\Documents\\Default Project\\zeva-website\\zeva-audit\\findings2\\raw\\run_round2_lh.py\", line 21, in <module>\n    lhr = la.run_local(url, strategy, categories=[\"performance\"], timeout=300)\n  File \"C:\\Users\\PLATINUM Malakpet\\.config\\opencode\\skills\\seo\\scripts\\lighthouse_agentic.py\", line 491, in run_local\n    from browser_proxy import guarded_proxy\n  File \"C:\\Users\\PLATINUM Malakpet\\.config\\opencode\\skills\\seo\\scripts\\browser_proxy.py\", line 73, in <module>\n    from url_safety import (\n    ...<4 lines>...\n    )\n  File \"C:\\Users\\PLATINUM Malakpet\\.config\\opencode\\skills\\seo\\scripts\\url_safety.py\", line 138, in <module>\n    raise RuntimeError(\n    ...<2 lines>...\n    ) from exc\nRuntimeError: scripts/url_safety.py requires the 'requests' package. Install with: pip install -r requirements.txt\n"
+    },
+    "desktop": {
+      "error": "scripts/url_safety.py requires the 'requests' package. Install with: pip install -r requirements.txt",
+      "trace": "Traceback (most recent call last):\n  File \"C:\\Users\\PLATINUM Malakpet\\.config\\opencode\\skills\\seo\\scripts\\url_safety.py\", line 132, in <module>\n    import requests\nModuleNotFoundError: No module named 'requests'\n\nThe above exception was the direct cause of the following exception:\n\nTraceback (most recent call last):\n  File \"C:\\Users\\PLATINUM Malakpet\\Documents\\Default Project\\zeva-website\\zeva-audit\\findings2\\raw\\run_round2_lh.py\", line 21, in <module>\n    lhr = la.run_local(url, strategy, categories=[\"performance\"], timeout=300)\n  File \"C:\\Users\\PLATINUM Malakpet\\.config\\opencode\\skills\\seo\\scripts\\lighthouse_agentic.py\", line 491, in run_local\n    from browser_proxy import guarded_proxy\n  File \"C:\\Users\\PLATINUM Malakpet\\.config\\opencode\\skills\\seo\\scripts\\browser_proxy.py\", line 73, in <module>\n    from url_safety import (\n    ...<4 lines>...\n    )\n  File \"C:\\Users\\PLATINUM Malakpet\\.config\\opencode\\skills\\seo\\scripts\\url_safety.py\", line 138, in <module>\n    raise RuntimeError(\n    ...<2 lines>...\n    ) from exc\nRuntimeError: scripts/url_safety.py requires the 'requests' package. Install with: pip install -r requirements.txt\n"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "category": "performance",
+  "round": 2,
+  "url": "https://zevawellness.github.io/zeva/",
+  "date": "2026-12-10",
+  "status": "partial-lab-remeasure-in-progress",
+  "round1_baseline": {"mobile_score": 48, "mobile_score_wrapped": 41, "desktop_score": 75, "lcp_mobile_s": 4.94, "lcp_desktop_s": 2.03, "tbt_mobile_ms": 1698, "cls_mobile": 0.0, "cls_desktop": 0.062, "field": "unmeasured"},
+  "source_verified_fixes": {
+    "gtm_loader_removed": true,
+    "gtag_loaders_in_html": ["https://www.googletagmanager.com/gtag/js?id=AW-18230801801 (async)"],
+    "inline_gtag_configs": ["AW-18230801801", "G-DRYV3XCVF6"],
+    "fonts_async_preload_onload": true,
+    "fonts_noscript_fallback": true,
+    "style_min_css_still_blocking": true,
+    "hero_reveal_removed": [".hero-copy", ".hero-art"],
+    "hero_still_reveal_residual": [".hero-proof"],
+    "hero_webp_bytes": 40618,
+    "hero_jpg_bytes": 66812,
+    "new_lazy_webp_bytes": {"women-squat.webp": 46492, "women-deadlift.webp": 34040, "women-band.webp": 38004},
+    "scroll_fx": "rAF-throttled passive scroll; transform:scaleX progress bar; --hero-p consumed via translate+opacity calc (compositor-only); reduced-motion disables",
+    "assets_raw_bytes": {"html": 47442, "style.min.css": 44040, "main.min.js": 10764},
+    "cache_control_first_party": "max-age=600 (GitHub Pages, unchanged)"
+  },
+  "lab_round2": "pending",
+  "field": "to be checked; unmeasured unless CrUX returns data"
+}

@@ -1,0 +1,56 @@
+{
+  "block_count": 1,
+  "processed_count": 1,
+  "total_bytes": 1228,
+  "truncated": false,
+  "blocks": [
+    {
+      "index": 1,
+      "size_bytes": 1228,
+      "valid": true,
+      "types": [
+        "BreadcrumbList",
+        "ListItem",
+        "WebPage"
+      ],
+      "types_truncated": false,
+      "data": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "@id": "https://zevawellness.github.io/zeva/terms.html#webpage",
+            "url": "https://zevawellness.github.io/zeva/terms.html",
+            "name": "Terms & Conditions — ZEVA Women's Fitness & Wellness Studio, Indore",
+            "description": "Terms and conditions for ZEVA Women's Fitness & Wellness Studio, Indore. The services we provide, fees and pricing, and our no-refund, no-cancellation, no-freeze, no-transfer policy.",
+            "inLanguage": "en-IN",
+            "isPartOf": {
+              "@id": "https://zevawellness.github.io/zeva/#website"
+            },
+            "publisher": {
+              "@id": "https://zevawellness.github.io/zeva/#gym"
+            }
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://zevawellness.github.io/zeva/terms.html#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://zevawellness.github.io/zeva/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Terms & conditions",
+                "item": "https://zevawellness.github.io/zeva/terms.html"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

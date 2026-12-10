@@ -6,7 +6,7 @@
 **Final URL:** `https://zevawellness.github.io/zeva/`
 **UTM (append to Final URL):** `?utm_source=google&utm_medium=cpc&utm_campaign=zeva_indore_2026`
 
-**Offer / hook:** Free first trial session. Membership commitment tiers from **1 / 3 / 6 / 12 months** (no fixed online prices — longer commitments are quoted lower per month). The old **2+1 @ ₹6,000** offer (₹1,000 off at store) is **expired/retired** — do NOT run ads against it or send traffic to its banner.
+**Offer / hook:** ₹500 trial session (adjusted against membership). Membership commitment tiers from **1 / 3 / 6 / 12 months** (no fixed online prices — longer commitments are quoted lower per month). The old **2+1 @ ₹6,000** offer (₹1,000 off at store) is **expired/retired** — do NOT run ads against it or send traffic to its banner.
 
 ---
 
@@ -40,7 +40,7 @@ Display path: `zeva-women / indore`
 8. Strength • Yoga • Zumba
 9. Small Groups Strength
 10. Physio + Personal Training
-11. Book Your Free Visit
+11. Book Your ₹500 Trial Visit
 12. Women's Only Studio
 13. Safe Space for Women
 14. Try Before You Join
@@ -50,7 +50,7 @@ Display path: `zeva-women / indore`
 
 1. Women-only studio in Indore. Strength, yoga, Zumba & physio. ₹500 trial first.
 2. Commitments from 1 month — 1, 3, 6 or 12 months. Longer plans cost less per month.
-3. New to the gym? Try a free session in our women-only studio in Khatiwala Tank.
+3. New to the gym? Try a ₹500 trial session (adjusted against membership) in our women-only studio in Khatiwala Tank.
 4. All-female coaches & physios. A safe, supportive women-only space above Zepto, Indore.
 
 ---

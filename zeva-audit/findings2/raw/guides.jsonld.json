@@ -1,0 +1,92 @@
+{
+  "block_count": 1,
+  "processed_count": 1,
+  "total_bytes": 2368,
+  "truncated": false,
+  "blocks": [
+    {
+      "index": 1,
+      "size_bytes": 2368,
+      "valid": true,
+      "types": [
+        "BreadcrumbList",
+        "CollectionPage",
+        "ItemList",
+        "ListItem"
+      ],
+      "types_truncated": false,
+      "data": {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "CollectionPage",
+            "@id": "https://zevawellness.github.io/zeva/guides.html#webpage",
+            "url": "https://zevawellness.github.io/zeva/guides.html",
+            "name": "Women's Fitness Guides for Indore",
+            "description": "Practical guides for women in Indore — starting at the gym, training with PCOS, returning after pregnancy, and choosing a women-only studio.",
+            "inLanguage": "en-IN",
+            "image": "https://zevawellness.github.io/zeva/assets/img/hero.jpg",
+            "isPartOf": {
+              "@id": "https://zevawellness.github.io/zeva/#website"
+            },
+            "about": {
+              "@id": "https://zevawellness.github.io/zeva/#gym"
+            },
+            "publisher": {
+              "@id": "https://zevawellness.github.io/zeva/#gym"
+            },
+            "datePublished": "2026-12-03",
+            "dateModified": "2026-12-03",
+            "mainEntity": {
+              "@type": "ItemList",
+              "itemListElement": [
+                {
+                  "@type": "ListItem",
+                  "position": 1,
+                  "name": "Your first month at the gym",
+                  "url": "https://zevawellness.github.io/zeva/guide-first-gym.html"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 2,
+                  "name": "Strength training with PCOS",
+                  "url": "https://zevawellness.github.io/zeva/guide-pcos-training.html"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 3,
+                  "name": "Returning to training after pregnancy",
+                  "url": "https://zevawellness.github.io/zeva/guide-postnatal.html"
+                },
+                {
+                  "@type": "ListItem",
+                  "position": 4,
+                  "name": "How to choose a women-only gym in Indore",
+                  "url": "https://zevawellness.github.io/zeva/guide-women-only-gym.html"
+                }
+              ]
+            }
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://zevawellness.github.io/zeva/guides.html#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://zevawellness.github.io/zeva/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Guides",
+                "item": "https://zevawellness.github.io/zeva/guides.html"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

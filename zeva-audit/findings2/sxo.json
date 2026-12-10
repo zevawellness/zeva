@@ -1,0 +1,87 @@
+{
+  "target": "https://zevawellness.github.io/zeva/",
+  "date": "2026-12-10",
+  "round": 2,
+  "mode": "audit_subagent_delta",
+  "method": {
+    "corpus": "Live free-trial.html fetched once via render_page.py --mode auto (HTTP 200, static, identical to local source, Last-Modified 2026-12-10); khatiwala-tank/pcos-programme/post-natal-programme/index/pricing/services assessed from local repo source; main.js + style.css inspected for picker/mobile behaviour",
+    "serp_source": "BOUNDED ~10: WebSearch HTTP 402 x4; DDG Lite bot challenge x4; Bing-IN fetch x2 (locality top-10 usable + unchanged vs Round 1; site: query mangled). Trial/PCOS/post-natal intent = Round-1 DDG proxy baseline 2026-12-09, labelled baseline not observed today",
+    "queries_run": [
+      "free trial gym indore women only book trial (WebSearch 402)",
+      "gym near khatiwala tank indore women (WebSearch 402; Bing-IN corroborated)",
+      "pcos workout programme women gym indore (WebSearch 402)",
+      "post natal gym physiotherapy indore women (WebSearch 402)",
+      "site:zevawellness.github.io zeva (Bing-IN, mangled)"
+    ]
+  },
+  "sxo_gap_score": 63,
+  "sxo_gap_score_max": 100,
+  "round1_score": 47,
+  "delta": "+16",
+  "score_note": "SXO Gap Score (alignment), separate from SEO Health Score. 63/100 = 37 points of gap.",
+  "primary_mismatch": {
+    "type": "Distribution mismatch FIXED (dedicated Landing/Local/Service+Content pages built per intent). New lead defect = coherence mismatch: pages contradict themselves on price ('free' remnants vs Rs500 headlines, FAQ 'Is the trial really free?' -> 'Yes... Rs500 trial' in visible FAQ + FAQPage schema) and Sunday hours ('Sunday closed' vs stale 'Sunday 7am-12pm' on same pages). Fees still unpriced, coaches unnamed, photos stock-only.",
+    "severity_overall": "MEDIUM (was HIGH)",
+    "per_intent_severity": {"locality_khatiwala": "CRITICAL->MEDIUM (format fixed; page absent from Bing-IN top10 today, days-old)", "free_trial": "HIGH->MEDIUM", "pcos": "HIGH->MEDIUM", "post_natal": "HIGH->MEDIUM", "fees_pricing": "HIGH (unchanged)"}
+  },
+  "new_pages": [
+    {"url": "/free-trial.html", "type": "Landing Page (Tool-ish form)", "words_main": 492, "schema": ["WebPage", "BreadcrumbList", "FAQPage (contains contradictory 'really free? Yes' Q/A)"], "live_verified": true},
+    {"url": "/khatiwala-tank.html", "type": "Local Page", "words_main": 466, "schema": ["WebPage", "BreadcrumbList", "FAQPage"], "defects": ["hours list Sunday 7-12 vs FAQ Sunday closed (same page)", "'Sunday mornings' copy vs closed", "nav aria-current wrongly on Contact", "no LocalBusiness schema on page", "stock photo, not entrance/parking"]},
+    {"url": "/pcos-programme.html", "type": "Hybrid Service+Content", "words_main": 300, "schema": ["WebPage", "BreadcrumbList"], "defects": ["no named physio/coach, no testimonial, stock photo labelled illustrative", "no weekly-split structure on landing (guide-bound)", "CTA band 'Talk it through first - free.' contradicts Rs500", "1 inlink (services physio card)"]},
+    {"url": "/post-natal-programme.html", "type": "Hybrid Service+Content", "words_main": 305, "schema": ["WebPage", "BreadcrumbList"], "defects": ["no named physio, no mother testimonial, stock photo", "no on-page timeline (guide-bound), no 1:1 fee anchor", "1 inlink"]}
+  ],
+  "direct_answers": {
+    "book_under_30s": "Conditionally: sticky WhatsApp bar <10s (generic message); nav->free-trial form ~20s ONLY with defaults ('First available'); with real date+slot picking ~35-50s on mobile (form sits below hero + 860x1288 portrait photo + 3 cards, ~2000px down; name+phone typing + native date wheel). Booking completes only on coach WhatsApp reply.",
+    "rs500_clearer_than_free": "Headline layer YES (title/meta/H1/nav/form all Rs500 'adjusted against membership if you join'); interior NO - FAQ 'Is the trial really free?' answered 'Yes' (visible + schema), Step3 'Come train, free', PCOS CTA 'free', pricing meta 'a free first trial' x4, guide-first-gym 'free first session', pricing bottom CTA -> contact.html. Adjustment terms undefined (when paid, expiry, refund); membership unpriced so adjustment unanchored.",
+    "slot_picker_mobile": "Native date+select controls, stack 1-col <=760px, 16px inputs, good labels/autocomplete, JS phone validation + prefilled WA message. Defects: no min=today, no Sunday block/warn (past/Sunday dates pass through main.js raw), empty trailing <option> in slot select, slots are 4-hour ranges not bookable slots, Sunday hint not beside date field, form buried below photo+cards."
+  },
+  "serp_features": {
+    "ai_overview": "Not observable (WebSearch 402)",
+    "featured_snippet": "Not observable via proxies; trial/locality FAQPage now eligible, PCOS/post-natal lack FAQ schema",
+    "people_also_ask": "Question-mining fallback (live Google PAA box hidden in WebSearch) - Round-1 mined set stands",
+    "video_social": "IG reels still strongest format; still none embedded on site",
+    "image_pack": "Not observable; 1 labelled-illustrative stock photo per new page",
+    "local_pack": "Not observable; unverified (needs /seo local). Bing-IN locality top10 today: FITPASS, JustDial locality, ultrafit360 compare, BookMyPlayer, Pankh - ZEVA absent",
+    "discussions_forums": "None observed",
+    "related_searches_mined": ["fees", "reviews", "timings", "photos", "free trial passes", "ladies-only batches"]
+  },
+  "gap_dimensions": {
+    "page_type": {"score": 13, "max": 15, "r1": 9, "evidence": "Dedicated Landing/Local/Service+Content pages match SERP types; -2 orphan inlinks, no Service schema"},
+    "content_depth": {"score": 11, "max": 15, "r1": 8, "evidence": "trial 492w, locality 466w, PCOS 300w, post-natal 305w main + linked guides; PCOS landing lacks weekly split"},
+    "ux_signals": {"score": 11, "max": 15, "r1": 9, "evidence": "Nav reroute + date/slot form + sticky bar + mobile stacking; minus form burial, empty option, no date/Sunday guard, Sunday contradictions"},
+    "schema": {"score": 9, "max": 15, "r1": 8, "evidence": "FAQPage on trial/locality; PCOS/post-natal WebPage only; trial FAQ schema says 'really free? Yes'; pricing meta stale; no priced Offers"},
+    "media": {"score": 6, "max": 15, "r1": 3, "evidence": "1 photo per new page (was 0 inner pages) but all labelled stock; no real studio/coach/entrance; no video embeds"},
+    "authority": {"score": 7, "max": 15, "r1": 6, "evidence": "Disclaimers + physio framing; still no named coaches/testimonials surfaced, github.io fragmentation"},
+    "freshness": {"score": 6, "max": 10, "r1": 4, "evidence": "Pages built 2026-12-10, Rs500/Sunday-closed propagated to most surfaces; stale Sunday 7-12 + free remnants contradict"}
+  },
+  "personas": [
+    {"name": "Price-anxious booker (free-trial + pricing)", "stage": "Decision", "relevance": 16, "clarity": 12, "trust": 10, "action": 15, "total": 53, "rating": "Needs Work", "r1_total": 57, "delta": -4, "fix": "Purge 5 'free' remnants; rewrite trial FAQ Q/A + schema ('What does trial cost?' Rs500 adjusted terms, payment, refund); publish membership-from anchor; repoint pricing CTAs to WhatsApp/free-trial.html"},
+    {"name": "PCOS-first woman (pcos-programme)", "stage": "Consideration", "relevance": 19, "clarity": 15, "trust": 11, "action": 15, "total": 60, "rating": "Good", "r1_total": 38, "delta": 22, "fix": "Named physio/coach + credential/photo, sample-week list (2 strength/2 cardio/rest), member quote, fix 'free' CTA band, embed ranking IG reel, FAQ/Service schema, homepage+footer links"},
+    {"name": "Post-natal returner (post-natal-programme)", "stage": "Consideration", "relevance": 19, "clarity": 14, "trust": 12, "action": 15, "total": 60, "rating": "Good", "r1_total": 39, "delta": 21, "fix": "Named physio, on-page timeline strip (clearance->assessment->progression), 1:1 fee anchor, mother testimonial, FAQ/Service schema, homepage+footer links"},
+    {"name": "Nearby comparer (khatiwala-tank)", "stage": "Decision", "relevance": 19, "clarity": 13, "trust": 12, "action": 16, "total": 60, "rating": "Good", "r1_total": 59, "delta": 1, "fix": "Fix same-page Sunday contradiction (sweep index:725, khatiwala:218,248), batch clock-time table, entrance/parking/studio photos replacing stock, surfaced review quotes, fix aria-current"},
+    {"name": "First-time gym woman (free-trial)", "stage": "Awareness-Consideration", "relevance": 20, "clarity": 14, "trust": 12, "action": 18, "total": 64, "rating": "Good", "r1_total": 61, "delta": 3, "fix": "Move form above photo/cards (or hero anchor), min=today + Sunday warn, delete empty option, rename slots 'preferred window', purge 'free' copy"}
+  ],
+  "remaining_mismatches_ranked": [
+    "HIGH fees opacity unchanged: pricing.html 'nothing here is priced until we quote you', enquire->contact.html, adjustment unanchored, no-freeze/no-refund late in FAQ",
+    "HIGH->MEDIUM Sunday contradiction: truth=Sunday closed; stale Sun 7-12 at index.html:725, khatiwala-tank.html:218 + 'Sunday mornings' :248; picker allows Sunday booking",
+    "MEDIUM no named coaches/credentials/testimonials on PCOS/post-natal pages",
+    "MEDIUM stock-only photos (labelled illustrative) incl. locality page showing no entrance/parking/studio",
+    "MEDIUM orphan linking: PCOS/post-natal only from services.html physio card; absent from homepage cards + footer programmes",
+    "MEDIUM schema: no Service/FAQ on medical pages; trial FAQ schema carries 'really free? Yes'",
+    "LOW khatiwala nav aria-current on Contact; pricing bottom CTA -> contact.html"
+  ],
+  "priority_actions": [
+    "1. Sweep all 'free trial' remnants + Sunday hours sitewide; rewrite trial FAQ Q/A in copy AND schema (weakest persona)",
+    "2. Publish fee anchors: trial payment/adjustment/refund terms + membership-from price; repoint pricing CTAs to WhatsApp/free-trial.html",
+    "3. Slot-picker repairs: min=today, Sunday warn/block, delete empty option, form above photo/cards",
+    "4. Named-coach trust blocks + real photos (entrance/parking on locality page)",
+    "5. Internal-link programmes from homepage cards + footer; PCOS sample-week list; post-natal timeline strip + fee anchor; FAQ/Service schema",
+    "6. Embed ranking IG reels (PCOS first)"
+  ],
+  "cross_skill_recommendations": ["/seo local (GBP/pack unverified; GBP website -> locality page)", "/seo content (named physio E-E-A-T on PCOS/post-natal)", "/seo schema (Service/FAQ medical pages, priced trial Offer, fix FAQ schema)", "/seo page (pricing conversion pass)"],
+  "limitations": [
+    "Google SERP/Local Pack/AIO/PAA not observed: WebSearch 402 x4, DDG bot challenge x4, Bing-IN proxy x2 (1 usable). Trial/PCOS/post-natal intent from Round-1 DDG baseline labelled",
+    "Locality/trial/PCOS/post-natal pages assessed from repo source; live parity verified only for free-trial.html (200 identical)",
+    "No GSC/GA4/GBP data or device-lab testing; <30s timings are step-count estimates from DOM/CSS/JS; personas expert-judged, equal-weighted (R1 basis)"
+  ]
+}
