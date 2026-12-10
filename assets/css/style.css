@@ -2078,3 +2078,12 @@ html { scrollbar-color: var(--rose-ink) var(--cream-2); }
 /* Visual fixes 2026-12-10: hero subject framing, page figures */
 .hero-art__photo { object-position: 68% 50%; }
 .page-fig { max-width: 680px; margin-inline: auto; }
+
+/* Visual delta fixes 2026-12-10 (round 2) */
+@media (max-width: 480px) {
+  .hero-art__photo { object-position: 85% 35%; }
+}
+@media (min-width: 761px) and (max-width: 980px) {
+  html { scroll-padding-top: 150px; }
+}
+.page-fig + .photo-credit { max-width: 680px; margin-inline: auto; }
