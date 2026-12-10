@@ -583,15 +583,14 @@ p { text-wrap: pretty; }
   aspect-ratio: 1;
   border-radius: 50%;
   background: radial-gradient(circle at 32% 30%, #f6d9c8, var(--peach) 45%, #c98d7c 100%);
-  top: 10%;
-  right: 4%;
+  top: -28px; left: -28px;
   box-shadow: 0 24px 50px -24px rgba(138, 63, 84, 0.75);
   z-index: 2;
 }
 
 .hero-art__badge {
   position: absolute;
-  left: -4%;
+  left: 10px;
   bottom: 8%;
   width: clamp(100px, 16vw, 136px);
   aspect-ratio: 1;
@@ -2029,6 +2028,8 @@ form[data-whatsapp-form] input, form[data-whatsapp-form] select, form[data-whats
 .site-footer :focus-visible, .cta-band :focus-visible, .offer-strip :focus-visible { outline-color: var(--peach); }
 @media (min-width: 761px) and (max-width: 980px) {
   .brand-text small { display: none; }
+  .header-inner { flex-wrap: wrap; row-gap: 0.35rem; padding-block: 0.6rem; }
+  .nav { margin-inline: auto; gap: 1rem; }
   .nav ul { gap: 1.1rem; }
   .nav-cta { white-space: nowrap; }
 }
@@ -2037,7 +2038,7 @@ form[data-whatsapp-form] input, form[data-whatsapp-form] select, form[data-whats
 }
 
 /* Audit fix: keep phone number unbroken on mobile offer strip */
-@media (max-width: 760px) {
+@media (max-width: 980px) {
   .offer-strip a { white-space: nowrap; }
 }
 
@@ -2067,9 +2068,13 @@ html { scrollbar-color: var(--rose-ink) var(--cream-2); }
 /* Gallery (2026-12-09): women training photos */
 .gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; }
 .gallery-grid figure { border-radius: 22px; overflow: hidden; box-shadow: var(--shadow-sm); }
-.gallery-grid img { width: 100%; height: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; transition: transform 0.7s var(--ease); }
+.gallery-grid img { width: 100%; height: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: 50% 18%; display: block; transition: transform 0.7s var(--ease); }
 .gallery-grid figure:hover img { transform: scale(1.05); }
 .page-fig { border-radius: 22px; overflow: hidden; box-shadow: var(--shadow-sm); }
 .page-fig img { width: 100%; height: auto; display: block; }
 .photo-credit { font-size: 0.75rem; color: var(--muted); margin-top: 0.6rem; }
 .photo-credit a { text-decoration: underline; text-underline-offset: 2px; }
+
+/* Visual fixes 2026-12-10: hero subject framing, page figures */
+.hero-art__photo { object-position: 68% 50%; }
+.page-fig { max-width: 680px; margin-inline: auto; }

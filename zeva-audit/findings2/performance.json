@@ -1,26 +1,25 @@
 {
-  "category": "performance",
-  "round": 2,
+  "audit": "performance_delta_round2",
   "url": "https://zevawellness.github.io/zeva/",
   "date": "2026-12-10",
-  "status": "partial-lab-remeasure-in-progress",
-  "round1_baseline": {"mobile_score": 48, "mobile_score_wrapped": 41, "desktop_score": 75, "lcp_mobile_s": 4.94, "lcp_desktop_s": 2.03, "tbt_mobile_ms": 1698, "cls_mobile": 0.0, "cls_desktop": 0.062, "field": "unmeasured"},
-  "source_verified_fixes": {
-    "gtm_loader_removed": true,
-    "gtag_loaders_in_html": ["https://www.googletagmanager.com/gtag/js?id=AW-18230801801 (async)"],
-    "inline_gtag_configs": ["AW-18230801801", "G-DRYV3XCVF6"],
-    "fonts_async_preload_onload": true,
-    "fonts_noscript_fallback": true,
-    "style_min_css_still_blocking": true,
-    "hero_reveal_removed": [".hero-copy", ".hero-art"],
-    "hero_still_reveal_residual": [".hero-proof"],
-    "hero_webp_bytes": 40618,
-    "hero_jpg_bytes": 66812,
-    "new_lazy_webp_bytes": {"women-squat.webp": 46492, "women-deadlift.webp": 34040, "women-band.webp": 38004},
-    "scroll_fx": "rAF-throttled passive scroll; transform:scaleX progress bar; --hero-p consumed via translate+opacity calc (compositor-only); reduced-motion disables",
-    "assets_raw_bytes": {"html": 47442, "style.min.css": 44040, "main.min.js": 10764},
-    "cache_control_first_party": "max-age=600 (GitHub Pages, unchanged)"
+  "method": "Local Lighthouse 13.5.0 lab (guarded wrapper, sandbox verified); mobile simulated 150ms RTT ~1.47Mbps 4x CPU Moto G Power. Field/CrUX UNMEASURED (no API key). INP not lab-measurable; TBT is proxy only.",
+  "lab_round2": {
+    "mobile_run1": { "time": "2026-12-10T14:46:28Z", "score": 61, "lcp_s": 3.836, "fcp_s": 2.08, "tbt_ms": 1435, "cls": 0.0002 },
+    "mobile_run2": { "time": "2026-12-10T14:50:05Z", "score": 46, "lcp_s": 4.986, "fcp_s": 4.39, "tbt_ms": 1402, "cls": 0.0004, "note": "Identical structure (711KiB); variance from observed network/cold edge (document @167ms vs @440ms)" },
+    "desktop": { "time": "2026-12-10T14:47:37Z", "score": 77, "lcp_s": 1.782, "fcp_s": 1.28, "tbt_ms": 245, "cls": 0.063 }
   },
-  "lab_round2": "pending",
-  "field": "to be checked; unmeasured unless CrUX returns data"
+  "lab_round1_baseline": {
+    "mobile": { "score": 48, "lcp_s": 4.94, "tbt_ms": 1698, "cls": 0.0 },
+    "desktop": { "score": 75, "lcp_s": 2.03, "cls": 0.062 }
+  },
+  "deterministic_deltas": {
+    "gtm_entity_bytes": { "round1": 590837, "round2": 405156, "note": "gtm.js (185,534B) removed; AW+GA4 gtag libraries still both download (204,402B + 200,754B) — half-consolidated; undisclosed G-G1G6XRLR08 collect still fires (account-level linking suspected)" },
+    "fonts_css_blocking_ms": { "round1": 944, "round2": 0, "note": "Async preload pattern; only style.min.css blocking (~176ms)" },
+    "font_payload_bytes": { "round1": 175257, "round2": 250208, "note": "5 files vs 3 — async CSS now actually applies faces; subsetting still open" },
+    "hero_webp_bytes": { "round1": 96272, "round2": 40618 },
+    "tbt_delta": "~-280ms consistent both form factors (believable)",
+    "cls": "mobile ~0.000 good; desktop 0.063 good (font swap)"
+  },
+  "field_crux": "unmeasured — API key required (pagespeed_check --crux-only failed without GOOGLE_API_KEY)",
+  "verdict": "No reliable mobile score delta (61 vs 46 run variance ±15pts/±1.15s LCP); desktop ~unchanged (77 vs 75). Deterministic wins: -186KB tag entity, fonts non-blocking, hero halved. LCP still not good on mobile lab."
 }
