@@ -50,3 +50,13 @@ _Updated: 9 Dec 2026 (live account work in owner's logged-in Chrome)_
 - **Policy fix applied:** initial publish flagged "Phone number in ad text" (Description 3 had +91 number) → removed digits → ad status now **Eligible**.
 - **⚠️ Owner actions still pending:** (1) **Top up Ads balance** — "Balance is running low" warning active; campaign spends only once topped up (₹1,000+). (2) GBP dashboard: set **Sunday = Closed** and edit the Offer post from "Free trial" to ₹500-adjusted wording (steps in `zeva-audit/fixes/05-copy-and-offsite.md`). (3) Magicpin claim (wrong category, WhatsApp-number leak). (4) Paused Search campaign manual fix string ready in same file — do not re-enable until fixed.
 - Note: wizard draft was briefly lost (accidental close) and recovered via browser-history draft URL — campaign settings verified intact at publish (Review: ₹340/day, 452014, 10 keywords, tCPA ₹93.59).
+
+---
+
+## Addendum — Learning-period fix + audience added (12 Dec 2026)
+
+- **Diagnosis (owner: "2 days learning only"):** campaign showed 2 impressions / 0 clicks / ₹0 spend in 2 days. Balance verified healthy (**₹1,105.06 available**, ₹1,000 top-up 10 Dec) and PMax "indore new" spending normally (₹763.48 / 1,395 clicks, 4–12 Dec) — so the blocker was campaign-level: **Target CPA ₹93.59 with zero campaign conversion history** starved Smart Bidding out of auctions.
+- **Fix applied 12 Dec:** bidding switched **Target CPA ₹93.59 → Maximise Conversions** (budget unchanged ₹340/day). Panel verified: "Your bidding strategy is Maximise conversions". Expect impressions/spend to ramp within hours; "Learning" label is normal until ~50 conversions — then set a data-driven tCPA from real lead cost. Do not judge performance on the first 2 days.
+- **Audience:** no audience segments existed at publish (targeting was women-intent exact keywords + locations + Mon–Sat 06:00–21:00 schedule + women-only copy). Google Search Ads has **no gender targeting**, so added the closest business-aligned layer: **In-market "Sports & Fitness" segment, Observation mode** (does not narrow reach; enables segment reporting + future bid adjustments), attached at Campaign level, status Eligible. Custom-intent (keyword-based) segments are not creatable in this picker (data segments only: lists/lead-form/GA4/website visitors).
+- **Locations verified live:** `452014, Madhya Pradesh, India` (postcode, Reach 249,000) **+ 5 km radius around Indore 452014** — both cover the Khatiwala Tank studio.
+- **Balance note:** prepaid balance ₹1,105.06 on 12 Dec covers ~3 days at ₹340/day for this campaign plus PMax draw — top up again before it runs low (owner action, Billing → Add funds).
