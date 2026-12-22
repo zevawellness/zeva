@@ -315,4 +315,33 @@
       window.dataLayer.push({ event: "zeva_" + action });
     }
   });
+  /* 10. Christmas offer countdown ---------------------------------------- */
+  /* Percentage-only offer (no ₹ prices shown). Ends 25 Dec 23:59 IST.
+     After the deadline the [data-xmas] blocks are removed, so pages fall
+     back to the normal trial strip / enquiry CTAs — no manual cleanup. */
+  var XMAS_END = Date.UTC(2026, 11, 25, 18, 29, 0); /* 25 Dec 2026 23:59 IST = 18:29 UTC */
+  var xmasEls = document.querySelectorAll("[data-xmas]");
+  function xmasTick() {
+    var left = XMAS_END - Date.now();
+    if (left <= 0) {
+      xmasEls.forEach(function (el) { el.remove(); });
+      return;
+    }
+    var s = Math.floor(left / 1000);
+    var d = Math.floor(s / 86400);
+    var h = Math.floor((s % 86400) / 3600);
+    var m = Math.floor((s % 3600) / 60);
+    var sec = s % 60;
+    function pad(n) { return (n < 10 ? "0" : "") + n; }
+    var txt = d + "d " + pad(h) + "h " + pad(m) + "m " + pad(sec) + "s";
+    document.querySelectorAll("[data-xmas-timer]").forEach(function (el) {
+      el.textContent = txt;
+    });
+  }
+  if (xmasEls.length) {
+    xmasTick();
+    window.setInterval(xmasTick, 1000);
+  }
+
 })();
+

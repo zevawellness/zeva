@@ -382,6 +382,35 @@ p { text-wrap: pretty; }
 .offer-strip a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
 .offer-strip strong { font-weight: 800; }
 
+/* Christmas offer strip — percentage only, countdown to 25 Dec 23:59 IST. */
+.xmas-strip {
+  background: linear-gradient(90deg, #7a2e43, var(--ink) 55%, #5d2334);
+  color: var(--cream);
+  text-align: center;
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  padding: 0.5rem 1rem;
+}
+.xmas-strip strong { font-weight: 800; }
+.xmas-strip .xmas-off { color: #f3c969; font-weight: 800; }
+.xmas-strip a { color: inherit; text-decoration: underline; text-underline-offset: 2px; white-space: nowrap; }
+.xmas-timer { font-variant-numeric: tabular-nums; font-weight: 700; color: #f3c969; }
+.xmas-badge {
+  display: inline-block;
+  margin-top: 0.6rem;
+  padding: 0.3rem 0.75rem;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #7a2e43, var(--rose-ink));
+  color: var(--cream);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.xmas-badge .xmas-timer { color: #f3c969; }
+@media (max-width: 760px) { .xmas-strip { font-size: 0.78rem; line-height: 1.5; padding: 0.55rem 0.8rem; } }
+
 /* Homepage mini lead form — two fields + button, opens WhatsApp. */
 .mini-lead { max-width: 680px; margin: 1.4rem auto 1.1rem; }
 .mini-lead__row { display: flex; flex-wrap: wrap; gap: 0.6rem; }
