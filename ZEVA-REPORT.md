@@ -53,6 +53,14 @@ _Updated: 9 Dec 2026 (live account work in owner's logged-in Chrome)_
 
 ---
 
+## Addendum — Christmas offer: website + Google Ads synced (22–23 Dec 2026)
+
+- **Website (live, committed `850ec23` → amended `715b11d`):** sitewide Christmas strip on all 16 pages + pricing-page 12-month badge, live countdown to **25 Dec 2026 23:59 IST**, auto-removes after deadline (no manual cleanup). Final offer wording (owner-amended): **"12-month membership + 1 month Personal Training FREE (worth ₹10,000)"** — the earlier 45%-off variant was fully replaced (0 occurrences verified). No membership ₹ prices published; Claim-on-WhatsApp carries prefilled Christmas text.
+- **Google Ads promotion asset changed to match (23 Dec):** new campaign promotion **"₹10,000 off 12-Month Membership"** (Monetary discount, INR, Item = 12-Month Membership, Final URL `free-trial.html?...utm_campaign=zeva_xmas_dec2026`, end date 25/12/2026) **selected**; old "₹500 off Membership" asset **unchecked** (still exists in library, not attached). Ad saved — Google confirmed **no policy issues**; campaign status Eligible (Limited: lead-form asset disapproved + limited by search volume).
+- **Learning resolved:** after switching to Maximise Conversions (12 Dec), ad began serving — 23 Dec: 119 impressions, ₹20.43 spend that day; status moved Learning → Eligible (Limited).
+
+---
+
 ## Addendum — Learning-period fix + audience added (12 Dec 2026)
 
 - **Diagnosis (owner: "2 days learning only"):** campaign showed 2 impressions / 0 clicks / ₹0 spend in 2 days. Balance verified healthy (**₹1,105.06 available**, ₹1,000 top-up 10 Dec) and PMax "indore new" spending normally (₹763.48 / 1,395 clicks, 4–12 Dec) — so the blocker was campaign-level: **Target CPA ₹93.59 with zero campaign conversion history** starved Smart Bidding out of auctions.
