@@ -1,7 +1,11 @@
 # ZEVA — GBP (Google Business Profile) optimization for more calls & professional leads
 
+> **STATUS (25 Dec 2026): APPLIED LIVE in GBP dashboard** — description (clean policy-compliant version, pending review), Sunday=CLOSED verified, 8 service descriptions saved, 4 Call-now posts published, stale "first session is free / Sun 7am-12pm" Offer post deleted. Remaining owner items: real women-only photos with keyword filenames, Q&A (hidden on this profile), UTM appointment link. See `ZEVA-REPORT.md` addendum for exact live text.
+>
 > Owner action (dashboard login/OTP). Copy-paste the blocks below into Google Business Profile.  
 > Facts only (no fabricated claims). Sunday = CLOSED. Trial = ₹500 (adjusted against membership if you join). No fixed membership prices published.
+>
+> **GBP policy note:** do NOT put prices, ₹500 trial, phone numbers, or promo language in the **Business description** — Google rejected that version ("NOT APPROVED") and briefly disabled posting. Keep prices/phone/CTAs in **Posts, Services, and Call/WhatsApp buttons** instead.
 
 ## 1) Business description (paste into GBP “Business description”, ≤750 chars)
 ZEVA is a women-only gym and fitness studio in Indore (Khatiwala Tank, Scheme 44, above Zepto). A safe, comfortable space for women to train with all-female coaches — strength training, personal training, yoga, Zumba, cardio and physio-guided recovery. We support PCOS-friendly training and post-natal return to fitness, with small batches and form-first coaching for beginners and working professionals. Rated 5.0★ by 89 Google reviewers. Book a ₹500 trial session (adjusted against membership if you join). Open Mon–Sat 6:00 AM–9:00 PM. Call or WhatsApp +91 99818 45253 to book your slot today.
