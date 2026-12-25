@@ -61,6 +61,16 @@ _Updated: 9 Dec 2026 (live account work in owner's logged-in Chrome)_
 
 ---
 
+## Addendum — Keyword/alt-text refresh + GBP call-leads package (23 Dec 2026)
+
+- **Alt text (keyword-hooked, descriptive):** all 7 live images across 5 pages rewritten to include high-intent local keywords naturally (women-only gym Indore, ladies gym, Khatiwala Tank, women-only fitness studio) while keeping image descriptions accurate (e.g. squat/deadlift/band/equipment + ZEVA context). Pages: `index.html` (hero + 3 gallery), `free-trial.html`, `khatiwala-tank.html`, `pcos-programme.html`, `post-natal-programme.html`.
+- **`og:image:alt` added** to the 15 pages that were missing it (all root pages except `index.html` which already had it) — improves share-preview accessibility + image context signal.
+- **Keyword/meta upgrades (professional/call intent):** `services.html` title/description now targets “Women-Only Classes & Personal Training in Indore”; `about.html` and `pricing.html` descriptions include “ladies gym / personal training for women / call+WhatsApp”; `contact.html` title/description include “Ladies Gym Khatiwala Tank, Indore | Call +91 99818 45253” for direct-call intent; `index.html` JSON-LD `keywords` extended with “personal training for women Indore, gym near Khatiwala Tank, best ladies gym Indore 452014”.
+- **GBP (owner action, ready-to-paste):** `zeva-audit/fixes/06-gbp-calls-professionals.md` — keyword-rich business description (≤750 chars), categories, 8 services, 5 posts (professional/call, personal-training, Christmas-gift matching site+Ads, trust, local/near-me), seeded Q&A, photo filename plan, review-reply guidance, and UTM’d appointment link. This is the main lever for “more calls and professional leads” (GBP Call button + local pack).
+- **Not changed:** no fabricated reviews/prices/claims; Sunday-closed and ₹500-trial rules preserved; no audit-snapshot files edited.
+
+---
+
 ## Addendum — Learning-period fix + audience added (12 Dec 2026)
 
 - **Diagnosis (owner: "2 days learning only"):** campaign showed 2 impressions / 0 clicks / ₹0 spend in 2 days. Balance verified healthy (**₹1,105.06 available**, ₹1,000 top-up 10 Dec) and PMax "indore new" spending normally (₹763.48 / 1,395 clicks, 4–12 Dec) — so the blocker was campaign-level: **Target CPA ₹93.59 with zero campaign conversion history** starved Smart Bidding out of auctions.
